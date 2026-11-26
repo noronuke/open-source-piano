@@ -1,0 +1,23 @@
+# Qui est sous quelle licence, lisible par une machine (norme REUSE, https://reuse.software).
+# Le détail pour les humains : LICENCES.md. Un fichier qui porte ses propres en-têtes SPDX l'emporte.
+version = 1
+SPDX-PackageName = "Open Source Piano"
+SPDX-PackageDownloadLocation = "https://github.com/noronuke/open-source-piano"
+
+# Par défaut : les plans, modèles 3D, cotes et nomenclatures.
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 Open Source Piano contributors"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+# Les textes, les images, le glossaire et les fichiers de fonctionnement du dépôt.
+[[annotations]]
+path = ["**.md", "**.jpg", "**.jpeg", "**.png", "**.webp", "**.svg", "glossaire/**", ".github/**", ".gitattributes", ".gitignore"]
+SPDX-FileCopyrightText = "2026 Open Source Piano contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Les programmes et les scripts.
+[[annotations]]
+path = ["**.py", "**.sh"]
+SPDX-FileCopyrightText = "2026 Open Source Piano contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"

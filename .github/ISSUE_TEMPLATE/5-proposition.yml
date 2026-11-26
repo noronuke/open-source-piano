@@ -1,0 +1,45 @@
+name: Proposition / Proposal
+description: Un grand changement (périmètre, licence, matériau, nombre de notes, cote partagée). A major change.
+title: "Proposition : "
+labels: ["proposition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Quatorze jours de discussion. Sans objection argumentée, la proposition passe ; sinon le référent, puis le fondateur, tranchent. La décision et ses raisons sont notées dans [`decisions/`](https://github.com/noronuke/open-source-piano/tree/main/decisions).
+
+        Fourteen days of discussion. Without a reasoned objection the proposal passes; otherwise the lead, then the founder, decides. The decision and its reasons are recorded in [`decisions/`](https://github.com/noronuke/open-source-piano/tree/main/decisions).
+  - type: dropdown
+    id: sous-projets
+    attributes:
+      label: Sous-projets concernés / Sub-projects concerned
+      multiple: true
+      options:
+        - mecanique
+        - clavier
+        - cordes
+        - table
+        - barrage
+        - meuble
+        - mesures
+        - glossaire
+        - tous / all
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: La question / The question
+      description: Ce qu'il faut trancher, en deux phrases. What needs deciding, in two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: La proposition / The proposal
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Pourquoi, et ce qui a été écarté / Why, and what was set aside

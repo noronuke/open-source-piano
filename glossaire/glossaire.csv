@@ -1,0 +1,90 @@
+id,domaine,fr,en,de,it,es,a_verifier,note
+g001,instrument,piano droit,upright piano,Klavier (Pianino),pianoforte verticale,piano vertical,,
+g002,instrument,piano à queue,grand piano,Flügel,pianoforte a coda,piano de cola,,
+g003,instrument,facteur de pianos,piano maker,Klavierbauer,costruttore di pianoforti,constructor de pianos,it;es,
+g004,instrument,accordeur,tuner,Klavierstimmer,accordatore,afinador,,
+g005,meuble,meuble,case,Gehäuse,mobile,mueble,,
+g006,meuble,couvercle,lid,Deckel,coperchio,tapa,,
+g007,meuble,cylindre,fallboard,Tastenklappe,,,de,Le couvercle du clavier.
+g008,meuble,pupitre,music desk,Notenpult,leggio,atril,,
+g009,structure,barrage,back frame,Rasten,,,de,"FAUX AMI : en français, « barrage » désigne aussi les barres de la table d'harmonie. Ici : la charpente en bois qui tient la tension."
+g010,structure,cadre,plate (cast-iron frame),Gussplatte,telaio in ghisa,,it,Le cadre métallique. « Frame » en anglais britannique.
+g011,structure,sommier de chevilles,pinblock (wrest plank),Stimmstock,somiere,clavijero,it;es,FAUX AMI : « sommier » désigne aussi la barre de la mécanique.
+g012,structure,cheville,tuning pin,Stimmwirbel,caviglia,clavija,,
+g013,structure,pointe d'accroche,hitch pin,Anhangstift,,,de,
+g014,structure,barre de pression,pressure bar,Druckstab,,,,
+g015,structure,agrafe,agraffe,Agraffe,agraffa,,it,
+g016,structure,fonte,cast iron,Gusseisen,ghisa,hierro fundido,,
+g017,table,table d'harmonie,soundboard,Resonanzboden,tavola armonica,tabla armónica,,
+g018,table,barre de table,rib,Rippe,catena,,it,Les barres collées sous la table.
+g019,table,chevalet (de table),bridge,Steg,ponticello,puente,,FAUX AMI : « chevalet » désigne aussi une pièce de la mécanique (wippen).
+g020,table,pointe de chevalet,bridge pin,Stegstift,,,,
+g021,table,charge,downbearing,Stegdruck,,,de,La pression des cordes sur le chevalet.
+g022,table,bombé,crown,Wölbung,,,de,La courbure de la table.
+g023,table,épicéa,spruce,Fichte,abete rosso,abeto,es,
+g024,cordes,corde,string,Saite,corda,cuerda,,
+g025,cordes,corde filée,wound string,umsponnene Saite,corda filata,cuerda entorchada,it;es,Les cordes des basses.
+g026,cordes,chœur,unison,Chor,,,de,Les deux ou trois cordes d'une même note.
+g027,cordes,plan de cordes,string scale,Mensur,,,,"Longueurs, diamètres et tensions de toutes les cordes."
+g028,cordes,point de frappe,strike point,Anschlagpunkt,,,de,
+g029,cordes,tension,tension,Zugkraft,tensione,tensión,de,
+g030,cordes,inharmonicité,inharmonicity,Inharmonizität,inarmonicità,inarmonicidad,,
+g031,clavier,clavier,keyboard,Klaviatur,tastiera,teclado,,
+g032,clavier,touche,key,Taste,tasto,tecla,,
+g033,clavier,châssis de clavier,key frame,Klaviaturrahmen,,,,
+g034,clavier,barre de balancier,balance rail,Waagebalken,,,,
+g035,clavier,pointe de balancier,balance pin,Waagebalkenstift,,,,
+g036,clavier,pointe d'enfoncement,front rail pin,Vorderstift,,,de,Aussi « pointe de guide ».
+g037,clavier,mouche,punching,Scheibe,,,de,Rondelle de feutre ou de papier sous la touche.
+g038,clavier,casimir,bushing cloth,Kasimir,,,,Le drap des garnitures de mortaises et d'axes.
+g039,clavier,enfoncement,key dip,Tastentiefgang,,calado,de;es,La course de la touche.
+g040,clavier,plomb,key lead,Tastenblei,,plomo,,
+g041,clavier,revêtement,keytop,Tastenbelag,,,,
+g042,clavier,pilote,capstan,Pilote,pilota,,it,La vis réglable par laquelle la touche pousse la mécanique.
+g043,mecanique,mécanique,action,Mechanik,meccanica,mecánica,,
+g044,mecanique,chevalet (de mécanique),wippen,Hebeglied,cavalletto,báscula,it;es,FAUX AMI : voir « chevalet (de table) ». S'écrit aussi « whippen ».
+g045,mecanique,bâton d'échappement,jack,Stoßzunge,spingitore,,it,
+g046,mecanique,bouton d'échappement,let-off button,Auslösepuppe,,,,
+g047,mecanique,échappement,let-off,Auslösung,scappamento,escape,it;es,Le réglage : la distance à la corde où le marteau est lâché. Le mécanisme se dit « escapement ».
+g048,mecanique,noix,hammer butt,Hammernuss,noce,nuez,it;es,Piano droit.
+g049,mecanique,rouleau,knuckle,Hammerrolle,rullino,rodillo,it;es,Piano à queue.
+g050,mecanique,manche,hammer shank,Hammerstiel,,,,
+g051,mecanique,marteau,hammer,Hammer,martello,macillo,,
+g052,mecanique,tête de marteau,hammer head,Hammerkopf,testa del martello,cabeza del macillo,it;es,
+g053,mecanique,fourche,flange,Kapsel,forcola,,it,La pièce vissée qui porte l'axe.
+g054,mecanique,axe,center pin,Achse,perno,,de;it,
+g055,mecanique,attrape,backcheck,Fänger,paramartello,,it,
+g056,mecanique,contre-attrape,catcher,Gegenfänger,,,de,Piano droit.
+g057,mecanique,lanière,bridle strap,Bändchen,,,,
+g058,mecanique,levier de répétition,repetition lever,Repetierschenkel,leva di ripetizione,palanca de repetición,it;es,Piano à queue.
+g059,mecanique,ressort,spring,Feder,molla,muelle,,
+g060,mecanique,chasse,blow distance,Steighöhe,,,de,"La course du marteau, du repos à la corde."
+g061,mecanique,rechute,drop,Abnickung,,,de,Piano à queue.
+g062,mecanique,après-toucher,aftertouch,Nachdruck,,,,
+g063,mecanique,étouffoir,damper,Dämpfer,smorzatore,apagador,,
+g064,mecanique,lame d'étouffoir,damper lever,,,,,Piano droit.
+g065,mecanique,cuillère,damper spoon,Dämpferlöffel,cucchiaino,,it,Piano droit.
+g066,mecanique,barre de repos des marteaux,hammer rest rail,Hammerruheleiste,,,de,
+g067,mecanique,barre des fourches,action rail,Mechanikbalken,,,de,Aussi « sommier de mécanique ».
+g068,mecanique,poids de toucher,touchweight,Spielgewicht,,,de,
+g069,mecanique,poids de descente,downweight,Niedergewicht,,,,
+g070,mecanique,poids de remontée,upweight,Aufgewicht,,,,
+g071,pedales,pédale forte,sustain pedal,Fortepedal,pedale di risonanza,pedal de resonancia,it;es,Aussi « damper pedal ».
+g072,pedales,pédale douce,soft pedal,Pianopedal,,,de,« Una corda » sur un piano à queue.
+g073,pedales,sourdine,practice pedal,Moderator,sordina,sordina,,
+g074,pedales,pédale tonale,sostenuto pedal,Tonhaltepedal,pedale tonale,pedal tonal,it;es,
+g075,travail,accord,tuning,Stimmung,accordatura,afinación,,
+g076,travail,réglage,regulation,Regulierung,regolazione,regulación,,
+g077,travail,harmonisation,voicing,Intonation,intonazione,armonización,es,"FAUX AMI : en allemand et en italien, le mot ressemble à « intonation »."
+g078,travail,clé d'accord,tuning lever,Stimmhammer,chiave per accordare,llave de afinar,it;es,Aussi « tuning hammer ».
+g079,travail,diapason,pitch,Kammerton,diapason,diapasón,,"La hauteur de référence. L'outil se dit « tuning fork », « Stimmgabel »."
+g080,travail,tempérament,temperament,Temperatur,temperamento,temperamento,de,
+g081,travail,battement,beat,Schwebung,battimento,batimiento,,
+g082,travail,octave,octave,Oktave,ottava,octava,,
+g083,materiaux,érable,maple,Ahorn,acero,arce,,
+g084,materiaux,charme,hornbeam,Hainbuche,carpino,carpe,,
+g085,materiaux,hêtre,beech,Buche,faggio,haya,,
+g086,materiaux,feutre,felt,Filz,feltro,fieltro,,
+g087,materiaux,drap,action cloth,Tuch,panno,paño,de,
+g088,materiaux,peau,leather (buckskin),Leder,pelle,piel,,Le daim de la noix et de l'attrape.
+g089,materiaux,graphite,graphite,Graphit,grafite,grafito,,

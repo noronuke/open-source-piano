@@ -1,0 +1,63 @@
+name: Mesure / Measurement
+description: Une cote relevée sur un piano. A dimension measured on a piano.
+title: "[Mesure] "
+labels: ["mesure"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Les cotes à relever en premier sont dans [`mesures/campagne.md`](https://github.com/noronuke/open-source-piano/blob/main/mesures/campagne.md). Une mesure est un fait : elle est libre. Ne donnez ni le nom du propriétaire ni le numéro de série.
+
+        Thank you! The first dimensions to measure are listed in [`mesures/campagne.md`](https://github.com/noronuke/open-source-piano/blob/main/mesures/campagne.md). A measurement is a fact: it is free. Do not give the owner's name or the serial number.
+  - type: input
+    id: instrument
+    attributes:
+      label: Instrument
+      description: Droit ou queue, marque, modèle, année ou décennie. Upright or grand, make, model, year or decade.
+      placeholder: "piano droit, marque, modèle, années 1980 / upright, make, model, 1980s"
+    validations:
+      required: true
+  - type: input
+    id: touche
+    attributes:
+      label: Touche mesurée / Key measured
+      description: Numéro de 1 à 88 et nom international. Number from 1 to 88 and international name.
+      placeholder: "40, C4"
+    validations:
+      required: true
+  - type: input
+    id: outil
+    attributes:
+      label: Outil / Tool
+      placeholder: "pied à coulisse au 1/10 / caliper to 0.1 mm"
+    validations:
+      required: true
+  - type: textarea
+    id: cotes
+    attributes:
+      label: Cotes / Dimensions
+      description: Numéro de la liste, valeur en millimètres, trois mesures si possible. Number from the list, value in millimetres, three readings if possible.
+      placeholder: |
+        N° 1 : … mm / … mm / … mm
+        N° 2 : … mm
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Vos propres photos, avec une règle ou du papier millimétré, prises bien de face. Glissez-les ici. Your own photos, with a ruler or graph paper, taken square on. Drag them here.
+  - type: textarea
+    id: remarques
+    attributes:
+      label: Remarques / Remarks
+      description: Doutes, usure, pièce remplacée. Doubts, wear, replaced part.
+  - type: checkboxes
+    id: provenance
+    attributes:
+      label: Provenance
+      options:
+        - label: "Ce sont mes propres mesures et photos ; je les donne sous les licences du projet (CERN-OHL-S-2.0 pour les cotes, CC BY-SA 4.0 pour les photos). These are my own measurements and photos; I give them under the project's licences."
+          required: true
+        - label: "Je n'ai donné ni le nom du propriétaire ni le numéro de série. I have given neither the owner's name nor the serial number."
+          required: true

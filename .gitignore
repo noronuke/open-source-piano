@@ -1,0 +1,9 @@
+# Ce qui se refabrique à partir des sources ne s'enregistre pas
+/fabrique/
+__pycache__/
+*.pyc
+*.FCStd1
+*.FCBak
+.DS_Store
+._*
+.env

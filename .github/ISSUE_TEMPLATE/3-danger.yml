@@ -1,0 +1,28 @@
+name: Danger
+description: Un danger dans un plan ou un texte. A hazard in a drawing or a text.
+title: "Danger : "
+labels: ["danger"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci : c'est la contribution la plus utile qui soit. Les cordes d'un piano tirent ensemble quinze à vingt tonnes. Voir [`DANGERS.md`](https://github.com/noronuke/open-source-piano/blob/main/DANGERS.md).
+
+        Thank you: this is the most useful contribution there is. A piano's strings pull fifteen to twenty tonnes together. See [`DANGERS.md`](https://github.com/noronuke/open-source-piano/blob/main/DANGERS.md).
+  - type: input
+    id: fichier
+    attributes:
+      label: Fichier ou passage concerné / File or section concerned
+      placeholder: "barrage/recherche/…"
+    validations:
+      required: true
+  - type: textarea
+    id: risque
+    attributes:
+      label: Ce qui peut arriver / What could happen
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Ce que vous proposez / What you suggest

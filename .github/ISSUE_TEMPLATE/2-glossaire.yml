@@ -1,0 +1,40 @@
+name: Glossaire / Glossary
+description: Corriger ou ajouter des termes dans votre langue. Correct or add piano terms in your language.
+title: "[Glossaire] "
+labels: ["glossaire"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Le glossaire est dans [`glossaire/glossaire.csv`](https://github.com/noronuke/open-source-piano/blob/main/glossaire/glossaire.csv). Une case vide vaut mieux qu'un mot inventé.
+
+        The glossary is in [`glossaire/glossaire.csv`](https://github.com/noronuke/open-source-piano/blob/main/glossaire/glossaire.csv). An empty cell is better than an invented word.
+  - type: input
+    id: langue
+    attributes:
+      label: Langue / Language
+      placeholder: "allemand / German"
+    validations:
+      required: true
+  - type: textarea
+    id: termes
+    attributes:
+      label: Termes / Terms
+      description: Une ligne par terme, le numéro ou le mot français, puis le vôtre. One line per term, the id or the French word, then yours.
+      placeholder: |
+        g045 bâton d'échappement = Stoßzunge
+        marteau = Hammer
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: D'où tenez-vous ces mots ? / Where do these words come from?
+      description: Votre atelier, votre école, un catalogue (sans en recopier les pages). Your workshop, your school, a catalogue (without copying its pages).
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - label: "Je donne ces termes sous la licence CC BY-SA 4.0. I give these terms under the CC BY-SA 4.0 licence."
+          required: true

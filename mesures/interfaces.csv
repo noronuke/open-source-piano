@@ -1,0 +1,7 @@
+id,cote,entre,valeur,unite,confiance,source,etat
+i001,Enfoncement de la touche,clavier;mecanique,10,mm,réglage standard,Valeur de réglage usuelle,à confirmer par le projet
+i002,Du bout arrière de la touche à l'axe du pilote,clavier;mecanique,,mm,,,à mesurer
+i003,Du plateau de clavier au dessus de la touche blanche,clavier;meuble,,mm,,,à mesurer : varie selon le modèle et l'époque
+i004,"Chasse : distance du marteau à la corde, au repos",mecanique;cordes,47,mm,réglage standard,Valeur de réglage usuelle (46 à 48),à confirmer par le projet
+i005,Hauteur du point de frappe au-dessus du plateau de clavier,mecanique;cordes;barrage,,mm,,,à calculer par le modèle de la mécanique d'étude
+i006,Du bord avant de la touche au plan des cordes,mecanique;cordes;barrage;meuble,,mm,,,à calculer par le modèle de la mécanique d'étude

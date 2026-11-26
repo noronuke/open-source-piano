@@ -1,0 +1,14 @@
+# Les fichiers de CAO et d'impression 3D sont binaires pour git : pas de comparaison ligne à ligne.
+# Pas de Git LFS : les exports (.step, .stl, .glb, .pdf) se joignent aux versions publiées, pas à
+# l'historique (voir docs/formats.md). Le dépôt reste léger et se clone sans outil particulier.
+*.step  binary
+*.stp   binary
+*.FCStd binary
+*.glb   binary
+*.3mf   binary
+*.stl   binary
+*.pdf   binary
+*.csv   text eol=lf
+*.md    text eol=lf
+*.py    text eol=lf
+*.svg   text eol=lf
