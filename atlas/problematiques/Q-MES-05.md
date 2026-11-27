@@ -42,7 +42,7 @@ Spectres, décroissances, stabilité d'accord sur le banc.
 
 ## Sources
 
-- [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/)
+- [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/contents.html)
 
 ## Pour s'y mettre
 

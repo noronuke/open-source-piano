@@ -19,7 +19,7 @@ Une grande partie des pianos du monde vit dans des climats chauds, humides ou tr
 
 ## Ce qu'on sait déjà
 
-Les fabricants proposent des versions « tropicalisées » (traitements, colles, garnitures, protections contre les insectes), sans détail public.
+Les fabricants proposent des versions « tropicalisées » (traitements, colles, garnitures, protections contre les insectes), rarement détaillées. Un exemple documenté : le piano droit militaire de 1942 devait supporter l'humidité du Pacifique sud ; il avait une colle résistante à l'eau et un traitement insecticide, et, pour durer, des touches en celluloïd et des basses filées de fer doux au lieu du cuivre (Wikipédia, Victory Vertical).
 
 ## Pistes pour commencer
 
@@ -43,6 +43,7 @@ Suivi de pianos en climat extrême, corrosion des cordes, moisissures.
 
 - [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 - [Wikipédia (en), Equilibrium moisture content](https://en.wikipedia.org/wiki/Equilibrium_moisture_content)
+- [Wikipédia (en), Victory Vertical (piano droit militaire de 1942)](https://en.wikipedia.org/wiki/Victory_Vertical)
 
 ## Pour s'y mettre
 

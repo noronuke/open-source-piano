@@ -864,8 +864,8 @@
      "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
     },
     {
-     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016",
-     "url": "https://acousticstoday.org/the-invention-and-evolution-of-the-piano/"
+     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016 (numéro en ligne, article à partir de la page 14)",
+     "url": "https://acousticstoday.org/issues/2016AT/2016Spring/files/basic-html/page14.html"
     }
    ]
   },
@@ -924,8 +924,8 @@
    ],
    "sources": [
     {
-     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016",
-     "url": "https://acousticstoday.org/the-invention-and-evolution-of-the-piano/"
+     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016 (numéro en ligne, article à partir de la page 14)",
+     "url": "https://acousticstoday.org/issues/2016AT/2016Spring/files/basic-html/page14.html"
     },
     {
      "titre": "Wikipédia (en), Piano wire",
@@ -954,8 +954,8 @@
    ],
    "sources": [
     {
-     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016",
-     "url": "https://acousticstoday.org/the-invention-and-evolution-of-the-piano/"
+     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016 (numéro en ligne, article à partir de la page 14)",
+     "url": "https://acousticstoday.org/issues/2016AT/2016Spring/files/basic-html/page14.html"
     }
    ]
   },
@@ -2441,7 +2441,7 @@
     },
     {
      "titre": "Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
-     "url": "https://www.speech.kth.se/music/5_lectures/"
+     "url": "https://www.speech.kth.se/music/5_lectures/contents.html"
     },
     {
      "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
@@ -2458,7 +2458,7 @@
    "etat_de_l_art": "La raideur de la corde rend ses partiels plus aigus que les harmoniques exacts (Fletcher 1964). Conklin (partie III) décrit la conception du plan de cordes ; les techniciens utilisent des logiciels de calcul de plans de cordes, souvent non libres.",
    "pistes": [
     "Outil libre de calcul de plan de cordes : longueur, diamètre, tension, contrainte, B par note, avec courbes",
-    "Critères explicites : tension régulière, contrainte de 30 à 60 % de la rupture, B progressif",
+    "Critères explicites : tension régulière, contrainte en fraction de la rupture du fil (fourchette à justifier ; l'exemple calculé du La 440 Hz est à 32 à 35 %), B progressif",
     "Étude de la transition filées-lisses : chevalet séparé, longueurs, B des deux côtés"
    ],
    "calculs": "Fréquence : f1 = (1 / 2L) racine(T / mu), mu = rho pi d^2 / 4. Inharmonicité : fn = n f1 racine(1 + B n^2), B = pi^3 E d^4 / (64 T L^2). Contrainte : sigma = 4T / (pi d^2). Exemple calculé pour un La 440 Hz, avec des cotes indicatives : L = 0,39 m, d = 1 mm et rho = 7850 kg/m3 (norme ASTM A228) donnent mu = 6,2 g/m, T = 4 L^2 f^2 mu = 726 N et sigma = 924 MPa, soit 32 à 35 % de la rupture d'un fil de 2 620 à 2 930 MPa (Wikipédia, Piano wire) ; avec E = 207 GPa, B = 9 x 10^-4.",
@@ -2664,7 +2664,7 @@
     },
     {
      "titre": "Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
-     "url": "https://www.speech.kth.se/music/5_lectures/"
+     "url": "https://www.speech.kth.se/music/5_lectures/contents.html"
     },
     {
      "titre": "Giordano N., Physics of the Piano, Oxford University Press, 2010",
@@ -3231,7 +3231,7 @@
     "Étudier la part de charge reprise par le bois",
     "Structures allégées (caissons, lamellé)"
    ],
-   "calculs": "Raideur relative : comparer E I des poteaux et du cadre ; le bois (E de 10 GPa) contribue peu à la raideur face à la fonte (E de l'ordre de 100 GPa) à section égale.",
+   "calculs": "Raideur relative : comparer E I des poteaux et du cadre ; à section égale, le bois (E de l'ordre de 10 GPa dans le sens du fil, Wood Handbook) contribue peu face à la fonte grise (E de 69 à 145 GPa selon la classe, Wikipédia, Gray iron).",
    "mesures": "Déformations avec jauges lors de l'accord et des variations d'humidité.",
    "competences": [
     "C-RDM",
@@ -3244,6 +3244,14 @@
     {
      "titre": "Conklin H. A., Design and tone in the mechanoacoustic piano. Part II: Piano structure, JASA 100, 1996",
      "url": ""
+    },
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": "https://research.fs.usda.gov/treesearch/62200"
+    },
+    {
+     "titre": "Wikipédia (en), Gray iron (classes ASTM A48, d'après Schweitzer 2003)",
+     "url": "https://en.wikipedia.org/wiki/Gray_iron"
     }
    ]
   },
@@ -3375,12 +3383,12 @@
    "titre": "Piano démontable et transportable",
    "systeme": "S-MEU",
    "enonce": "Peut-on concevoir un piano dont les sous-ensembles se séparent pour le transport et le montage par deux personnes, sans perdre en tenue d'accord ?",
-   "pourquoi": "Un piano pèse de 200 à 500 kg ; le transport coûte cher et blesse. Un piano libre pourrait aller là où les pianos ne vont pas, s'il se démonte.",
-   "etat_de_l_art": "Quelques pianos de voyage ou démontables ont existé historiquement ; l'accord doit tenir malgré les liaisons démontables, ce qui pousse à garder la structure tendue d'un seul bloc.",
+   "pourquoi": "Un petit droit pèse déjà de l'ordre de 136 kg et un queue de concert environ 480 kg (Wikipédia, Piano) ; le transport coûte cher et blesse. Un piano libre pourrait aller là où les pianos ne vont pas, s'il se démonte.",
+   "etat_de_l_art": "Exemple documenté de piano conçu pour le transport : un droit de 1942 destiné aux troupes, de 102 cm de haut et 206 kg, porté par quatre hommes grâce à des poignées sous la sole, sans pieds, transportable par bateau ou par avion (Wikipédia, Victory Vertical). Il n'était pas démontable. L'accord doit tenir malgré les liaisons démontables, ce qui pousse à garder la structure tendue d'un seul bloc.",
    "pistes": [
     "Découper en sous-ensembles : bloc tendu (cadre, sommier, table), mécanique et clavier, meuble",
     "Liaisons démontables avec positionnement précis (pions, butées)",
-    "Viser des sous-ensembles de moins de 50 kg"
+    "Viser des sous-ensembles de moins de 50 kg, portables à deux : le Code du travail limite le port habituel à 55 kg par travailleur sauf aptitude médicale (jamais plus de 105 kg), et à 25 kg pour les travailleuses (article R4541-9)"
    ],
    "calculs": "Masse par sous-ensemble ; raideur des liaisons démontables comparée à celle de la structure.",
    "mesures": "Masse, temps de montage, dérive d'accord après démontage et remontage.",
@@ -3392,7 +3400,20 @@
    ],
    "difficulte": 4,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Piano",
+     "url": "https://en.wikipedia.org/wiki/Piano"
+    },
+    {
+     "titre": "Wikipédia (en), Victory Vertical (piano droit militaire de 1942)",
+     "url": "https://en.wikipedia.org/wiki/Victory_Vertical"
+    },
+    {
+     "titre": "Code du travail, article R4541-9 (manutention manuelle de charges)",
+     "url": "https://code.travail.gouv.fr/code-du-travail/r4541-9"
+    }
+   ]
   },
   {
    "id": "Q-MAT-01",
@@ -3417,8 +3438,8 @@
    "statut": "ouvert",
    "sources": [
     {
-     "titre": "Wikipédia (en), Hide glue",
-     "url": "https://en.wikipedia.org/wiki/Hide_glue"
+     "titre": "Wikipédia (en), Animal glue (section Hide glue)",
+     "url": "https://en.wikipedia.org/wiki/Animal_glue#Hide_glue"
     },
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
@@ -3521,7 +3542,7 @@
    "systeme": "S-MAT",
    "enonce": "Quels gabarits et quelles gammes d'usinage permettent de fabriquer une mécanique ou un clavier avec une fraiseuse numérique d'atelier ?",
    "pourquoi": "La fabrication est ce qui sépare un plan d'un piano. Des gammes d'usinage ouvertes permettraient à un atelier équipé d'une fraiseuse numérique de produire des pièces régulières.",
-   "etat_de_l_art": "Les fabricants industriels utilisent machines spéciales et gabarits non publiés. Des ateliers numériques ouverts existent pour le mobilier et l'instrument de musique.",
+   "etat_de_l_art": "Les fabricants industriels utilisent machines spéciales et gabarits non publiés. Des ateliers ouverts de fabrication numérique (fab labs) existent un peu partout ; pour le mobilier, une initiative a diffusé sous licence Creative Commons des modèles taillés à la fraiseuse numérique pour être fabriqués près de l'acheteur, avant de cesser de partager ses fichiers vers 2020 (Wikipédia, Opendesk). La définition du matériel libre exige des fichiers de conception dans le format qui sert à les modifier (OSHWA).",
    "pistes": [
     "Gammes d'usinage libres pour la touche, le chevalet de mécanique, la noix",
     "Gabarits de perçage des axes",
@@ -3536,7 +3557,24 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Fab lab",
+     "url": "https://en.wikipedia.org/wiki/Fab_lab"
+    },
+    {
+     "titre": "Wikipédia (en), Opendesk (mobilier libre taillé à la fraiseuse numérique)",
+     "url": "https://en.wikipedia.org/wiki/Opendesk"
+    },
+    {
+     "titre": "Wikipédia (en), Jig (tool)",
+     "url": "https://en.wikipedia.org/wiki/Jig_(tool)"
+    },
+    {
+     "titre": "Open Source Hardware Association, Open Source Hardware Definition 1.0",
+     "url": "https://www.oshwa.org/definition/"
+    }
+   ]
   },
   {
    "id": "Q-MAT-06",
@@ -3572,7 +3610,7 @@
    "systeme": "S-MAT",
    "enonce": "Que coûte chaque sous-ensemble, où sont les postes chers, et quelles décisions de conception font baisser le coût sans dégrader l'instrument ?",
    "pourquoi": "Pour que le piano libre existe, il faut qu'il soit fabricable à un coût raisonnable en petite série. Savoir où va l'argent oriente toutes les décisions.",
-   "etat_de_l_art": "Les coûts industriels ne sont pas publiés ; les prix des pièces détachées donnent une borne. La nomenclature du projet est à construire.",
+   "etat_de_l_art": "Les coûts industriels ne sont pas publiés ; les prix des pièces détachées donnent une borne. Un repère historique : le piano droit militaire de 1942, conçu pour n'employer que 10 % du métal d'un piano ordinaire, coûtait moins de 500 dollars de l'époque à fabriquer (Wikipédia, Victory Vertical). La fabrication pas à pas d'un queue de concert est racontée par Barron (2006). La nomenclature du projet est à construire.",
    "pistes": [
     "Nomenclature ouverte avec temps et coûts estimés par pièce",
     "Identifier les dix pièces les plus chères à fabriquer",
@@ -3587,7 +3625,24 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Bill of materials",
+     "url": "https://en.wikipedia.org/wiki/Bill_of_materials"
+    },
+    {
+     "titre": "Wikipédia (en), Victory Vertical (piano droit militaire de 1942)",
+     "url": "https://en.wikipedia.org/wiki/Victory_Vertical"
+    },
+    {
+     "titre": "Barron J., Piano: The Making of a Steinway Concert Grand, Holt, 2006",
+     "url": ""
+    },
+    {
+     "titre": "Open Source Hardware Association, Open Source Hardware Definition 1.0",
+     "url": "https://www.oshwa.org/definition/"
+    }
+   ]
   },
   {
    "id": "Q-MES-01",
@@ -3635,7 +3690,7 @@
    "etat_de_l_art": "Askenfelt et Jansson ont instrumenté une mécanique ; les systèmes de reproduction utilisent des capteurs optiques sous les touches et les marteaux.",
    "pistes": [
     "Capteurs optiques réfléchissants peu coûteux sous touche et marteau",
-    "Acquisition rapide (plus de 1 kHz) et logiciel libre",
+    "Acquisition rapide et logiciel libre : pour suivre le marteau à 0,1 mm près à 5 m/s, il faut un point toutes les 20 microsecondes, soit 50 kHz (voir le calcul)",
     "Vidéo rapide par téléphone en complément"
    ],
    "calculs": "Vitesse du marteau : dérivée de la position ; résolution temporelle nécessaire pour 5 m/s et 0,1 mm : 20 microsecondes.",
@@ -3752,7 +3807,7 @@
    "sources": [
     {
      "titre": "Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
-     "url": "https://www.speech.kth.se/music/5_lectures/"
+     "url": "https://www.speech.kth.se/music/5_lectures/contents.html"
     }
    ]
   },
@@ -3902,7 +3957,7 @@
    "systeme": "S-ENV",
    "enonce": "Quelles adaptations pour un piano en climat tropical, très sec ou au bord de la mer (corrosion, moisissures, insectes, colles) ?",
    "pourquoi": "Une grande partie des pianos du monde vit dans des climats chauds, humides ou très secs, loin d'un atelier. Un piano libre devrait y tenir.",
-   "etat_de_l_art": "Les fabricants proposent des versions « tropicalisées » (traitements, colles, garnitures, protections contre les insectes), sans détail public.",
+   "etat_de_l_art": "Les fabricants proposent des versions « tropicalisées » (traitements, colles, garnitures, protections contre les insectes), rarement détaillées. Un exemple documenté : le piano droit militaire de 1942 devait supporter l'humidité du Pacifique sud ; il avait une colle résistante à l'eau et un traitement insecticide, et, pour durer, des touches en celluloïd et des basses filées de fer doux au lieu du cuivre (Wikipédia, Victory Vertical).",
    "pistes": [
     "Liste des points faibles en climat tropical et sec",
     "Choix de matériaux et de traitements par climat",
@@ -3925,6 +3980,10 @@
     {
      "titre": "Wikipédia (en), Equilibrium moisture content",
      "url": "https://en.wikipedia.org/wiki/Equilibrium_moisture_content"
+    },
+    {
+     "titre": "Wikipédia (en), Victory Vertical (piano droit militaire de 1942)",
+     "url": "https://en.wikipedia.org/wiki/Victory_Vertical"
     }
    ]
   },

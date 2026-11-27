@@ -19,7 +19,7 @@ La fabrication est ce qui sépare un plan d'un piano. Des gammes d'usinage ouver
 
 ## Ce qu'on sait déjà
 
-Les fabricants industriels utilisent machines spéciales et gabarits non publiés. Des ateliers numériques ouverts existent pour le mobilier et l'instrument de musique.
+Les fabricants industriels utilisent machines spéciales et gabarits non publiés. Des ateliers ouverts de fabrication numérique (fab labs) existent un peu partout ; pour le mobilier, une initiative a diffusé sous licence Creative Commons des modèles taillés à la fraiseuse numérique pour être fabriqués près de l'acheteur, avant de cesser de partager ses fichiers vers 2020 (Wikipédia, Opendesk). La définition du matériel libre exige des fichiers de conception dans le format qui sert à les modifier (OSHWA).
 
 ## Pistes pour commencer
 
@@ -40,6 +40,13 @@ Dimensions réelles des pièces usinées, dispersion, temps.
 - P-CLA-TOUCHE : Touche (Key), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-CHASSIS : Châssis de clavier (Key frame), voir [Clavier](../systemes/S-CLA.md)
 - P-MEC-BASCULE-Q : Chevalet à répétition double (Grand repetition wippen), voir [Mécanique](../systemes/S-MEC.md)
+
+## Sources
+
+- [Wikipédia (en), Fab lab](https://en.wikipedia.org/wiki/Fab_lab)
+- [Wikipédia (en), Opendesk (mobilier libre taillé à la fraiseuse numérique)](https://en.wikipedia.org/wiki/Opendesk)
+- [Wikipédia (en), Jig (tool)](https://en.wikipedia.org/wiki/Jig_(tool))
+- [Open Source Hardware Association, Open Source Hardware Definition 1.0](https://www.oshwa.org/definition/)
 
 ## Pour s'y mettre
 

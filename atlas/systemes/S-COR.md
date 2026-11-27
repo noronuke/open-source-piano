@@ -39,7 +39,7 @@ Le plan de cordes (longueurs, diamètres, tensions), les cordes lisses et filée
 
 ## Sources des pièces
 
-- P-COR-LISSE (Corde lisse) : [Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016](https://acousticstoday.org/the-invention-and-evolution-of-the-piano/) ; [Wikipédia (en), Piano wire](https://en.wikipedia.org/wiki/Piano_wire) ; [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
-- P-COR-FILEE (Corde filée) : [Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016](https://acousticstoday.org/the-invention-and-evolution-of-the-piano/)
+- P-COR-LISSE (Corde lisse) : [Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016 (numéro en ligne, article à partir de la page 14)](https://acousticstoday.org/issues/2016AT/2016Spring/files/basic-html/page14.html) ; [Wikipédia (en), Piano wire](https://en.wikipedia.org/wiki/Piano_wire) ; [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
+- P-COR-FILEE (Corde filée) : [Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016 (numéro en ligne, article à partir de la page 14)](https://acousticstoday.org/issues/2016AT/2016Spring/files/basic-html/page14.html)
 - P-COR-CHEVILLE (Cheville d'accord) : [Trinkle C., Pin block, brevet US 2 736 224, 1956](https://patents.google.com/patent/US2736224A/en)
 - P-COR-SOMMIER (Sommier de chevilles) : [Trinkle C., Pin block, brevet US 2 736 224, 1956](https://patents.google.com/patent/US2736224A/en)

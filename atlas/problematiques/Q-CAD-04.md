@@ -29,7 +29,7 @@ Barrages à poteaux massifs dans les droits, ceinture lamellée et poutres dans 
 
 ## Calculs à faire
 
-Raideur relative : comparer E I des poteaux et du cadre ; le bois (E de 10 GPa) contribue peu à la raideur face à la fonte (E de l'ordre de 100 GPa) à section égale.
+Raideur relative : comparer E I des poteaux et du cadre ; à section égale, le bois (E de l'ordre de 10 GPa dans le sens du fil, Wood Handbook) contribue peu face à la fonte grise (E de 69 à 145 GPa selon la classe, Wikipédia, Gray iron).
 
 ## Mesures à faire
 
@@ -44,6 +44,8 @@ Déformations avec jauges lors de l'accord et des variations d'humidité.
 ## Sources
 
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part II: Piano structure, JASA 100, 1996
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
+- [Wikipédia (en), Gray iron (classes ASTM A48, d'après Schweitzer 2003)](https://en.wikipedia.org/wiki/Gray_iron)
 
 ## Pour s'y mettre
 

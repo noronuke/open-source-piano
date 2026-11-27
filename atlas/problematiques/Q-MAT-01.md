@@ -43,7 +43,7 @@ Cisaillement de joints, démontage à la chaleur, vieillissement accéléré.
 
 ## Sources
 
-- [Wikipédia (en), Hide glue](https://en.wikipedia.org/wiki/Hide_glue)
+- [Wikipédia (en), Animal glue (section Hide glue)](https://en.wikipedia.org/wiki/Animal_glue#Hide_glue)
 - [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 
 ## Pour s'y mettre

@@ -44,7 +44,7 @@ Masse des marteaux, point de frappe réel, spectre de chaque note.
 
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part I: Piano hammers and tonal effects, JASA 99, 1996
 - Chaigne A., Askenfelt A., Numerical simulations of piano strings, JASA 95, 1994
-- [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/)
+- [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/contents.html)
 - [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
 
 ## Pour s'y mettre

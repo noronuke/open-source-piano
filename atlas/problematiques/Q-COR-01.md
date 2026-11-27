@@ -24,7 +24,7 @@ La raideur de la corde rend ses partiels plus aigus que les harmoniques exacts (
 ## Pistes pour commencer
 
 - Outil libre de calcul de plan de cordes : longueur, diamètre, tension, contrainte, B par note, avec courbes
-- Critères explicites : tension régulière, contrainte de 30 à 60 % de la rupture, B progressif
+- Critères explicites : tension régulière, contrainte en fraction de la rupture du fil (fourchette à justifier ; l'exemple calculé du La 440 Hz est à 32 à 35 %), B progressif
 - Étude de la transition filées-lisses : chevalet séparé, longueurs, B des deux côtés
 
 ## Calculs à faire

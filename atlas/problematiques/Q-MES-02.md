@@ -24,7 +24,7 @@ Askenfelt et Jansson ont instrumenté une mécanique ; les systèmes de reproduc
 ## Pistes pour commencer
 
 - Capteurs optiques réfléchissants peu coûteux sous touche et marteau
-- Acquisition rapide (plus de 1 kHz) et logiciel libre
+- Acquisition rapide et logiciel libre : pour suivre le marteau à 0,1 mm près à 5 m/s, il faut un point toutes les 20 microsecondes, soit 50 kHz (voir le calcul)
 - Vidéo rapide par téléphone en complément
 
 ## Calculs à faire

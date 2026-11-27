@@ -43,7 +43,7 @@ Enveloppes de décroissance avec unissons justes et légèrement désaccordés.
 ## Sources
 
 - Weinreich G., Coupled piano strings, JASA 62, 1977
-- [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/)
+- [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/contents.html)
 - Giordano N., Physics of the Piano, Oxford University Press, 2010
 
 ## Pour s'y mettre
