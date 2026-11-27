@@ -39,6 +39,7 @@ Signal de la corde (micro ou capteur) avant et après la retombée de l'étouffo
 
 - P-MEC-CUILLER : Cuillère (Damper spoon), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-LEVIER-ETF : Levier d'étouffoir de droit (Upright damper lever), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-FIL-ETF-D : Fil d'étouffoir de droit (Upright damper wire), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-TETE-ETF : Tête d'étouffoir (Damper head (block)), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-FEUTRE-ETF : Feutre d'étouffoir (Damper felt), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-RESS-ETF : Ressort d'étouffoir (Damper spring), voir [Mécanique](../systemes/S-MEC.md)

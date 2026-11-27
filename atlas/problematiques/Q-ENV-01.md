@@ -39,6 +39,7 @@ Humidité relative et température ambiantes, humidité du bois, accord, frottem
 
 - P-CLA-TOUCHE : Touche (Key), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-CHASSIS : Châssis de clavier (Key frame), voir [Clavier](../systemes/S-CLA.md)
+- P-CLA-BARRES-GA : Barre de guide et barre arrière (Front rail and back rail), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-GARN-MORT : Garniture de mortaise (Key bushing), voir [Clavier](../systemes/S-CLA.md)
 - P-MEC-FOURCHE : Fourche (Flange), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-GARN-AXE : Garniture d'axe (Centre pin bushing), voir [Mécanique](../systemes/S-MEC.md)

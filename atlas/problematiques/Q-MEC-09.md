@@ -41,6 +41,7 @@ Raideur et force de précontrainte de chaque ressort, perte de force après cycl
 - P-MEC-RESS-NOIX : Ressort de rappel de marteau (Butt spring), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-RESS-ETF : Ressort d'étouffoir (Damper spring), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-RESS-REP : Ressort de répétition (Repetition spring), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-RESS-AIDE : Ressort d'aide du chevalet (Wippen assist spring), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEU-RESS-PED : Ressorts de pédale (Pedal springs), voir [Meuble et pédalier](../systemes/S-MEU.md)
 
 ## Sources

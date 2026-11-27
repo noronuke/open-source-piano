@@ -41,6 +41,8 @@ Poids d'enfoncement et de remontée de chaque touche, masse des marteaux, rappor
 - P-CLA-TOUCHE : Touche (Key), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-DIESE : Feinte (dièse) (Sharp (accidental)), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-PLOMB : Plomb de touche (Key lead), voir [Clavier](../systemes/S-CLA.md)
+- P-CLA-BARRE-BAL : Barre de balancier (Balance rail), voir [Clavier](../systemes/S-CLA.md)
+- P-MEC-RESS-AIDE : Ressort d'aide du chevalet (Wippen assist spring), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-PLOMB-ETF : Plomb de levier d'étouffoir (queue) (Damper underlever lead), voir [Mécanique](../systemes/S-MEC.md)
 - P-MES-POIDS : Jeu de poids de touche (Key weights), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
 

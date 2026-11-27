@@ -2,7 +2,7 @@
 
 # Atlas technique · Technical atlas
 
-Version du catalogue : 2026-11-27 · 10 systèmes, 109 pièces, 65 problématiques, 23 compétences.
+Version du catalogue : 2026-11-27 · 10 systèmes, 116 pièces, 65 problématiques, 23 compétences.
 
 ## Français
 
@@ -22,8 +22,8 @@ The atlas maps the piano as an engineering object: every part, what it does and 
 
 | Id | Système | System | Pièces | Problématiques |
 |---|---|---|---|---|
-| S-CLA | [Clavier](systemes/S-CLA.md) | Keyboard | 13 | 5 |
-| S-MEC | [Mécanique](systemes/S-MEC.md) | Action | 40 | 12 |
+| S-CLA | [Clavier](systemes/S-CLA.md) | Keyboard | 15 | 5 |
+| S-MEC | [Mécanique](systemes/S-MEC.md) | Action | 45 | 12 |
 | S-MAR | [Marteaux et feutres](systemes/S-MAR.md) | Hammers and felts | 5 | 4 |
 | S-COR | [Cordes et accord](systemes/S-COR.md) | Strings and tuning | 10 | 9 |
 | S-TAB | [Table d'harmonie, barres et chevalets](systemes/S-TAB.md) | Soundboard, ribs and bridges | 7 | 8 |

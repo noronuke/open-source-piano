@@ -156,6 +156,46 @@
    ]
   },
   {
+   "id": "P-CLA-BARRE-BAL",
+   "systeme": "S-CLA",
+   "nom": "Barre de balancier",
+   "nom_en": "Balance rail",
+   "fonction": "Barre du châssis où sont plantées les pointes de balancier ; chaque touche y bascule comme un levier. Sa position par rapport au pilote fixe le rapport de levier de la touche.",
+   "materiaux_actuels": "Bois ; rondelles de feutre et de papier sous chaque touche (voir P-CLA-RONDELLES).",
+   "ordres_de_grandeur": "Le trou de balancier de la touche est légèrement conique dans le sens de la touche, pour la laisser basculer sans jeu latéral (brevet US 4 685 371).",
+   "problematiques": [
+    "Q-CLA-01",
+    "Q-CLA-02",
+    "Q-MEC-10"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    }
+   ]
+  },
+  {
+   "id": "P-CLA-BARRES-GA",
+   "systeme": "S-CLA",
+   "nom": "Barre de guide et barre arrière",
+   "nom_en": "Front rail and back rail",
+   "fonction": "Les deux autres barres du châssis qui portent les touches : la barre de guide porte les pointes de guide et le feutre qui arrête la touche en fin de course ; la barre arrière porte le drap sur lequel la touche repose au repos.",
+   "materiaux_actuels": "Bois ou métal selon les barres ; garnies de feutre ou de drap (voir P-CLA-FEUTRE-AV et P-CLA-FEUTRE-AR).",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CLA-02",
+    "Q-MES-04",
+    "Q-ENV-01"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    }
+   ]
+  },
+  {
    "id": "P-CLA-POINTE-BAL",
    "systeme": "S-CLA",
    "nom": "Pointe de balancier",
@@ -229,6 +269,12 @@
    "problematiques": [
     "Q-MEC-02",
     "Q-MEC-01"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    }
    ]
   },
   {
@@ -274,7 +320,7 @@
    "nom": "Chevalet (bascule) de droit",
    "nom_en": "Upright wippen",
    "fonction": "Levier qui reçoit la poussée du pilote et porte l'échappement et la cuillère.",
-   "materiaux_actuels": "Charme, érable, parfois matériau composite ou plastique moulé.",
+   "materiaux_actuels": "Charme, érable, parfois matériau composite ou plastique moulé (le brevet US 7 335 829 cite la résine ABS ou le bois).",
    "ordres_de_grandeur": "Masse à relever à la balance (Q-MES-07) : aucune valeur sourcée pour l'instant.",
    "problematiques": [
     "Q-MEC-02",
@@ -282,6 +328,40 @@
     "Q-MEC-10",
     "Q-MEC-12",
     "Q-MAT-03"
+   ],
+   "sources": [
+    {
+     "titre": "Yoshisue K., Abe K., Bat for upright piano, brevet US 7 335 829, 2008 (description complète d'une note de droit)",
+     "url": "https://patents.google.com/patent/US7335829B2/en"
+    }
+   ]
+  },
+  {
+   "id": "P-MEC-TALON",
+   "systeme": "S-MEC",
+   "nom": "Talon du chevalet",
+   "nom_en": "Wippen heel (cushion)",
+   "fonction": "Dessous du chevalet où appuie le pilote de la touche ; sa garniture rend le contact silencieux et la forme du talon règle le glissement du pilote pendant la course.",
+   "materiaux_actuels": "Bois ou plastique du chevalet, garni de feutre ou de drap : dans une mécanique, chaque contact entre pièces mobiles a une face garnie de feutre ou de cuir (Askenfelt et Jansson).",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-02",
+    "Q-MEC-08",
+    "Q-MAT-02"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    },
+    {
+     "titre": "Yoshisue K., Abe K., Bat for upright piano, brevet US 7 335 829, 2008 (description complète d'une note de droit)",
+     "url": "https://patents.google.com/patent/US7335829B2/en"
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
+    }
    ]
   },
   {
@@ -434,6 +514,12 @@
    "problematiques": [
     "Q-MEC-07",
     "Q-MAT-06"
+   ],
+   "sources": [
+    {
+     "titre": "Yoshisue K., Abe K., Bat for upright piano, brevet US 7 335 829, 2008 (description complète d'une note de droit)",
+     "url": "https://patents.google.com/patent/US7335829B2/en"
+    }
    ]
   },
   {
@@ -536,6 +622,31 @@
    "problematiques": [
     "Q-MEC-06",
     "Q-MEC-01"
+   ],
+   "sources": [
+    {
+     "titre": "Yoshisue K., Abe K., Bat for upright piano, brevet US 7 335 829, 2008 (description complète d'une note de droit)",
+     "url": "https://patents.google.com/patent/US7335829B2/en"
+    }
+   ]
+  },
+  {
+   "id": "P-MEC-FIL-ETF-D",
+   "systeme": "S-MEC",
+   "nom": "Fil d'étouffoir de droit",
+   "nom_en": "Upright damper wire",
+   "fonction": "Tige plantée dans le levier d'étouffoir de droit, qui porte la tête d'étouffoir et fixe sa position face à la corde.",
+   "materiaux_actuels": "Fil métallique.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-MEC-10"
+   ],
+   "sources": [
+    {
+     "titre": "Yoshisue K., Abe K., Bat for upright piano, brevet US 7 335 829, 2008 (description complète d'une note de droit)",
+     "url": "https://patents.google.com/patent/US7335829B2/en"
+    }
    ]
   },
   {
@@ -574,6 +685,12 @@
    "problematiques": [
     "Q-MEC-06",
     "Q-MEC-09"
+   ],
+   "sources": [
+    {
+     "titre": "Yoshisue K., Abe K., Bat for upright piano, brevet US 7 335 829, 2008 (description complète d'une note de droit)",
+     "url": "https://patents.google.com/patent/US7335829B2/en"
+    }
    ]
   },
   {
@@ -628,6 +745,26 @@
    "problematiques": [
     "Q-MEC-04",
     "Q-MEC-09"
+   ]
+  },
+  {
+   "id": "P-MEC-RESS-AIDE",
+   "systeme": "S-MEC",
+   "nom": "Ressort d'aide du chevalet",
+   "nom_en": "Wippen assist spring",
+   "fonction": "Ressort ajouté au chevalet de queue qui porte une partie du poids des pièces : il baisse le poids d'enfoncement sans ajouter d'inertie et permet de retirer un ou deux plombs par touche (Igrec).",
+   "materiaux_actuels": "Fil d'acier à ressort ; d'autres dispositifs emploient des aimants (Igrec).",
+   "ordres_de_grandeur": "Exemple d'Igrec : un ressort réglé pour annuler les 18 g de « poids de rayon » du chevalet allège de 9 g le poids de touche (enfoncement, remontée et équilibre).",
+   "problematiques": [
+    "Q-CLA-03",
+    "Q-CLA-01",
+    "Q-MEC-09"
+   ],
+   "sources": [
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    }
    ]
   },
   {
@@ -696,6 +833,45 @@
    ]
   },
   {
+   "id": "P-MEC-VIS-LEVREP",
+   "systeme": "S-MEC",
+   "nom": "Vis de réglage du levier de répétition",
+   "nom_en": "Repetition lever regulating screw",
+   "fonction": "Vis à l'arrière du levier de répétition de queue, appuyée sur le chevalet par le ressort de répétition : elle règle la hauteur de repos du levier sous le rouleau.",
+   "materiaux_actuels": "Vis métallique, garniture au contact.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-04",
+    "Q-MES-04"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    }
+   ]
+  },
+  {
+   "id": "P-MEC-VIS-ECHQ",
+   "systeme": "S-MEC",
+   "nom": "Vis de réglage de l'échappement de queue",
+   "nom_en": "Jack regulating screw",
+   "fonction": "Vis du chevalet à répétition contre laquelle le ressort pousse l'échappement : elle règle la position de l'échappement sous le rouleau.",
+   "materiaux_actuels": "Vis métallique, garniture au contact.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MEC-04",
+    "Q-MES-04"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    }
+   ]
+  },
+  {
    "id": "P-MEC-ATTRAPE-Q",
    "systeme": "S-MEC",
    "nom": "Attrape de queue",
@@ -705,6 +881,12 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-MEC-07"
+   ],
+   "sources": [
+    {
+     "titre": "Levinson G. M., Grand piano action, brevet US 4 685 371, 1987 (description complète d'une note de queue)",
+     "url": "https://patents.google.com/patent/US4685371A/en"
+    }
    ]
   },
   {
@@ -1017,12 +1199,18 @@
    "systeme": "S-COR",
    "nom": "Barre de pression (capodastre)",
    "nom_en": "Pressure bar (capo d'astro)",
-   "fonction": "Barre qui appuie les cordes des aigus sur un sillet venu de fonte, à la place des agrafes.",
+   "fonction": "Terminaison des cordes des aigus à la place des agrafes, souvent venue de fonte avec le cadre ; elle a permis de frapper les cordes de l'extrême aigu au meilleur endroit (Wikipédia, Piano).",
    "materiaux_actuels": "Fonte (venue du cadre) ou acier.",
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-COR-05",
     "Q-COR-04"
+   ],
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Piano",
+     "url": "https://en.wikipedia.org/wiki/Piano"
+    }
    ]
   },
   {

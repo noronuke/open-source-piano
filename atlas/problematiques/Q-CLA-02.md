@@ -38,6 +38,8 @@ Frottement de la touche seule (sans mécanique) et montée ; jeu latéral au gui
 ## Pièces concernées
 
 - P-CLA-CHASSIS : Châssis de clavier (Key frame), voir [Clavier](../systemes/S-CLA.md)
+- P-CLA-BARRE-BAL : Barre de balancier (Balance rail), voir [Clavier](../systemes/S-CLA.md)
+- P-CLA-BARRES-GA : Barre de guide et barre arrière (Front rail and back rail), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-POINTE-BAL : Pointe de balancier (Balance pin), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-POINTE-GUI : Pointe de guide (Front rail pin), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-GARN-MORT : Garniture de mortaise (Key bushing), voir [Clavier](../systemes/S-CLA.md)

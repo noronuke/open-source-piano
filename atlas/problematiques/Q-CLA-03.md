@@ -39,6 +39,7 @@ Force au doigt en fonction du temps pour des enfoncements rapides (capteur de fo
 
 - P-CLA-TOUCHE : Touche (Key), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-PLOMB : Plomb de touche (Key lead), voir [Clavier](../systemes/S-CLA.md)
+- P-MEC-RESS-AIDE : Ressort d'aide du chevalet (Wippen assist spring), voir [Mécanique](../systemes/S-MEC.md)
 
 ## Sources
 

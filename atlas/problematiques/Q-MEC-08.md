@@ -38,6 +38,7 @@ Enregistrements avec micro proche, localisation par élimination, avant et aprè
 ## Pièces concernées
 
 - P-CLA-FEUTRE-AR : Drap de barre arrière (Back rail cloth), voir [Clavier](../systemes/S-CLA.md)
+- P-MEC-TALON : Talon du chevalet (Wippen heel (cushion)), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-BARRE-REPOS : Barre de repos des marteaux (Hammer rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-BARRE-ETF : Barre de soulèvement des étouffoirs (Damper lift rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-REPOSE-MART : Repose-marteaux (Hammer rest rail), voir [Mécanique](../systemes/S-MEC.md)

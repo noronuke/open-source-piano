@@ -40,6 +40,7 @@ Raideur en compression et module apparent ; coefficient de frottement = force ta
 - P-CLA-GARN-MORT : Garniture de mortaise (Key bushing), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-RONDELLES : Rondelles de balancier et de guide (Balance and front rail punchings), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-FEUTRE-AR : Drap de barre arrière (Back rail cloth), voir [Clavier](../systemes/S-CLA.md)
+- P-MEC-TALON : Talon du chevalet (Wippen heel (cushion)), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-GARN-AXE : Garniture d'axe (Centre pin bushing), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-FEUTRE-ETF : Feutre d'étouffoir (Damper felt), voir [Mécanique](../systemes/S-MEC.md)
 - P-MAT-DRAP : Drap de garniture (Bushing cloth), voir [Matériaux et procédés](../systemes/S-MAT.md)

@@ -42,6 +42,8 @@ Fréquence de répétition maximale, hauteur de remontée nécessaire, force du 
 - P-MEC-RESS-REP : Ressort de répétition (Repetition spring), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-ECH-Q : Échappement de queue (Grand jack), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-VIS-REP : Vis de chute (de répétition) (Drop screw), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-VIS-LEVREP : Vis de réglage du levier de répétition (Repetition lever regulating screw), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-VIS-ECHQ : Vis de réglage de l'échappement de queue (Jack regulating screw), voir [Mécanique](../systemes/S-MEC.md)
 
 ## Sources
 

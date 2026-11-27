@@ -39,6 +39,7 @@ Position du marteau en fonction de l'enfoncement (capteur optique ou vidéo), po
 
 - P-CLA-PILOTE : Pilote (vis de réglage) (Capstan), voir [Clavier](../systemes/S-CLA.md)
 - P-MEC-BASCULE-D : Chevalet (bascule) de droit (Upright wippen), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-TALON : Talon du chevalet (Wippen heel (cushion)), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-BASCULE-Q : Chevalet à répétition double (Grand repetition wippen), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-TIGE-PILOTE : Tige de pilote (anciens droits) (Sticker), voir [Mécanique](../systemes/S-MEC.md)
 
