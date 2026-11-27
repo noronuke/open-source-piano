@@ -2391,7 +2391,7 @@
     "Relier mobilité et temps de décroissance mesurés note par note",
     "Modifier localement la raideur et la masse du chevalet"
    ],
-   "calculs": "Temps de décroissance par transfert vers la table : tau environ égal à 2 L mu c / ... ; plus simplement, rapport de l'impédance de la corde Z_c = racine(T mu) (de l'ordre de 1 à 5 kg/s) à celle de la table Z_t (de l'ordre de 10^3 kg/s) : plus le rapport est petit, plus le son dure.",
+   "calculs": "Comparer l'impédance de la corde Z_c = racine(T mu) (de l'ordre de 1 à 5 kg/s) à celle de la table au chevalet Z_t (de l'ordre de 10^3 kg/s, à vérifier) : la part d'énergie transmise à chaque aller-retour est de l'ordre de 4 Z_c / Z_t (pour Z_t réelle) ; plus ce rapport est petit, plus le son dure et moins il est puissant.",
    "mesures": "Mobilité au chevalet (marteau d'impact et accéléromètre), décroissance des notes.",
    "competences": [
     "C-ACOU",
@@ -2698,11 +2698,15 @@
    "titre": "Pédales et tringlerie",
    "systeme": "S-MEU",
    "enonce": "Comment concevoir un pédalier précis, silencieux et réglable, avec une course et une force agréables ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "La pédale forte est utilisée presque en permanence ; une pédale qui grince, qui a du jeu ou dont le point d'action varie gêne le pianiste et se dérègle.",
+   "etat_de_l_art": "Tringlerie en bois et métal, garnitures de feutre et de cuir, ressorts de rappel. Savoir empirique des manuels de réparation.",
+   "pistes": [
+    "Modèle de la chaîne pédale-étouffoirs : force à la pédale en fonction de la course",
+    "Points de pivot sans jeu (Q-MEC-01 appliqué au pédalier)",
+    "Réglage par vis accessibles sans démonter"
+   ],
+   "calculs": "Force à la pédale = (somme des forces des étouffoirs soulevés x rapport de levier) + frottements - aide du ressort. Ordre de grandeur à mesurer.",
+   "mesures": "Force en fonction de la course, jeu mort, bruit.",
    "competences": [
     "C-MECA",
     "C-TRIBO",
@@ -2710,18 +2714,31 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
+     "url": ""
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MEU-02",
    "titre": "Pédale tonale libre",
    "systeme": "S-MEU",
    "enonce": "Concevoir une pédale tonale simple, fiable et réglable, adaptable aussi au piano droit.",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "La pédale tonale tient les notes choisies sans tenir les autres : précieuse pour la musique du XXe siècle, absente de la plupart des pianos droits, délicate à régler.",
+   "etat_de_l_art": "Barre à onglets qui accroche les leviers d'étouffoir déjà soulevés au moment où la pédale est enfoncée. Systèmes brevetés au XIXe siècle, tombés dans le domaine public.",
+   "pistes": [
+    "Modèle paramétrique libre de la barre et des onglets",
+    "Version pour mécanique de droit",
+    "Tolérances de réglage et gabarit"
+   ],
+   "calculs": "Condition d'accrochage : la course de l'onglet doit dépasser le jeu entre onglet et levier pour toutes les notes, malgré les tolérances (chaîne de cotes, Q-MEC-10).",
+   "mesures": "Taux d'accrochage correct sur toutes les notes, sensibilité au réglage.",
    "competences": [
     "C-MECA",
     "C-REG",
@@ -2729,18 +2746,27 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MEU-03",
    "titre": "Meuble : poids, vibrations parasites et rayonnement",
    "systeme": "S-MEU",
    "enonce": "Que contribue le meuble au son, quelles vibrations parasites crée-t-il, et comment l'alléger ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Le meuble pèse lourd, coûte cher et peut vibrer de façon parasite ; il influence aussi le rayonnement (couvercle, ouverture).",
+   "etat_de_l_art": "Ceinture et meuble participent à la structure et aux conditions aux limites de la table ; le couvercle du queue oriente le son. Peu d'études ouvertes chiffrées.",
+   "pistes": [
+    "Mesurer les vibrations du meuble pendant le jeu (accéléromètres)",
+    "Meuble allégé en panneaux sandwich",
+    "Rôle acoustique des panneaux du droit ouverts ou fermés"
+   ],
+   "calculs": "Fréquences propres des panneaux (plaques) à comparer aux notes jouées pour éviter les résonances.",
+   "mesures": "Accélérations du meuble, bruits parasites, masse par sous-ensemble.",
    "competences": [
     "C-ACOU",
     "C-EBEN",
@@ -2748,18 +2774,31 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Chabassier J., Chaigne A., Joly P., Modeling and simulation of a grand piano, JASA 134, 2013",
+     "url": ""
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MAT-01",
    "titre": "Colles réversibles et compatibles",
    "systeme": "S-MAT",
    "enonce": "Quelle colle pour chaque assemblage, en gardant la réparabilité (réversibilité) et la tenue au climat ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Un piano dure un siècle s'il se répare. Les colles réversibles (colle animale) permettent de démonter ; les colles modernes tiennent mieux à l'humidité mais rendent la réparation difficile.",
+   "etat_de_l_art": "Colle de peau ou d'os, réversible à la chaleur et à l'eau, utilisée traditionnellement ; colles vinyliques et époxy dans la production moderne.",
+   "pistes": [
+    "Tableau colle par assemblage : contrainte, réversibilité, tenue climatique",
+    "Essais de cisaillement après cycles d'humidité",
+    "Colles animales prêtes à l'emploi et colles réversibles modernes"
+   ],
+   "calculs": "Résistance en cisaillement des joints de bois : de l'ordre de 5 à 15 MPa selon la colle et l'essence (à vérifier).",
+   "mesures": "Cisaillement de joints, démontage à la chaleur, vieillissement accéléré.",
    "competences": [
     "C-MATX",
     "C-EBEN",
@@ -2767,18 +2806,31 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Hide glue",
+     "url": "https://en.wikipedia.org/wiki/Hide_glue"
+    },
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MAT-02",
    "titre": "Draps et feutres de garniture : caractériser et remplacer",
    "systeme": "S-MAT",
    "enonce": "Caractériser les draps et feutres (épaisseur, densité, raideur, frottement) et trouver des substituts disponibles et reproductibles.",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Draps et feutres sont partout dans la mécanique ; leurs propriétés varient d'un lot à l'autre et d'un fournisseur à l'autre, sans fiche technique ouverte.",
+   "etat_de_l_art": "Laine tissée puis foulée (drap) ou feutrée (feutre), vendue par épaisseur et densité. Aucune norme ouverte de caractérisation pour le piano.",
+   "pistes": [
+    "Protocole libre de caractérisation : épaisseur sous charge, densité, raideur en compression, frottement sur laiton",
+    "Base de données ouverte des matériaux testés",
+    "Essais de substituts (feutres synthétiques, mélanges)"
+   ],
+   "calculs": "Raideur en compression et module apparent ; coefficient de frottement = force tangentielle / force normale.",
+   "mesures": "Épaisseur, densité, courbe de compression, frottement, reprise d'humidité.",
    "competences": [
     "C-TEXT",
     "C-TRIBO",
@@ -2786,18 +2838,27 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MAT-03",
    "titre": "Impression 3D de pièces de mécanique",
    "systeme": "S-MAT",
    "enonce": "Quelles pièces peut-on imprimer, en quel matériau, avec quelle précision et quel fluage sous charge permanente ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "L'impression 3D permet à n'importe qui de fabriquer des pièces de mécanique, mais les polymères fluent sous charge permanente et se dilatent avec la température.",
+   "etat_de_l_art": "Des mécaniques de démonstration imprimées existent ; les pièces de mécanique sont petites et peu chargées, mais certaines restent sous contrainte permanente (ressorts, serrages d'axes). Le fluage des polymères est bien documenté en général.",
+   "pistes": [
+    "Imprimer une note complète en PLA, PETG, nylon chargé, résine ; comparer au bois",
+    "Mesurer le fluage des serrages d'axes",
+    "Concevoir pour l'impression (orientation des couches, inserts métalliques)"
+   ],
+   "calculs": "Fluage : déformation en fonction du temps sous contrainte constante ; garder les contraintes permanentes bien sous la limite de fluage du matériau (à mesurer ou à prendre dans les fiches matériau).",
+   "mesures": "Dimensions après impression, dérive dimensionnelle et frottement des axes après semaines sous charge.",
    "competences": [
     "C-3D",
     "C-MATX",
@@ -2806,18 +2867,27 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Creep (deformation)",
+     "url": "https://en.wikipedia.org/wiki/Creep_(deformation)"
+    }
+   ]
   },
   {
    "id": "Q-MAT-04",
    "titre": "Bois locaux et substitution des essences",
    "systeme": "S-MAT",
    "enonce": "Quelles essences locales peuvent remplacer charme, érable, hêtre et épicéa, pour quelles pièces, et comment les qualifier ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Les essences traditionnelles (charme, érable, hêtre, épicéa de montagne) ne sont pas disponibles partout. Un piano libre doit pouvoir être fait avec les bois du lieu.",
+   "etat_de_l_art": "Les propriétés mécaniques des essences sont publiées (Wood Handbook, bases forestières). Le choix traditionnel tient compte aussi de la stabilité, de la tenue des vis et des axes.",
+   "pistes": [
+    "Tableau des fonctions par pièce et des propriétés requises",
+    "Essences locales candidates par région, contributions des membres",
+    "Essais de tenue d'axe et de vis dans les essences candidates"
+   ],
+   "calculs": "Indices : E / rho (raideur spécifique), dureté, retrait ; comparer à l'essence de référence pour chaque pièce.",
+   "mesures": "Densité, module, dureté, retrait des éprouvettes ; tenue d'axe.",
    "competences": [
     "C-BOIS",
     "C-METRO",
@@ -2825,18 +2895,31 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": ""
+    },
+    {
+     "titre": "Bucur V., Acoustics of Wood, 2e éd., Springer, 2006",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MAT-05",
    "titre": "Usinage CNC et gabarits pour la petite série",
    "systeme": "S-MAT",
    "enonce": "Quels gabarits et quelles gammes d'usinage permettent de fabriquer une mécanique ou un clavier avec une fraiseuse numérique d'atelier ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "La fabrication est ce qui sépare un plan d'un piano. Des gammes d'usinage ouvertes permettraient à un atelier équipé d'une fraiseuse numérique de produire des pièces régulières.",
+   "etat_de_l_art": "Les fabricants industriels utilisent machines spéciales et gabarits non publiés. Des ateliers numériques ouverts existent pour le mobilier et l'instrument de musique.",
+   "pistes": [
+    "Gammes d'usinage libres pour la touche, le chevalet de mécanique, la noix",
+    "Gabarits de perçage des axes",
+    "Fichiers FAO paramétriques reliés au modèle CAO"
+   ],
+   "calculs": "Temps de cycle et coût par pièce ; précision atteignable selon la machine (de l'ordre de 0,05 mm pour une fraiseuse d'atelier, à vérifier).",
+   "mesures": "Dimensions réelles des pièces usinées, dispersion, temps.",
    "competences": [
     "C-FAB",
     "C-CAO",
@@ -2851,11 +2934,15 @@
    "titre": "Cuirs et peaux : alternatives",
    "systeme": "S-MAT",
    "enonce": "Peut-on remplacer les peaux des rouleaux, attrapes et noix par des matériaux synthétiques ou végétaux sans bruit ni usure prématurée ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Les peaux de daim ou de cerf donnent un contact souple et silencieux ; leur approvisionnement et leur régularité posent question.",
+   "etat_de_l_art": "Peaux chamoisées sur rouleaux et attrapes, parfois remplacées par des microfibres ou feutres sur des mécaniques modernes, sans données publiques.",
+   "pistes": [
+    "Comparer cuirs et microfibres au banc de frottement et d'usure",
+    "Effet sur la sensation d'échappement (Q-MEC-03)",
+    "Durée de vie sous frappes répétées"
+   ],
+   "calculs": "Frottement et usure mesurés ; pas de modèle simple.",
+   "mesures": "Coefficient de frottement, usure après cycles, bruit.",
    "competences": [
     "C-MATX",
     "C-TRIBO",
@@ -2863,18 +2950,27 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MAT-07",
    "titre": "Coût et fabrication en petite série",
    "systeme": "S-MAT",
    "enonce": "Que coûte chaque sous-ensemble, où sont les postes chers, et quelles décisions de conception font baisser le coût sans dégrader l'instrument ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Pour que le piano libre existe, il faut qu'il soit fabricable à un coût raisonnable en petite série. Savoir où va l'argent oriente toutes les décisions.",
+   "etat_de_l_art": "Les coûts industriels ne sont pas publiés ; les prix des pièces détachées donnent une borne. La nomenclature du projet est à construire.",
+   "pistes": [
+    "Nomenclature ouverte avec temps et coûts estimés par pièce",
+    "Identifier les dix pièces les plus chères à fabriquer",
+    "Alternatives de fabrication pour chacune"
+   ],
+   "calculs": "Coût = matières + temps machine + temps main-d'oeuvre + outillage amorti sur la série.",
+   "mesures": "Temps réels de fabrication des prototypes, prix des matières.",
    "competences": [
     "C-INDUS",
     "C-FAB",
@@ -2889,11 +2985,15 @@
    "titre": "Banc de poids de touche statique et dynamique",
    "systeme": "S-MES",
    "enonce": "Construire un banc libre qui mesure poids d'enfoncement, de remontée, frottement et inertie des touches, reproductible d'un atelier à l'autre.",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Sans banc de poids de touche partagé, on ne peut ni comparer des mécaniques ni valider une modification. C'est le premier outil du projet.",
+   "etat_de_l_art": "Méthode manuelle aux poids calibrés (Stanwood) ; quelques bancs motorisés existent dans l'industrie et la recherche.",
+   "pistes": [
+    "Banc à cellule de force et vis motorisée, microcontrôleur et logiciel libre",
+    "Mesure de la courbe force-course complète, pas seulement des poids statiques",
+    "Protocole de comparaison entre ateliers"
+   ],
+   "calculs": "Étalonnage de la cellule de force, incertitude (de l'ordre de 0,5 g visé, à vérifier).",
+   "mesures": "Courbes force-course de touches et de notes complètes.",
    "competences": [
     "C-ELEC",
     "C-METRO",
@@ -2902,18 +3002,31 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990",
+     "url": ""
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations. II: The motion of the key and hammer, JASA 90, 1991",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MES-02",
    "titre": "Capteurs de mouvement de la mécanique",
    "systeme": "S-MES",
    "enonce": "Mesurer en continu la position de la touche et du marteau (vitesse au choc, instant d'échappement) avec un matériel peu coûteux.",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Voir ce que fait la mécanique pendant le jeu (vitesse du marteau, instant d'échappement) permet de régler et de comparer objectivement.",
+   "etat_de_l_art": "Askenfelt et Jansson ont instrumenté une mécanique ; les systèmes de reproduction utilisent des capteurs optiques sous les touches et les marteaux.",
+   "pistes": [
+    "Capteurs optiques réfléchissants peu coûteux sous touche et marteau",
+    "Acquisition rapide (plus de 1 kHz) et logiciel libre",
+    "Vidéo rapide par téléphone en complément"
+   ],
+   "calculs": "Vitesse du marteau : dérivée de la position ; résolution temporelle nécessaire pour 5 m/s et 0,1 mm : 20 microsecondes.",
+   "mesures": "Position de la touche et du marteau dans le temps.",
    "competences": [
     "C-ELEC",
     "C-PROG",
@@ -2921,18 +3034,31 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations. I: Timing in the grand piano action, JASA 88, 1990",
+     "url": ""
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations. II: The motion of the key and hammer, JASA 90, 1991",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MES-03",
    "titre": "Mesurer la table : mobilité au chevalet et modes",
    "systeme": "S-MES",
    "enonce": "Mesurer la mobilité au chevalet et les modes propres d'une table avec des moyens accessibles (marteau d'impact, accéléromètre, microphone).",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Mesurer la table permet de valider les calculs (Q-TAB-01, Q-TAB-04) et de comparer des tables réelles.",
+   "etat_de_l_art": "Analyse modale expérimentale classique (marteau d'impact et accéléromètre) ; Ege et coll. ont développé des méthodes à haute résolution adaptées aux tables.",
+   "pistes": [
+    "Kit de mesure à bas coût : marteau d'impact instrumenté, accéléromètre MEMS, carte son",
+    "Logiciel libre de calcul de mobilité et d'extraction modale",
+    "Campagne de mesures sur plusieurs pianos"
+   ],
+   "calculs": "Mobilité Y(f) = vitesse / force ; extraction des modes par ajustement de pics.",
+   "mesures": "Mobilité au chevalet en plusieurs points, modes de la table.",
    "competences": [
     "C-METRO",
     "C-ACOU",
@@ -2941,18 +3067,35 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Ege K., Boutillon X., Rébillat M., Vibroacoustics of the piano soundboard: (non)linearity and modal properties in the low- and mid-frequency ranges, JSV 332, 2013",
+     "url": ""
+    },
+    {
+     "titre": "Giordano N., Mechanical impedance of a piano soundboard, JASA 103, 1998",
+     "url": ""
+    },
+    {
+     "titre": "Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MES-04",
    "titre": "Protocole de réglage normalisé et outillage libre",
    "systeme": "S-MES",
    "enonce": "Écrire un protocole de réglage chiffré, vérifiable, et l'outillage libre qui va avec, pour que chaque instrument du projet se règle de la même façon.",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Un protocole de réglage chiffré permet à n'importe quel technicien de régler un instrument du projet de la même façon, et de dire si une modification améliore ou non.",
+   "etat_de_l_art": "Les manuels de réglage existent (Reblitz, documents des fabricants), avec des cotes propres à chaque marque. Le projet doit écrire les siennes, libres.",
+   "pistes": [
+    "Liste ordonnée des réglages avec cote cible et tolérance",
+    "Fiches de réglage remplissables",
+    "Outils libres (calibres imprimables)"
+   ],
+   "calculs": "Tolérances issues de l'analyse de chaîne de cotes (Q-MEC-10).",
+   "mesures": "Temps de réglage, cotes avant et après.",
    "competences": [
     "C-REG",
     "C-DOC",
@@ -2960,18 +3103,31 @@
    ],
    "difficulte": 1,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
+     "url": ""
+    },
+    {
+     "titre": "docs/mesurer.md, Open Source Piano",
+     "url": "https://github.com/noronuke/open-source-piano/blob/main/docs/mesurer.md"
+    }
+   ]
   },
   {
    "id": "Q-ENV-01",
    "titre": "Humidité et dimensions",
    "systeme": "S-ENV",
    "enonce": "Comment l'humidité modifie les dimensions des pièces en bois, le bombé de la table, l'accord et le serrage des garnitures, et comment concevoir pour y résister ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Le bois change de dimension avec l'humidité ; la table, le sommier, les garnitures et les touches bougent, l'accord suit. C'est la première cause de dérèglement.",
+   "etat_de_l_art": "Humidité d'équilibre du bois de l'ordre de 8 à 12 % selon le climat intérieur ; coefficients de retrait tabulés (Wood Handbook). La hauteur du piano monte avec l'humidité (table qui gonfle et pousse le chevalet).",
+   "pistes": [
+    "Suivre accord, humidité et température d'un piano sur une année (enregistreur)",
+    "Modèle simple : humidité, bombé, tension, hauteur",
+    "Conception tolérante : garnitures moins sensibles, sommier stabilisé"
+   ],
+   "calculs": "Variation dimensionnelle = coefficient x variation d'humidité du bois ; tangentiel de l'ordre de 0,25 % par point, radial de 0,15 %, longitudinal négligeable (à vérifier).",
+   "mesures": "Humidité relative et température ambiantes, humidité du bois, accord, frottement des touches.",
    "competences": [
     "C-BOIS",
     "C-METRO",
@@ -2979,18 +3135,31 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Equilibrium moisture content",
+     "url": "https://en.wikipedia.org/wiki/Equilibrium_moisture_content"
+    }
+   ]
   },
   {
    "id": "Q-ENV-02",
    "titre": "Température et accord",
    "systeme": "S-ENV",
    "enonce": "Chiffrer l'effet de la température sur l'accord (dilatations des cordes, du cadre, de la table) et en tirer des règles de conception.",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Un piano dans une salle qui chauffe se désaccorde ; comprendre l'effet de la température aide à concevoir un cadre et des cordes qui se compensent.",
+   "etat_de_l_art": "Acier des cordes et fonte du cadre ont des dilatations voisines (de l'ordre de 11 à 12 x 10^-6 par kelvin) ; les cordes chauffent plus vite que le cadre (lumière, public), d'où des dérives rapides.",
+   "pistes": [
+    "Calcul de la dérive selon les températures de corde et de cadre",
+    "Mesures en salle avec projecteurs",
+    "Effet de matériaux de cadre à dilatation différente (Q-CAD-02)"
+   ],
+   "calculs": "Si la corde chauffe de dT sans le cadre : dT_tension / T = - E alpha dT / sigma. Avec E = 200 GPa, alpha = 12 x 10^-6 /K, sigma = 1000 MPa : -0,24 % par kelvin, soit environ -0,12 % de fréquence, de l'ordre de -2 cents par kelvin, à vérifier.",
+   "mesures": "Températures de corde et de cadre (thermocouples), accord dans le temps.",
    "competences": [
     "C-ACOU",
     "C-RDM",
@@ -2998,18 +3167,31 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Giordano N., Physics of the Piano, Oxford University Press, 2010",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Piano wire",
+     "url": "https://en.wikipedia.org/wiki/Piano_wire"
+    }
+   ]
   },
   {
    "id": "Q-ENV-03",
    "titre": "Climats extrêmes et tropicalisation",
    "systeme": "S-ENV",
    "enonce": "Quelles adaptations pour un piano en climat tropical, très sec ou au bord de la mer (corrosion, moisissures, insectes, colles) ?",
-   "pourquoi": "",
-   "etat_de_l_art": "",
-   "pistes": [],
-   "calculs": "",
-   "mesures": "",
+   "pourquoi": "Une grande partie des pianos du monde vit dans des climats chauds, humides ou très secs, loin d'un atelier. Un piano libre devrait y tenir.",
+   "etat_de_l_art": "Les fabricants proposent des versions « tropicalisées » (traitements, colles, garnitures, protections contre les insectes), sans détail public.",
+   "pistes": [
+    "Liste des points faibles en climat tropical et sec",
+    "Choix de matériaux et de traitements par climat",
+    "Retours d'expérience de techniciens de ces régions"
+   ],
+   "calculs": "Plage d'humidité d'équilibre du bois selon le climat (Wood Handbook) et conséquences dimensionnelles (Q-ENV-01).",
+   "mesures": "Suivi de pianos en climat extrême, corrosion des cordes, moisissures.",
    "competences": [
     "C-BOIS",
     "C-MATX",
@@ -3017,7 +3199,16 @@
    ],
    "difficulte": 3,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Equilibrium moisture content",
+     "url": "https://en.wikipedia.org/wiki/Equilibrium_moisture_content"
+    }
+   ]
   }
  ],
  "competences": [
