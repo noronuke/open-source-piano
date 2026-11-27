@@ -1,0 +1,2550 @@
+{
+ "version": "2026-11-27",
+ "systemes": [
+  {
+   "id": "S-CLA",
+   "nom": "Clavier",
+   "nom_en": "Keyboard",
+   "description": "Les touches, leviers du premier genre qui reçoivent le doigt : leur bois, leurs plombs, leurs garnitures, le châssis qui les porte. C'est ici que naît le toucher : poids, inertie, frottement."
+  },
+  {
+   "id": "S-MEC",
+   "nom": "Mécanique",
+   "nom_en": "Action",
+   "description": "La chaîne de leviers entre la touche et le marteau : chevalet (bascule), échappement, noix ou rouleau, attrapes, étouffoirs. Deux familles : la mécanique de piano droit et la mécanique à répétition double du piano à queue."
+  },
+  {
+   "id": "S-MAR",
+   "nom": "Marteaux et feutres",
+   "nom_en": "Hammers and felts",
+   "description": "La tête de marteau, son bois et son feutre de laine pressé. Le feutre est un ressort non linéaire et hystérétique : il décide du timbre, de la dynamique et de l'usure."
+  },
+  {
+   "id": "S-COR",
+   "nom": "Cordes et accord",
+   "nom_en": "Strings and tuning",
+   "description": "Le plan de cordes (longueurs, diamètres, tensions), les cordes lisses et filées, les chevilles, le sommier, les agrafes et la barre de pression : tout ce qui fixe la hauteur des notes et la garde dans le temps."
+  },
+  {
+   "id": "S-TAB",
+   "nom": "Table d'harmonie, barres et chevalets",
+   "nom_en": "Soundboard, ribs and bridges",
+   "description": "La plaque d'épicéa qui transforme la vibration des cordes en son, ses barres collées (le « barrage de table », à ne pas confondre avec le barrage du piano droit), son bombé et les chevalets qui reçoivent les cordes."
+  },
+  {
+   "id": "S-CAD",
+   "nom": "Cadre et structure",
+   "nom_en": "Plate and structure",
+   "description": "Le cadre en fonte, le barrage arrière du piano droit, la ceinture et les poutres du piano à queue : la structure qui tient la tension des cordes, de l'ordre de 20 tonnes sur un grand piano."
+  },
+  {
+   "id": "S-MEU",
+   "nom": "Meuble et pédalier",
+   "nom_en": "Case and pedals",
+   "description": "La caisse, le couvercle, le cylindre, les pieds, la lyre, les pédales et leur tringlerie : ce qui porte, protège et commande."
+  },
+  {
+   "id": "S-MAT",
+   "nom": "Matériaux et procédés",
+   "nom_en": "Materials and processes",
+   "description": "Bois, feutres, drap, cuir, colles, métaux, plastiques, impression 3D, usinage : les matières premières du piano et la façon de les mettre en forme, avec leurs substituts possibles."
+  },
+  {
+   "id": "S-MES",
+   "nom": "Mesure, réglage et outillage",
+   "nom_en": "Measurement, regulation and tooling",
+   "description": "Les bancs, capteurs, gabarits et outils qui permettent de mesurer, régler et comparer : sans mesure partagée, pas de projet ouvert."
+  },
+  {
+   "id": "S-ENV",
+   "nom": "Environnement",
+   "nom_en": "Environment",
+   "description": "Humidité et température : le bois bouge, l'accord bouge, les garnitures gonflent. Concevoir pour le climat réel, pas pour le laboratoire."
+  }
+ ],
+ "pieces": [
+  {
+   "id": "P-CLA-TOUCHE",
+   "systeme": "S-CLA",
+   "nom": "Touche",
+   "nom_en": "Key",
+   "fonction": "Levier du premier genre qui transmet l'enfoncement du doigt au pilote de la mécanique.",
+   "materiaux_actuels": "Épicéa, tilleul ou pin, parfois bois reconstitué ; touches de queue plus longues que celles de droit.",
+   "ordres_de_grandeur": "Enfoncement d'environ 10 mm ; longueur de l'ordre de 40 à 50 cm (droit) et 45 à 60 cm (queue), à vérifier.",
+   "problematiques": [
+    "Q-CLA-01",
+    "Q-CLA-03",
+    "Q-CLA-04",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-CLA-PLAQUAGE",
+   "systeme": "S-CLA",
+   "nom": "Plaquage de touche",
+   "nom_en": "Keytop",
+   "fonction": "Surface de contact du doigt sur les touches blanches.",
+   "materiaux_actuels": "Ivoire autrefois (interdit), aujourd'hui acrylique, résines imitant l'ivoire, os.",
+   "ordres_de_grandeur": "Épaisseur de l'ordre de 2 mm, à vérifier.",
+   "problematiques": [
+    "Q-MAT-07"
+   ]
+  },
+  {
+   "id": "P-CLA-DIESE",
+   "systeme": "S-CLA",
+   "nom": "Feinte (dièse)",
+   "nom_en": "Sharp (accidental)",
+   "fonction": "Touche noire, surélevée, collée sur la touche.",
+   "materiaux_actuels": "Ébène autrefois, aujourd'hui bois teinté ou plastique.",
+   "ordres_de_grandeur": "Hauteur de l'ordre de 12 mm au-dessus de la touche blanche, à vérifier.",
+   "problematiques": [
+    "Q-CLA-01"
+   ]
+  },
+  {
+   "id": "P-CLA-PLOMB",
+   "systeme": "S-CLA",
+   "nom": "Plomb de touche",
+   "nom_en": "Key lead",
+   "fonction": "Masse insérée dans la touche pour régler le poids d'enfoncement et l'inertie.",
+   "materiaux_actuels": "Plomb (toxique, en voie d'abandon), laiton, acier, tungstène.",
+   "ordres_de_grandeur": "Quelques plombs de 10 à 15 g par touche, plus nombreux dans les basses, à vérifier.",
+   "problematiques": [
+    "Q-CLA-01",
+    "Q-CLA-03",
+    "Q-MAT-07"
+   ]
+  },
+  {
+   "id": "P-CLA-CHASSIS",
+   "systeme": "S-CLA",
+   "nom": "Châssis de clavier",
+   "nom_en": "Key frame",
+   "fonction": "Cadre qui porte les barres de balancier, de guide et arrière.",
+   "materiaux_actuels": "Hêtre, érable ou résineux, parfois aluminium.",
+   "ordres_de_grandeur": "Doit rester plan au dixième de millimètre sur toute la largeur du clavier, à vérifier.",
+   "problematiques": [
+    "Q-CLA-02",
+    "Q-ENV-01",
+    "Q-MAT-05"
+   ]
+  },
+  {
+   "id": "P-CLA-POINTE-BAL",
+   "systeme": "S-CLA",
+   "nom": "Pointe de balancier",
+   "nom_en": "Balance pin",
+   "fonction": "Axe de rotation de la touche, fixé dans la barre de balancier.",
+   "materiaux_actuels": "Acier nickelé.",
+   "ordres_de_grandeur": "Diamètre de l'ordre de 4 mm, à vérifier.",
+   "problematiques": [
+    "Q-CLA-02"
+   ]
+  },
+  {
+   "id": "P-CLA-POINTE-GUI",
+   "systeme": "S-CLA",
+   "nom": "Pointe de guide",
+   "nom_en": "Front rail pin",
+   "fonction": "Guide latéral de l'avant de la touche.",
+   "materiaux_actuels": "Acier nickelé, section ovale pour régler le jeu.",
+   "ordres_de_grandeur": "Jeu latéral de quelques centièmes de millimètre, à vérifier.",
+   "problematiques": [
+    "Q-CLA-02"
+   ]
+  },
+  {
+   "id": "P-CLA-GARN-MORT",
+   "systeme": "S-CLA",
+   "nom": "Garniture de mortaise",
+   "nom_en": "Key bushing",
+   "fonction": "Drap collé dans les mortaises de balancier et de guide : guide sans jeu, sans bruit, avec peu de frottement.",
+   "materiaux_actuels": "Drap de laine tissé et feutré.",
+   "ordres_de_grandeur": "Épaisseur de l'ordre de 1 mm ; frottement de la touche de l'ordre de 10 à 15 g ramené au doigt, à vérifier.",
+   "problematiques": [
+    "Q-CLA-02",
+    "Q-MAT-02",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-CLA-RONDELLES",
+   "systeme": "S-CLA",
+   "nom": "Rondelles de balancier et de guide",
+   "nom_en": "Balance and front rail punchings",
+   "fonction": "Cales de feutre et de papier qui règlent le niveau et l'enfoncement des touches.",
+   "materiaux_actuels": "Feutre de laine, papier, carton.",
+   "ordres_de_grandeur": "Épaisseurs de 0,1 à quelques millimètres.",
+   "problematiques": [
+    "Q-MES-04",
+    "Q-MAT-02"
+   ]
+  },
+  {
+   "id": "P-CLA-PILOTE",
+   "systeme": "S-CLA",
+   "nom": "Pilote (vis de réglage)",
+   "nom_en": "Capstan",
+   "fonction": "Vis à tête arrondie qui pousse le chevalet de la mécanique ; règle le jeu entre touche et mécanique.",
+   "materiaux_actuels": "Laiton, parfois sur tige de bois (pilote à fourche des anciens droits).",
+   "ordres_de_grandeur": "Contact glissant sous le drap du chevalet ; sa position fixe le rapport de levier de la touche.",
+   "problematiques": [
+    "Q-MEC-02",
+    "Q-MEC-01"
+   ]
+  },
+  {
+   "id": "P-CLA-FEUTRE-AR",
+   "systeme": "S-CLA",
+   "nom": "Drap de barre arrière",
+   "nom_en": "Back rail cloth",
+   "fonction": "Amortit le retour de la touche et fixe sa position de repos.",
+   "materiaux_actuels": "Feutre ou drap de laine.",
+   "ordres_de_grandeur": "Épaisseur de quelques millimètres.",
+   "problematiques": [
+    "Q-MEC-08",
+    "Q-MAT-02"
+   ]
+  },
+  {
+   "id": "P-CLA-FEUTRE-AV",
+   "systeme": "S-CLA",
+   "nom": "Feutre de barre de guide",
+   "nom_en": "Front rail felt",
+   "fonction": "Butée de fin de course de la touche ; fixe l'enfoncement.",
+   "materiaux_actuels": "Feutre de laine.",
+   "ordres_de_grandeur": "Fixe l'enfoncement d'environ 10 mm.",
+   "problematiques": [
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-CLA-BAGUETTE",
+   "systeme": "S-CLA",
+   "nom": "Baguette de clavier et joues",
+   "nom_en": "Key slip and cheek blocks",
+   "fonction": "Habillage et maintien du clavier devant et sur les côtés.",
+   "materiaux_actuels": "Bois massif ou plaqué.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-03"
+   ]
+  },
+  {
+   "id": "P-MEC-BASCULE-D",
+   "systeme": "S-MEC",
+   "nom": "Chevalet (bascule) de droit",
+   "nom_en": "Upright wippen",
+   "fonction": "Levier qui reçoit la poussée du pilote et porte l'échappement et la cuillère.",
+   "materiaux_actuels": "Charme, érable, parfois matériau composite ou plastique moulé.",
+   "ordres_de_grandeur": "Masse de l'ordre de 10 g, à vérifier.",
+   "problematiques": [
+    "Q-MEC-02",
+    "Q-MEC-05",
+    "Q-MEC-10"
+   ]
+  },
+  {
+   "id": "P-MEC-ECH-D",
+   "systeme": "S-MEC",
+   "nom": "Échappement de droit",
+   "nom_en": "Upright jack",
+   "fonction": "Pousse la noix puis s'échappe sous elle juste avant que le marteau touche la corde.",
+   "materiaux_actuels": "Charme ou érable.",
+   "ordres_de_grandeur": "Échappement réglé à quelques millimètres de la corde, à vérifier.",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MEC-05"
+   ]
+  },
+  {
+   "id": "P-MEC-RESS-ECH",
+   "systeme": "S-MEC",
+   "nom": "Ressort d'échappement",
+   "nom_en": "Jack spring",
+   "fonction": "Ramène l'échappement sous la noix.",
+   "materiaux_actuels": "Fil d'acier à ressort ou de laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-09"
+   ]
+  },
+  {
+   "id": "P-MEC-NOIX-D",
+   "systeme": "S-MEC",
+   "nom": "Noix de droit",
+   "nom_en": "Upright hammer butt",
+   "fonction": "Pièce qui pivote dans sa fourche et porte le manche du marteau ; reçoit l'échappement.",
+   "materiaux_actuels": "Charme ou érable, garnie de cuir et de feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-01",
+    "Q-MEC-03",
+    "Q-MAT-06"
+   ]
+  },
+  {
+   "id": "P-MEC-MANCHE",
+   "systeme": "S-MEC",
+   "nom": "Manche de marteau",
+   "nom_en": "Hammer shank",
+   "fonction": "Relie la noix (ou le rouleau) à la tête de marteau ; sa raideur influence le contact marteau-corde.",
+   "materiaux_actuels": "Charme ou érable, parfois fibre de carbone.",
+   "ordres_de_grandeur": "Diamètre de l'ordre de 8 mm, à vérifier.",
+   "problematiques": [
+    "Q-MAR-04",
+    "Q-MEC-10"
+   ]
+  },
+  {
+   "id": "P-MEC-FOURCHE",
+   "systeme": "S-MEC",
+   "nom": "Fourche",
+   "nom_en": "Flange",
+   "fonction": "Palier en bois qui porte l'axe d'une pièce pivotante et se visse sur la barre de centres.",
+   "materiaux_actuels": "Charme ou érable, parfois plastique moulé.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-01",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-MEC-AXE",
+   "systeme": "S-MEC",
+   "nom": "Axe (centre)",
+   "nom_en": "Centre pin",
+   "fonction": "Pivot des pièces de la mécanique, serré dans un côté, libre dans la garniture de l'autre.",
+   "materiaux_actuels": "Laiton nickelé ou maillechort.",
+   "ordres_de_grandeur": "Diamètres normalisés autour de 1,3 mm, à vérifier.",
+   "problematiques": [
+    "Q-MEC-01",
+    "Q-MEC-10"
+   ]
+  },
+  {
+   "id": "P-MEC-GARN-AXE",
+   "systeme": "S-MEC",
+   "nom": "Garniture d'axe",
+   "nom_en": "Centre pin bushing",
+   "fonction": "Drap enroulé dans le trou du palier : guide sans jeu et sans bruit, frottement maîtrisé.",
+   "materiaux_actuels": "Drap de laine ; essais historiques en PTFE.",
+   "ordres_de_grandeur": "Frottement d'un axe de l'ordre de quelques grammes au bout de la pièce, à vérifier.",
+   "problematiques": [
+    "Q-MEC-01",
+    "Q-MAT-02",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-MEC-BRIDE",
+   "systeme": "S-MEC",
+   "nom": "Bride et fil de bride",
+   "nom_en": "Bridle strap and wire",
+   "fonction": "Relie la noix au chevalet : aide le marteau à revenir.",
+   "materiaux_actuels": "Ruban de coton ou cuir, fil de laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-05"
+   ]
+  },
+  {
+   "id": "P-MEC-ATTRAPE-D",
+   "systeme": "S-MEC",
+   "nom": "Attrape de droit",
+   "nom_en": "Upright catcher",
+   "fonction": "Partie de la noix qui vient se faire saisir par la contre-attrape au retour du marteau.",
+   "materiaux_actuels": "Bois garni de cuir.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-07",
+    "Q-MAT-06"
+   ]
+  },
+  {
+   "id": "P-MEC-CONTRE-ATT",
+   "systeme": "S-MEC",
+   "nom": "Contre-attrape",
+   "nom_en": "Backcheck (upright)",
+   "fonction": "Saisit l'attrape au retour pour éviter le rebond du marteau.",
+   "materiaux_actuels": "Bois garni de feutre et de cuir, sur fil de laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-07",
+    "Q-MEC-05"
+   ]
+  },
+  {
+   "id": "P-MEC-RESS-NOIX",
+   "systeme": "S-MEC",
+   "nom": "Ressort de rappel de marteau",
+   "nom_en": "Butt spring",
+   "fonction": "Ramène le marteau vers sa barre de repos ; propre au piano droit, où la pesanteur n'aide pas.",
+   "materiaux_actuels": "Fil d'acier à ressort.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-05",
+    "Q-MEC-09"
+   ]
+  },
+  {
+   "id": "P-MEC-POUPEE-D",
+   "systeme": "S-MEC",
+   "nom": "Poupée d'échappement de droit",
+   "nom_en": "Upright let-off button",
+   "fonction": "Bouton réglable qui fait basculer l'échappement et fixe la distance d'échappement.",
+   "materiaux_actuels": "Bois et feutre sur vis.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-MEC-BARRE-REPOS",
+   "systeme": "S-MEC",
+   "nom": "Barre de repos des marteaux",
+   "nom_en": "Hammer rail",
+   "fonction": "Butée de repos des manches ; en droit, mobile pour la pédale douce.",
+   "materiaux_actuels": "Bois garni de feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEC-BARRE-CENT",
+   "systeme": "S-MEC",
+   "nom": "Barre de centres",
+   "nom_en": "Main action rail",
+   "fonction": "Poutre qui porte les fourches de toute la mécanique.",
+   "materiaux_actuels": "Bois dur, souvent aluminium extrudé sur les mécaniques modernes.",
+   "ordres_de_grandeur": "Doit rester droite au dixième de millimètre sur toute la longueur, à vérifier.",
+   "problematiques": [
+    "Q-MEC-10",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-MEC-CONSOLES",
+   "systeme": "S-MEC",
+   "nom": "Consoles de mécanique",
+   "nom_en": "Action brackets",
+   "fonction": "Pièces qui positionnent la mécanique dans le piano.",
+   "materiaux_actuels": "Fonte ou aluminium.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-10"
+   ]
+  },
+  {
+   "id": "P-MEC-CUILLER",
+   "systeme": "S-MEC",
+   "nom": "Cuillère",
+   "nom_en": "Damper spoon",
+   "fonction": "Partie du chevalet qui soulève le levier d'étouffoir.",
+   "materiaux_actuels": "Fil de laiton ou d'acier recourbé.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06"
+   ]
+  },
+  {
+   "id": "P-MEC-LEVIER-ETF",
+   "systeme": "S-MEC",
+   "nom": "Levier d'étouffoir de droit",
+   "nom_en": "Upright damper lever",
+   "fonction": "Porte la tête d'étouffoir et l'écarte de la corde.",
+   "materiaux_actuels": "Bois, axe et garniture comme les autres pièces.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-MEC-01"
+   ]
+  },
+  {
+   "id": "P-MEC-TETE-ETF",
+   "systeme": "S-MEC",
+   "nom": "Tête d'étouffoir",
+   "nom_en": "Damper head (block)",
+   "fonction": "Porte le feutre d'étouffoir et le presse sur la corde.",
+   "materiaux_actuels": "Bois.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06"
+   ]
+  },
+  {
+   "id": "P-MEC-FEUTRE-ETF",
+   "systeme": "S-MEC",
+   "nom": "Feutre d'étouffoir",
+   "nom_en": "Damper felt",
+   "fonction": "Arrête la vibration de la corde quand la touche remonte.",
+   "materiaux_actuels": "Feutre de laine, en coin ou plat selon la tessiture.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-MAT-02"
+   ]
+  },
+  {
+   "id": "P-MEC-RESS-ETF",
+   "systeme": "S-MEC",
+   "nom": "Ressort d'étouffoir",
+   "nom_en": "Damper spring",
+   "fonction": "Presse l'étouffoir de droit sur la corde.",
+   "materiaux_actuels": "Fil d'acier à ressort.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-MEC-09"
+   ]
+  },
+  {
+   "id": "P-MEC-BARRE-ETF",
+   "systeme": "S-MEC",
+   "nom": "Barre de soulèvement des étouffoirs",
+   "nom_en": "Damper lift rail",
+   "fonction": "Écarte tous les étouffoirs ensemble quand on enfonce la pédale forte.",
+   "materiaux_actuels": "Bois ou métal garni de feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEC-BASCULE-Q",
+   "systeme": "S-MEC",
+   "nom": "Chevalet à répétition double",
+   "nom_en": "Grand repetition wippen",
+   "fonction": "Levier qui porte l'échappement et le levier de répétition ; coeur de la répétition rapide du piano à queue.",
+   "materiaux_actuels": "Charme ou érable, parfois composite.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-02",
+    "Q-MEC-04",
+    "Q-MEC-10"
+   ]
+  },
+  {
+   "id": "P-MEC-LEVIER-REP",
+   "systeme": "S-MEC",
+   "nom": "Levier de répétition",
+   "nom_en": "Repetition lever",
+   "fonction": "Retient le rouleau après l'échappement pour permettre de rejouer avant que la touche ne remonte.",
+   "materiaux_actuels": "Charme ou érable.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-04"
+   ]
+  },
+  {
+   "id": "P-MEC-RESS-REP",
+   "systeme": "S-MEC",
+   "nom": "Ressort de répétition",
+   "nom_en": "Repetition spring",
+   "fonction": "Soulève le levier de répétition ; sa force se règle.",
+   "materiaux_actuels": "Fil d'acier à ressort.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-04",
+    "Q-MEC-09"
+   ]
+  },
+  {
+   "id": "P-MEC-ECH-Q",
+   "systeme": "S-MEC",
+   "nom": "Échappement de queue",
+   "nom_en": "Grand jack",
+   "fonction": "Pousse le rouleau puis s'échappe en butant sur la poupée.",
+   "materiaux_actuels": "Charme ou érable.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MEC-04"
+   ]
+  },
+  {
+   "id": "P-MEC-ROULEAU",
+   "systeme": "S-MEC",
+   "nom": "Rouleau",
+   "nom_en": "Knuckle",
+   "fonction": "Cylindre garni de cuir et de feutre sous le manche ; reçoit l'échappement.",
+   "materiaux_actuels": "Bois, sous-feutre, peau.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MAT-06",
+    "Q-MEC-01"
+   ]
+  },
+  {
+   "id": "P-MEC-FOURCHE-Q",
+   "systeme": "S-MEC",
+   "nom": "Fourche de marteau de queue",
+   "nom_en": "Grand hammer flange",
+   "fonction": "Palier du manche de marteau sur la barre de marteaux.",
+   "materiaux_actuels": "Charme ou érable, axe et garniture.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-01"
+   ]
+  },
+  {
+   "id": "P-MEC-POUPEE-Q",
+   "systeme": "S-MEC",
+   "nom": "Poupée d'échappement de queue",
+   "nom_en": "Grand let-off button",
+   "fonction": "Fait basculer l'échappement à la bonne distance de la corde.",
+   "materiaux_actuels": "Bois et feutre sur vis.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-MEC-VIS-REP",
+   "systeme": "S-MEC",
+   "nom": "Vis de chute (de répétition)",
+   "nom_en": "Drop screw",
+   "fonction": "Règle la hauteur où le levier de répétition est arrêté (la « chute » du marteau).",
+   "materiaux_actuels": "Vis et feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-04",
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-MEC-ATTRAPE-Q",
+   "systeme": "S-MEC",
+   "nom": "Attrape de queue",
+   "nom_en": "Grand backcheck",
+   "fonction": "Bloc sur la touche qui saisit la queue du marteau au retour.",
+   "materiaux_actuels": "Bois garni de feutre et de cuir, sur fil.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-07"
+   ]
+  },
+  {
+   "id": "P-MEC-REPOSE-MART",
+   "systeme": "S-MEC",
+   "nom": "Repose-marteaux",
+   "nom_en": "Hammer rest rail",
+   "fonction": "Barre garnie de feutre où reposent les manches au repos.",
+   "materiaux_actuels": "Bois et feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEC-ETF-Q",
+   "systeme": "S-MEC",
+   "nom": "Levier d'étouffoir de queue",
+   "nom_en": "Grand damper underlever",
+   "fonction": "Levier soulevé par l'arrière de la touche ; porte le fil et la tête d'étouffoir.",
+   "materiaux_actuels": "Bois, axe et garniture, plomb d'équilibrage.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-MEC-01"
+   ]
+  },
+  {
+   "id": "P-MEC-FIL-ETF",
+   "systeme": "S-MEC",
+   "nom": "Fil et guide d'étouffoir de queue",
+   "nom_en": "Grand damper wire and guide rail",
+   "fonction": "Relie le levier à la tête, guidé dans une barre garnie.",
+   "materiaux_actuels": "Fil de laiton, barre de bois garnie de drap.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEC-SOSTENUTO",
+   "systeme": "S-MEC",
+   "nom": "Barre et onglets de pédale tonale",
+   "nom_en": "Sostenuto rod and tabs",
+   "fonction": "Retient levés les étouffoirs des notes tenues au moment où l'on enfonce la pédale tonale.",
+   "materiaux_actuels": "Métal, bois, feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-02"
+   ]
+  },
+  {
+   "id": "P-MAR-TETE",
+   "systeme": "S-MAR",
+   "nom": "Tête de marteau (bois)",
+   "nom_en": "Hammer moulding",
+   "fonction": "Noyau en bois sur lequel est collé le feutre ; porte une partie de la masse.",
+   "materiaux_actuels": "Charme, érable, acajou.",
+   "ordres_de_grandeur": "Masse totale du marteau de l'ordre de 10 g dans les basses à 5 g dans les aigus, à vérifier.",
+   "problematiques": [
+    "Q-MAR-04",
+    "Q-MAT-04"
+   ]
+  },
+  {
+   "id": "P-MAR-FEUTRE",
+   "systeme": "S-MAR",
+   "nom": "Feutre de marteau",
+   "nom_en": "Hammer felt",
+   "fonction": "Frappe la corde : sa raideur non linéaire décide du timbre selon la force du jeu.",
+   "materiaux_actuels": "Feutre de laine pressé à chaud, d'épaisseur décroissante des basses aux aigus.",
+   "ordres_de_grandeur": "Temps de contact de l'ordre de 1 à 4 ms, vitesse du marteau de 0,5 à 6 m/s (Askenfelt et Jansson).",
+   "problematiques": [
+    "Q-MAR-01",
+    "Q-MAR-02",
+    "Q-MAR-03"
+   ]
+  },
+  {
+   "id": "P-MAR-SOUS-FEUTRE",
+   "systeme": "S-MAR",
+   "nom": "Sous-feutre",
+   "nom_en": "Underfelt",
+   "fonction": "Couche intermédiaire entre le bois et le feutre principal.",
+   "materiaux_actuels": "Feutre de laine, parfois de couleur.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAR-01",
+    "Q-MAR-03"
+   ]
+  },
+  {
+   "id": "P-MAR-AGRAFE",
+   "systeme": "S-MAR",
+   "nom": "Agrafe de marteau",
+   "nom_en": "Hammer staple",
+   "fonction": "Agrafe métallique qui maintient le feutre aux extrémités (basses).",
+   "materiaux_actuels": "Acier ou laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAT-01"
+   ]
+  },
+  {
+   "id": "P-MAR-QUEUE",
+   "systeme": "S-MAR",
+   "nom": "Queue de marteau",
+   "nom_en": "Hammer tail",
+   "fonction": "Partie arrière de la tête de queue, saisie par l'attrape.",
+   "materiaux_actuels": "Bois, rainuré ou lisse.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-07"
+   ]
+  },
+  {
+   "id": "P-COR-LISSE",
+   "systeme": "S-COR",
+   "nom": "Corde lisse",
+   "nom_en": "Plain string",
+   "fonction": "Corde d'acier des médiums et aigus, deux ou trois par note.",
+   "materiaux_actuels": "Fil d'acier à haute résistance (corde à piano).",
+   "ordres_de_grandeur": "Diamètres de l'ordre de 0,8 à 1,6 mm ; tension par corde de l'ordre de 700 à 900 N, à vérifier.",
+   "problematiques": [
+    "Q-COR-01",
+    "Q-COR-04",
+    "Q-COR-06"
+   ]
+  },
+  {
+   "id": "P-COR-FILEE",
+   "systeme": "S-COR",
+   "nom": "Corde filée",
+   "nom_en": "Wound string",
+   "fonction": "Corde des basses : âme d'acier entourée d'un ou deux filages de cuivre qui ajoutent de la masse sans trop de raideur.",
+   "materiaux_actuels": "Âme acier, filage cuivre (parfois fer doux).",
+   "ordres_de_grandeur": "Diamètre extérieur jusqu'à 5 mm et plus dans l'extrême grave, à vérifier.",
+   "problematiques": [
+    "Q-COR-01",
+    "Q-COR-02"
+   ]
+  },
+  {
+   "id": "P-COR-CHEVILLE",
+   "systeme": "S-COR",
+   "nom": "Cheville d'accord",
+   "nom_en": "Tuning pin",
+   "fonction": "Axe fileté enfoncé dans le sommier, autour duquel la corde s'enroule ; tient la tension par frottement.",
+   "materiaux_actuels": "Acier, souvent bleui ou nickelé.",
+   "ordres_de_grandeur": "Diamètre de l'ordre de 7 mm ; couple de rotation de l'ordre de 10 à 20 N.m, à vérifier.",
+   "problematiques": [
+    "Q-COR-03",
+    "Q-COR-04",
+    "Q-CAD-03"
+   ]
+  },
+  {
+   "id": "P-COR-SOMMIER",
+   "systeme": "S-COR",
+   "nom": "Sommier de chevilles",
+   "nom_en": "Pinblock (wrest plank)",
+   "fonction": "Bloc de bois lamellé qui tient les chevilles par serrage.",
+   "materiaux_actuels": "Érable ou hêtre lamellés croisés, collés.",
+   "ordres_de_grandeur": "Épaisseur de l'ordre de 30 à 40 mm, à vérifier.",
+   "problematiques": [
+    "Q-COR-03",
+    "Q-CAD-03",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-COR-AGRAFE",
+   "systeme": "S-COR",
+   "nom": "Agrafe",
+   "nom_en": "Agraffe",
+   "fonction": "Pièce de laiton vissée dans le cadre qui fixe la longueur parlante et l'écartement des cordes.",
+   "materiaux_actuels": "Laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-COR-05",
+    "Q-COR-04"
+   ]
+  },
+  {
+   "id": "P-COR-BARRE-PRESS",
+   "systeme": "S-COR",
+   "nom": "Barre de pression (capodastre)",
+   "nom_en": "Pressure bar (capo d'astro)",
+   "fonction": "Barre qui appuie les cordes des aigus sur un sillet venu de fonte, à la place des agrafes.",
+   "materiaux_actuels": "Fonte (venue du cadre) ou acier.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-COR-05",
+    "Q-COR-04"
+   ]
+  },
+  {
+   "id": "P-COR-POINTE-ACC",
+   "systeme": "S-COR",
+   "nom": "Pointe d'accroche",
+   "nom_en": "Hitch pin",
+   "fonction": "Pointe du cadre où la corde est accrochée par sa boucle.",
+   "materiaux_actuels": "Acier.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-01"
+   ]
+  },
+  {
+   "id": "P-COR-POINTE-CHE",
+   "systeme": "S-COR",
+   "nom": "Pointe de chevalet",
+   "nom_en": "Bridge pin",
+   "fonction": "Pointes plantées dans le chevalet, qui fixent la corde en zigzag (pincement latéral).",
+   "materiaux_actuels": "Acier nickelé ou laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-COR-04",
+    "Q-TAB-04"
+   ]
+  },
+  {
+   "id": "P-COR-DUPLEX",
+   "systeme": "S-COR",
+   "nom": "Barrette de duplex (aliquote)",
+   "nom_en": "Duplex bar (aliquot)",
+   "fonction": "Point de renvoi des longueurs non parlantes, accordées ou non.",
+   "materiaux_actuels": "Fonte ou laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-COR-07"
+   ]
+  },
+  {
+   "id": "P-COR-FEUTRE-MUET",
+   "systeme": "S-COR",
+   "nom": "Drap d'amortissement des longueurs mortes",
+   "nom_en": "String braid (understring felt)",
+   "fonction": "Étouffe les longueurs de corde hors de la partie parlante.",
+   "materiaux_actuels": "Drap ou feutre tressé.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-COR-07",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-TAB-TABLE",
+   "systeme": "S-TAB",
+   "nom": "Table d'harmonie",
+   "nom_en": "Soundboard",
+   "fonction": "Plaque mince qui rayonne le son ; reçoit l'énergie des cordes par les chevalets.",
+   "materiaux_actuels": "Épicéa à fil serré, assemblé en lames, fil parallèle aux touches environ.",
+   "ordres_de_grandeur": "Épaisseur de l'ordre de 6 à 10 mm ; surface de l'ordre de 1 m2 (droit) à 2 m2 (queue de concert), à vérifier.",
+   "problematiques": [
+    "Q-TAB-01",
+    "Q-TAB-02",
+    "Q-TAB-05",
+    "Q-TAB-06",
+    "Q-TAB-07",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-TAB-BARRES",
+   "systeme": "S-TAB",
+   "nom": "Barres de table",
+   "nom_en": "Ribs",
+   "fonction": "Barres collées en travers du fil : raidissent la table dans la direction faible et tiennent le bombé.",
+   "materiaux_actuels": "Épicéa ou pin.",
+   "ordres_de_grandeur": "Une dizaine de barres, de l'ordre de 20 mm de haut, à vérifier.",
+   "problematiques": [
+    "Q-TAB-03",
+    "Q-TAB-02",
+    "Q-TAB-01"
+   ]
+  },
+  {
+   "id": "P-TAB-CHEV-AIG",
+   "systeme": "S-TAB",
+   "nom": "Chevalet principal (aigus et médium)",
+   "nom_en": "Long (treble) bridge",
+   "fonction": "Transmet la vibration des cordes à la table ; fixe la fin de la longueur parlante.",
+   "materiaux_actuels": "Hêtre ou érable lamellé, coiffe en bois dur.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-TAB-04",
+    "Q-TAB-02"
+   ]
+  },
+  {
+   "id": "P-TAB-CHEV-BAS",
+   "systeme": "S-TAB",
+   "nom": "Chevalet des basses",
+   "nom_en": "Bass bridge",
+   "fonction": "Chevalet séparé des cordes filées, souvent posé sur une console pour gagner de la longueur.",
+   "materiaux_actuels": "Hêtre ou érable lamellé.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-TAB-04",
+    "Q-COR-01"
+   ]
+  },
+  {
+   "id": "P-TAB-CONSOLE",
+   "systeme": "S-TAB",
+   "nom": "Console de chevalet des basses",
+   "nom_en": "Bass bridge cantilever (apron)",
+   "fonction": "Éloigne le chevalet des basses du bord de la table.",
+   "materiaux_actuels": "Bois dur.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-TAB-04"
+   ]
+  },
+  {
+   "id": "P-TAB-FILET",
+   "systeme": "S-TAB",
+   "nom": "Filet (contour) de table",
+   "nom_en": "Soundboard liner (inner rim)",
+   "fonction": "Bordure sur laquelle la table est collée ; fixe ses conditions aux limites.",
+   "materiaux_actuels": "Résineux ou bois dur.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-TAB-01",
+    "Q-TAB-05"
+   ]
+  },
+  {
+   "id": "P-TAB-COIFFE",
+   "systeme": "S-TAB",
+   "nom": "Coiffe de chevalet",
+   "nom_en": "Bridge cap",
+   "fonction": "Couche supérieure du chevalet où sont plantées les pointes ; résiste à l'écrasement par les cordes.",
+   "materiaux_actuels": "Bois dur, parfois composite.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-TAB-04",
+    "Q-MAT-04"
+   ]
+  },
+  {
+   "id": "P-CAD-CADRE",
+   "systeme": "S-CAD",
+   "nom": "Cadre en fonte",
+   "nom_en": "Cast-iron plate",
+   "fonction": "Tient la tension cumulée des cordes et les positionne.",
+   "materiaux_actuels": "Fonte grise moulée au sable.",
+   "ordres_de_grandeur": "Tension totale des cordes de l'ordre de 20 tonnes-force sur un grand piano ; masse du cadre de l'ordre de 100 à 200 kg, à vérifier.",
+   "problematiques": [
+    "Q-CAD-01",
+    "Q-CAD-02",
+    "Q-CAD-05"
+   ]
+  },
+  {
+   "id": "P-CAD-BARRAGE",
+   "systeme": "S-CAD",
+   "nom": "Barrage (piano droit)",
+   "nom_en": "Back frame (back posts)",
+   "fonction": "Charpente en bois au dos du piano droit, qui porte la table et le sommier avec le cadre.",
+   "materiaux_actuels": "Résineux ou bois dur, en poteaux.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-04",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-CAD-CEINTURE",
+   "systeme": "S-CAD",
+   "nom": "Ceinture (piano à queue)",
+   "nom_en": "Rim",
+   "fonction": "Contour cintré du piano à queue ; porte la table et le cadre.",
+   "materiaux_actuels": "Lamellé d'érable ou de hêtre cintré à la presse.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-04",
+    "Q-TAB-05"
+   ]
+  },
+  {
+   "id": "P-CAD-POUTRES",
+   "systeme": "S-CAD",
+   "nom": "Poutres (piano à queue)",
+   "nom_en": "Beams (braces)",
+   "fonction": "Charpente sous la table du piano à queue, liée à la ceinture.",
+   "materiaux_actuels": "Bois massif.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-04"
+   ]
+  },
+  {
+   "id": "P-CAD-BOULONS",
+   "systeme": "S-CAD",
+   "nom": "Boulons de cadre et vis de nez",
+   "nom_en": "Plate bolts and nose bolts",
+   "fonction": "Lient le cadre à la structure en bois et au sommier.",
+   "materiaux_actuels": "Acier.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-01",
+    "Q-CAD-03"
+   ]
+  },
+  {
+   "id": "P-MEU-CAISSE",
+   "systeme": "S-MEU",
+   "nom": "Caisse (meuble)",
+   "nom_en": "Case",
+   "fonction": "Habille, protège et porte l'instrument.",
+   "materiaux_actuels": "Panneaux plaqués, massif, aggloméré sur les pianos économiques.",
+   "ordres_de_grandeur": "Masse totale d'un droit de l'ordre de 200 à 250 kg, d'un queue de 250 à 500 kg, à vérifier.",
+   "problematiques": [
+    "Q-MEU-03",
+    "Q-MAT-07"
+   ]
+  },
+  {
+   "id": "P-MEU-COUVERCLE",
+   "systeme": "S-MEU",
+   "nom": "Couvercle et béquille",
+   "nom_en": "Lid and lid prop",
+   "fonction": "Couvre l'instrument ; sur le queue, réflecteur réglable par la béquille.",
+   "materiaux_actuels": "Panneau plaqué, charnière piano.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-03",
+    "Q-CAD-05"
+   ]
+  },
+  {
+   "id": "P-MEU-CYLINDRE",
+   "systeme": "S-MEU",
+   "nom": "Cylindre",
+   "nom_en": "Fallboard",
+   "fonction": "Couvercle du clavier.",
+   "materiaux_actuels": "Bois plaqué, parfois freiné (fermeture lente).",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-05"
+   ]
+  },
+  {
+   "id": "P-MEU-PUPITRE",
+   "systeme": "S-MEU",
+   "nom": "Pupitre",
+   "nom_en": "Music desk",
+   "fonction": "Porte la partition.",
+   "materiaux_actuels": "Bois.",
+   "ordres_de_grandeur": "",
+   "problematiques": []
+  },
+  {
+   "id": "P-MEU-SOLE",
+   "systeme": "S-MEU",
+   "nom": "Sole (plateau de clavier)",
+   "nom_en": "Keybed",
+   "fonction": "Plateau sur lequel repose le châssis de clavier ; sa planéité conditionne le réglage.",
+   "materiaux_actuels": "Bois massif ou contreplaqué.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CLA-02",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-MEU-PIEDS",
+   "systeme": "S-MEU",
+   "nom": "Pieds et roulettes",
+   "nom_en": "Legs and casters",
+   "fonction": "Portent l'instrument ; roulettes pour le déplacer sur de courtes distances.",
+   "materiaux_actuels": "Bois, laiton, roulettes métal ou caoutchouc.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-CAD-05"
+   ]
+  },
+  {
+   "id": "P-MEU-PEDALES",
+   "systeme": "S-MEU",
+   "nom": "Pédales",
+   "nom_en": "Pedals",
+   "fonction": "Commandent les étouffoirs (forte), la douce et la tonale ou la sourdine.",
+   "materiaux_actuels": "Laiton ou fonte, axe et garniture.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01",
+    "Q-MEU-02"
+   ]
+  },
+  {
+   "id": "P-MEU-LYRE",
+   "systeme": "S-MEU",
+   "nom": "Lyre",
+   "nom_en": "Pedal lyre",
+   "fonction": "Porte les pédales du piano à queue et transmet leur mouvement vers le haut.",
+   "materiaux_actuels": "Bois, tiges métalliques.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01"
+   ]
+  },
+  {
+   "id": "P-MEU-TRINGLES",
+   "systeme": "S-MEU",
+   "nom": "Tringles et leviers de pédale",
+   "nom_en": "Trapwork",
+   "fonction": "Renvoient le mouvement de la pédale à la mécanique.",
+   "materiaux_actuels": "Bois, fil d'acier, feutre, cuir.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEU-RESS-PED",
+   "systeme": "S-MEU",
+   "nom": "Ressorts de pédale",
+   "nom_en": "Pedal springs",
+   "fonction": "Ramènent la pédale et équilibrent la charge des étouffoirs.",
+   "materiaux_actuels": "Ressorts d'acier (lame ou spirale).",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01",
+    "Q-MEC-09"
+   ]
+  },
+  {
+   "id": "P-MEU-SOURDINE",
+   "systeme": "S-MEU",
+   "nom": "Barre de sourdine (modérateur)",
+   "nom_en": "Practice (muffler) rail",
+   "fonction": "Interpose une bande de feutre entre marteaux et cordes (piano droit) pour jouer doucement.",
+   "materiaux_actuels": "Bois et feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-01"
+   ]
+  },
+  {
+   "id": "P-MEU-PANNEAUX",
+   "systeme": "S-MEU",
+   "nom": "Panneaux avant",
+   "nom_en": "Upper and lower panels",
+   "fonction": "Ferment le piano droit devant la mécanique et les pédales ; jouent sur le rayonnement.",
+   "materiaux_actuels": "Bois plaqué.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEU-03"
+   ]
+  },
+  {
+   "id": "P-MEU-CHARNIERES",
+   "systeme": "S-MEU",
+   "nom": "Charnières",
+   "nom_en": "Hinges",
+   "fonction": "Articulent couvercle, cylindre et pupitre.",
+   "materiaux_actuels": "Laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MAT-DRAP",
+   "systeme": "S-MAT",
+   "nom": "Drap de garniture",
+   "nom_en": "Bushing cloth",
+   "fonction": "Matière des garnitures d'axe et de mortaise.",
+   "materiaux_actuels": "Laine tissée puis feutrée, épaisseurs calibrées.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAT-02",
+    "Q-MEC-01"
+   ]
+  },
+  {
+   "id": "P-MAT-FEUTRES",
+   "systeme": "S-MAT",
+   "nom": "Feutres techniques",
+   "nom_en": "Technical felts",
+   "fonction": "Rondelles, butées, étouffoirs, sous-feutres : amortir, caler, étouffer.",
+   "materiaux_actuels": "Feutre de laine de densités variées ; feutres synthétiques à l'essai.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAT-02",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MAT-CUIR",
+   "systeme": "S-MAT",
+   "nom": "Peaux et cuirs",
+   "nom_en": "Leathers (buckskin)",
+   "fonction": "Garnissent rouleaux, attrapes, noix : contact souple et silencieux.",
+   "materiaux_actuels": "Peau de daim ou de cerf, cuir chamoisé.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAT-06"
+   ]
+  },
+  {
+   "id": "P-MAT-COLLES",
+   "systeme": "S-MAT",
+   "nom": "Colles",
+   "nom_en": "Glues",
+   "fonction": "Assemblent bois, feutres, draps et cuirs.",
+   "materiaux_actuels": "Colle animale (de peau, d'os), vinylique (PVA), époxy, cyanoacrylate.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAT-01"
+   ]
+  },
+  {
+   "id": "P-MAT-FINITIONS",
+   "systeme": "S-MAT",
+   "nom": "Vernis et finitions",
+   "nom_en": "Finishes",
+   "fonction": "Protègent le meuble et parfois la table.",
+   "materiaux_actuels": "Gomme-laque, vernis polyuréthane, polyester, huiles.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-TAB-05",
+    "Q-MAT-01"
+   ]
+  },
+  {
+   "id": "P-MES-CLE",
+   "systeme": "S-MES",
+   "nom": "Clé d'accord",
+   "nom_en": "Tuning lever (hammer)",
+   "fonction": "Tourne les chevilles.",
+   "materiaux_actuels": "Acier, manche bois ou composite.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-COR-04"
+   ]
+  },
+  {
+   "id": "P-MES-COINS",
+   "systeme": "S-MES",
+   "nom": "Coins et sourdines d'accord",
+   "nom_en": "Tuning mutes",
+   "fonction": "Font taire les cordes voisines pendant l'accord.",
+   "materiaux_actuels": "Caoutchouc, feutre.",
+   "ordres_de_grandeur": "",
+   "problematiques": []
+  },
+  {
+   "id": "P-MES-POIDS",
+   "systeme": "S-MES",
+   "nom": "Jeu de poids de touche",
+   "nom_en": "Key weights",
+   "fonction": "Mesurent le poids d'enfoncement et de remontée des touches.",
+   "materiaux_actuels": "Laiton, acier.",
+   "ordres_de_grandeur": "Poids d'enfoncement courant de l'ordre de 45 à 55 g, de remontée de 20 à 30 g, à vérifier.",
+   "problematiques": [
+    "Q-MES-01",
+    "Q-CLA-01"
+   ]
+  },
+  {
+   "id": "P-MES-CALIBRES",
+   "systeme": "S-MES",
+   "nom": "Règles et calibres de réglage",
+   "nom_en": "Regulating gauges",
+   "fonction": "Contrôlent hauteur, enfoncement, course des marteaux.",
+   "materiaux_actuels": "Acier, aluminium.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-MES-BANC-MEC",
+   "systeme": "S-MES",
+   "nom": "Gabarit de mécanique (banc d'une note)",
+   "nom_en": "Action model (one-note jig)",
+   "fonction": "Une note complète montée sur un support, pour régler et mesurer hors du piano.",
+   "materiaux_actuels": "Bois, aluminium, pièces imprimées.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MES-02",
+    "Q-MES-04",
+    "Q-MES-01"
+   ]
+  },
+  {
+   "id": "P-MES-CAPTEURS",
+   "systeme": "S-MES",
+   "nom": "Capteurs",
+   "nom_en": "Sensors",
+   "fonction": "Mesurent position de la touche, vitesse du marteau, vibration de la table.",
+   "materiaux_actuels": "Capteurs optiques, accéléromètres, microphones, cellules de force.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MES-02",
+    "Q-MES-03"
+   ]
+  },
+  {
+   "id": "P-MES-HYGRO",
+   "systeme": "S-MES",
+   "nom": "Hygromètre et enregistreur",
+   "nom_en": "Hygrometer and logger",
+   "fonction": "Suit l'humidité et la température autour de l'instrument.",
+   "materiaux_actuels": "Électronique.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-ENV-01",
+    "Q-ENV-02"
+   ]
+  },
+  {
+   "id": "P-MES-AIGUILLES",
+   "systeme": "S-MES",
+   "nom": "Aiguilles à harmoniser",
+   "nom_en": "Voicing needles",
+   "fonction": "Piquent le feutre pour l'assouplir.",
+   "materiaux_actuels": "Acier.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MAR-02"
+   ]
+  },
+  {
+   "id": "P-MES-OUTILS-AXE",
+   "systeme": "S-MES",
+   "nom": "Outils de garniture et d'axe",
+   "nom_en": "Bushing and centre pin tools",
+   "fonction": "Posent les garnitures, chassent et calibrent les axes.",
+   "materiaux_actuels": "Acier, laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-01",
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-ENV-REGUL",
+   "systeme": "S-ENV",
+   "nom": "Régulateur d'humidité intégré",
+   "nom_en": "In-piano humidity control",
+   "fonction": "Humidifie ou déshumidifie l'air dans le piano.",
+   "materiaux_actuels": "Résistance chauffante, réservoir et mèches, hygrostat.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-ENV-01",
+    "Q-ENV-03"
+   ]
+  }
+ ],
+ "problematiques": [
+  {
+   "id": "Q-CLA-01",
+   "titre": "Dispersion du poids des touches et équilibrage",
+   "systeme": "S-CLA",
+   "enonce": "Comment obtenir 88 touches au poids d'enfoncement et de remontée réguliers, avec une inertie qui progresse sans saut des basses aux aigus ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MECA",
+    "C-REG",
+    "C-PROG",
+    "C-METRO"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CLA-02",
+   "titre": "Frottement des touches dans leurs garnitures",
+   "systeme": "S-CLA",
+   "enonce": "Quelle garniture et quel jeu donnent un guidage sans bruit ni flottement avec le moins de frottement possible, et stable dans le temps ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-TRIBO",
+    "C-TEXT",
+    "C-METRO"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CLA-03",
+   "titre": "Inertie de la touche : plombs ou ressorts",
+   "systeme": "S-CLA",
+   "enonce": "Peut-on alléger les touches (moins de plomb) sans perdre le contrôle du jeu rapide et du pianissimo, par exemple avec des ressorts d'aide ou une autre répartition des masses ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-DYN",
+    "C-MECA",
+    "C-JEU"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CLA-04",
+   "titre": "Raideur et matériau des touches",
+   "systeme": "S-CLA",
+   "enonce": "Quelle flexion de la touche est acceptable, et quels bois ou matériaux de substitution (bois locaux, lamellé, composites) gardent raideur et légèreté ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-BOIS",
+    "C-MATX"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-01",
+   "titre": "Frottement des axes : drap, PTFE, roulements, flexures",
+   "systeme": "S-MEC",
+   "enonce": "Quel pivot donne un frottement faible, régulier, silencieux et durable : drap de laine, PTFE, roulement miniature, pivot flexible (flexure) ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-TRIBO",
+    "C-MECA",
+    "C-METRO",
+    "C-3D"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-02",
+   "titre": "Géométrie et rapport de levier de la mécanique",
+   "systeme": "S-MEC",
+   "enonce": "Comment choisir les longueurs de levier et les points de contact pour obtenir le bon rapport touche-marteau, une force régulière sur toute la course et un réglage facile ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MECA",
+    "C-CAO",
+    "C-PROG",
+    "C-REG"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-03",
+   "titre": "Échappement : géométrie, sortie et sensation",
+   "systeme": "S-MEC",
+   "enonce": "Comment dessiner le bec d'échappement, la noix ou le rouleau et la poupée pour un échappement net, régulier et peu sensible à l'usure ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MECA",
+    "C-DYN",
+    "C-REG"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-04",
+   "titre": "Répétition double du piano à queue",
+   "systeme": "S-MEC",
+   "enonce": "Comment dimensionner le levier de répétition et son ressort pour rejouer vite, sans double frappe ni perte de puissance, et avec un réglage robuste ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-DYN",
+    "C-MECA",
+    "C-REG",
+    "C-JEU"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-05",
+   "titre": "Répétition de la mécanique de piano droit",
+   "systeme": "S-MEC",
+   "enonce": "Peut-on rapprocher la répétition d'un piano droit de celle d'un queue, sans complexité ni coût excessifs ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MECA",
+    "C-DYN",
+    "C-JEU"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-06",
+   "titre": "Étouffoirs : étouffer vite et sans bruit",
+   "systeme": "S-MEC",
+   "enonce": "Quels feutre, géométrie et force d'appui étouffent une corde en moins de temps qu'il n'en faut à l'oreille pour l'entendre traîner, sans bruit de contact ni charge excessive sur la pédale ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-DYN",
+    "C-TEXT",
+    "C-REG"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-07",
+   "titre": "Attrapes : saisir le marteau sans rebond",
+   "systeme": "S-MEC",
+   "enonce": "Quelle géométrie et quelles garnitures d'attrape saisissent le marteau sur toute la plage de dynamique sans rebond ni gêne à la répétition ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-DYN",
+    "C-MECA",
+    "C-REG"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-08",
+   "titre": "Bruits parasites de la mécanique et du pédalier",
+   "systeme": "S-MEC",
+   "enonce": "Comment concevoir pour qu'aucune pièce ne cliquette, ne grince ni ne frappe : jeux, butées, garnitures, choix de matériaux ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-TRIBO",
+    "C-REG"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-09",
+   "titre": "Ressorts : dimensionnement, dispersion et fatigue",
+   "systeme": "S-MEC",
+   "enonce": "Comment spécifier et fabriquer les ressorts de la mécanique pour qu'ils soient réguliers d'une note à l'autre et ne se fatiguent pas ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-MECA",
+    "C-METAL"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEC-10",
+   "titre": "Tolérances et dispersion sur 88 notes",
+   "systeme": "S-MEC",
+   "enonce": "Quelles tolérances de fabrication garantissent qu'une mécanique se règle en quelques heures, et comment les tenir en petite série ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-FAB",
+    "C-METRO",
+    "C-CAO",
+    "C-INDUS"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAR-01",
+   "titre": "Compression, fatigue et usure du feutre de marteau",
+   "systeme": "S-MAR",
+   "enonce": "Comment modéliser et mesurer la raideur non linéaire et hystérétique du feutre, et sa dérive avec le jeu (tassement, rainures) ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-TEXT",
+    "C-DYN",
+    "C-METRO",
+    "C-PROG"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAR-02",
+   "titre": "Dureté et harmonisation",
+   "systeme": "S-MAR",
+   "enonce": "Que fait vraiment le piquage ou le durcisseur sur le feutre, et peut-on prévoir le timbre à partir de mesures de dureté ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-TEXT",
+    "C-ACOU",
+    "C-REG",
+    "C-METRO"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAR-03",
+   "titre": "Feutres de marteau alternatifs",
+   "systeme": "S-MAR",
+   "enonce": "Peut-on fabriquer des marteaux avec des laines locales, des feutres synthétiques ou des structures en couches, avec un timbre et une tenue comparables ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-TEXT",
+    "C-MATX",
+    "C-ACOU"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAR-04",
+   "titre": "Masse du marteau et point de frappe par note",
+   "systeme": "S-MAR",
+   "enonce": "Comment répartir la masse des marteaux et choisir le point de frappe pour chaque note (timbre, puissance, poids de touche) ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-DYN",
+    "C-PROG"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-01",
+   "titre": "Plan de cordes et inharmonicité",
+   "systeme": "S-COR",
+   "enonce": "Comment choisir longueurs, diamètres et tensions de toutes les cordes pour limiter l'inharmonicité, régulariser la tension et passer sans rupture des cordes lisses aux filées ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-PROG",
+    "C-ACC",
+    "C-RDM"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-02",
+   "titre": "Conception des cordes filées",
+   "systeme": "S-COR",
+   "enonce": "Âme, filage simple ou double, matériau du filage : comment dessiner une corde filée juste, peu inharmonique, sans bourdonnement et fabricable ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-METAL",
+    "C-FAB"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-03",
+   "titre": "Tenue des chevilles dans le sommier",
+   "systeme": "S-COR",
+   "enonce": "Quel sommier (essence, lamellation, sens des fils) et quel ajustement de cheville donnent un couple régulier, durable et peu sensible à l'humidité ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-TRIBO",
+    "C-RDM",
+    "C-ACC"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-04",
+   "titre": "Stabilité de l'accord",
+   "systeme": "S-COR",
+   "enonce": "D'où viennent les dérives d'accord (frottements aux points de renvoi, fluage, cheville, table, climat) et comment les réduire dès la conception ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACC",
+    "C-TRIBO",
+    "C-BOIS",
+    "C-METRO"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-05",
+   "titre": "Terminaisons de la longueur parlante : agrafes ou barre de pression",
+   "systeme": "S-COR",
+   "enonce": "Quelle terminaison (agrafe, barre de pression, sillet) donne une longueur parlante nette, un bon timbre et un accord stable ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-MECA",
+    "C-ACC"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-06",
+   "titre": "Couplage des unissons et double décroissance",
+   "systeme": "S-COR",
+   "enonce": "Comment le couplage des cordes d'une même note par le chevalet crée la double décroissance du son, et comment la conception l'influence ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-DYN",
+    "C-ACC"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-COR-07",
+   "titre": "Longueurs non parlantes et duplex",
+   "systeme": "S-COR",
+   "enonce": "Faut-il accorder, étouffer ou laisser libres les longueurs de corde hors de la partie parlante ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-ACC"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-01",
+   "titre": "Modes propres de la table : modèle orthotrope",
+   "systeme": "S-TAB",
+   "enonce": "Construire un modèle libre (éléments finis) de la table d'harmonie barrée et bombée qui prédit ses fréquences propres et ses formes modales.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MEF",
+    "C-BOIS",
+    "C-DYN",
+    "C-PROG"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-02",
+   "titre": "Bombé et charge des cordes sur le chevalet",
+   "systeme": "S-TAB",
+   "enonce": "Quel bombé et quelle charge donner à la table pour qu'elle résiste à l'appui des cordes pendant des décennies sans perdre sa réponse ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-BOIS",
+    "C-MEF"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-03",
+   "titre": "Dimensionnement du barrage de table",
+   "systeme": "S-TAB",
+   "enonce": "Combien de barres, de quelle section, à quel espacement et avec quelle orientation pour la raideur et la répartition de masse voulues ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-MEF",
+    "C-EBEN",
+    "C-ACOU"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-04",
+   "titre": "Impédance au chevalet : puissance contre tenue du son",
+   "systeme": "S-TAB",
+   "enonce": "Comment régler la mobilité de la table au chevalet pour équilibrer puissance (transfert rapide d'énergie) et durée du son (transfert lent) ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-DYN",
+    "C-METRO"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-05",
+   "titre": "Rayonnement acoustique de la table",
+   "systeme": "S-TAB",
+   "enonce": "Comment la taille, les conditions aux limites et la structure de la table déterminent la puissance et la directivité du son, en particulier dans les graves ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-MEF",
+    "C-PROG"
+   ],
+   "difficulte": 5,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-06",
+   "titre": "Matériaux alternatifs pour la table",
+   "systeme": "S-TAB",
+   "enonce": "Bois locaux, épicéa de moindre qualité trié par mesure, contreplaqué, sandwich, composites : que peut-on substituer à l'épicéa de lutherie ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-MATX",
+    "C-ACOU",
+    "C-MEF"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-TAB-07",
+   "titre": "Fentes et perte de bombé",
+   "systeme": "S-TAB",
+   "enonce": "Pourquoi les tables se fendent et perdent leur bombé (compression du bois sous l'effet de l'humidité), et comment le prévenir ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-EBEN",
+    "C-RDM"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CAD-01",
+   "titre": "Charge des cordes sur le cadre",
+   "systeme": "S-CAD",
+   "enonce": "Calculer la charge totale et sa répartition, les contraintes dans le cadre et ses déformations, avec un coefficient de sécurité justifié.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-MEF",
+    "C-SECU"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CAD-02",
+   "titre": "Alternatives à la fonte",
+   "systeme": "S-CAD",
+   "enonce": "Acier soudé, aluminium, bois lamellé, composites : quel cadre sans fonderie, rigide, sûr, fabricable en atelier ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-MEF",
+    "C-METAL",
+    "C-FAB",
+    "C-SECU"
+   ],
+   "difficulte": 5,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CAD-03",
+   "titre": "Sommier : matériau et fabrication",
+   "systeme": "S-CAD",
+   "enonce": "Fabriquer un sommier lamellé croisé de qualité avec des moyens d'atelier, ou trouver un substitut (bois densifié, composite).",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-EBEN",
+    "C-FAB"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CAD-04",
+   "titre": "Raideur de la structure en bois",
+   "systeme": "S-CAD",
+   "enonce": "Quelle raideur doivent avoir barrage, ceinture et poutres pour que l'accord et la table ne bougent pas, et comment l'obtenir avec moins de bois ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-RDM",
+    "C-MEF",
+    "C-BOIS"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-CAD-05",
+   "titre": "Sécurité : énergie stockée et rupture",
+   "systeme": "S-CAD",
+   "enonce": "Quelles énergies sont stockées dans un piano (cordes, cadre, couvercle, masse), que se passe-t-il en cas de rupture, et quelles règles de sécurité pour les ateliers ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-SECU",
+    "C-RDM"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEU-01",
+   "titre": "Pédales et tringlerie",
+   "systeme": "S-MEU",
+   "enonce": "Comment concevoir un pédalier précis, silencieux et réglable, avec une course et une force agréables ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MECA",
+    "C-TRIBO",
+    "C-REG"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEU-02",
+   "titre": "Pédale tonale libre",
+   "systeme": "S-MEU",
+   "enonce": "Concevoir une pédale tonale simple, fiable et réglable, adaptable aussi au piano droit.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MECA",
+    "C-REG",
+    "C-CAO"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MEU-03",
+   "titre": "Meuble : poids, vibrations parasites et rayonnement",
+   "systeme": "S-MEU",
+   "enonce": "Que contribue le meuble au son, quelles vibrations parasites crée-t-il, et comment l'alléger ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-EBEN",
+    "C-MEF"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-01",
+   "titre": "Colles réversibles et compatibles",
+   "systeme": "S-MAT",
+   "enonce": "Quelle colle pour chaque assemblage, en gardant la réparabilité (réversibilité) et la tenue au climat ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MATX",
+    "C-EBEN",
+    "C-REG"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-02",
+   "titre": "Draps et feutres de garniture : caractériser et remplacer",
+   "systeme": "S-MAT",
+   "enonce": "Caractériser les draps et feutres (épaisseur, densité, raideur, frottement) et trouver des substituts disponibles et reproductibles.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-TEXT",
+    "C-TRIBO",
+    "C-METRO"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-03",
+   "titre": "Impression 3D de pièces de mécanique",
+   "systeme": "S-MAT",
+   "enonce": "Quelles pièces peut-on imprimer, en quel matériau, avec quelle précision et quel fluage sous charge permanente ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-3D",
+    "C-MATX",
+    "C-CAO",
+    "C-METRO"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-04",
+   "titre": "Bois locaux et substitution des essences",
+   "systeme": "S-MAT",
+   "enonce": "Quelles essences locales peuvent remplacer charme, érable, hêtre et épicéa, pour quelles pièces, et comment les qualifier ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-METRO",
+    "C-EBEN"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-05",
+   "titre": "Usinage CNC et gabarits pour la petite série",
+   "systeme": "S-MAT",
+   "enonce": "Quels gabarits et quelles gammes d'usinage permettent de fabriquer une mécanique ou un clavier avec une fraiseuse numérique d'atelier ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-FAB",
+    "C-CAO",
+    "C-INDUS"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-06",
+   "titre": "Cuirs et peaux : alternatives",
+   "systeme": "S-MAT",
+   "enonce": "Peut-on remplacer les peaux des rouleaux, attrapes et noix par des matériaux synthétiques ou végétaux sans bruit ni usure prématurée ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-MATX",
+    "C-TRIBO",
+    "C-TEXT"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MAT-07",
+   "titre": "Coût et fabrication en petite série",
+   "systeme": "S-MAT",
+   "enonce": "Que coûte chaque sous-ensemble, où sont les postes chers, et quelles décisions de conception font baisser le coût sans dégrader l'instrument ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-INDUS",
+    "C-FAB",
+    "C-DOC"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MES-01",
+   "titre": "Banc de poids de touche statique et dynamique",
+   "systeme": "S-MES",
+   "enonce": "Construire un banc libre qui mesure poids d'enfoncement, de remontée, frottement et inertie des touches, reproductible d'un atelier à l'autre.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ELEC",
+    "C-METRO",
+    "C-PROG",
+    "C-MECA"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MES-02",
+   "titre": "Capteurs de mouvement de la mécanique",
+   "systeme": "S-MES",
+   "enonce": "Mesurer en continu la position de la touche et du marteau (vitesse au choc, instant d'échappement) avec un matériel peu coûteux.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ELEC",
+    "C-PROG",
+    "C-METRO"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MES-03",
+   "titre": "Mesurer la table : mobilité au chevalet et modes",
+   "systeme": "S-MES",
+   "enonce": "Mesurer la mobilité au chevalet et les modes propres d'une table avec des moyens accessibles (marteau d'impact, accéléromètre, microphone).",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-METRO",
+    "C-ACOU",
+    "C-ELEC",
+    "C-PROG"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-MES-04",
+   "titre": "Protocole de réglage normalisé et outillage libre",
+   "systeme": "S-MES",
+   "enonce": "Écrire un protocole de réglage chiffré, vérifiable, et l'outillage libre qui va avec, pour que chaque instrument du projet se règle de la même façon.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-REG",
+    "C-DOC",
+    "C-METRO"
+   ],
+   "difficulte": 1,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-ENV-01",
+   "titre": "Humidité et dimensions",
+   "systeme": "S-ENV",
+   "enonce": "Comment l'humidité modifie les dimensions des pièces en bois, le bombé de la table, l'accord et le serrage des garnitures, et comment concevoir pour y résister ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-METRO",
+    "C-ACC"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-ENV-02",
+   "titre": "Température et accord",
+   "systeme": "S-ENV",
+   "enonce": "Chiffrer l'effet de la température sur l'accord (dilatations des cordes, du cadre, de la table) et en tirer des règles de conception.",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-ACOU",
+    "C-RDM",
+    "C-ACC"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
+  },
+  {
+   "id": "Q-ENV-03",
+   "titre": "Climats extrêmes et tropicalisation",
+   "systeme": "S-ENV",
+   "enonce": "Quelles adaptations pour un piano en climat tropical, très sec ou au bord de la mer (corrosion, moisissures, insectes, colles) ?",
+   "pourquoi": "",
+   "etat_de_l_art": "",
+   "pistes": [],
+   "calculs": "",
+   "mesures": "",
+   "competences": [
+    "C-BOIS",
+    "C-MATX",
+    "C-REG"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": []
+  }
+ ],
+ "competences": [
+  {
+   "id": "C-MECA",
+   "nom": "Conception mécanique",
+   "description": "Cinématique, leviers, liaisons, ressorts, mise en plan : concevoir une pièce qui fait ce qu'on attend d'elle."
+  },
+  {
+   "id": "C-TRIBO",
+   "nom": "Tribologie",
+   "description": "Frottement, usure et lubrification des contacts : drap, bois, métal, polymères."
+  },
+  {
+   "id": "C-DYN",
+   "nom": "Dynamique et vibrations",
+   "description": "Modèles masses-ressorts, systèmes multicorps, analyse modale, amortissement."
+  },
+  {
+   "id": "C-ACOU",
+   "nom": "Acoustique musicale",
+   "description": "Cordes, plaques, rayonnement, perception du timbre et de la hauteur."
+  },
+  {
+   "id": "C-MEF",
+   "nom": "Calcul par éléments finis",
+   "description": "Modélisation numérique de structures et de vibrations (FreeCAD FEM, CalculiX, Code_Aster, Elmer, etc.)."
+  },
+  {
+   "id": "C-RDM",
+   "nom": "Résistance des matériaux",
+   "description": "Contraintes, flambement, fatigue, fluage, coefficients de sécurité."
+  },
+  {
+   "id": "C-BOIS",
+   "nom": "Science du bois",
+   "description": "Anatomie, orthotropie, humidité d'équilibre, retrait, fluage, choix et séchage des essences."
+  },
+  {
+   "id": "C-MATX",
+   "nom": "Science des matériaux",
+   "description": "Polymères, composites, métaux et fontes : propriétés, mise en oeuvre, vieillissement."
+  },
+  {
+   "id": "C-TEXT",
+   "nom": "Textiles et feutres",
+   "description": "Laine, feutrage, densité, compression, fibres synthétiques, draps tissés."
+  },
+  {
+   "id": "C-FAB",
+   "nom": "Fabrication et usinage",
+   "description": "CNC, gabarits, tolérances, petite série, contrôle qualité."
+  },
+  {
+   "id": "C-3D",
+   "nom": "Impression 3D",
+   "description": "FDM, résine, frittage : matériaux, précision, fluage, post-traitement."
+  },
+  {
+   "id": "C-CAO",
+   "nom": "CAO paramétrique",
+   "description": "Modèles paramétriques libres (FreeCAD, CadQuery, OpenSCAD), formats d'échange (STEP)."
+  },
+  {
+   "id": "C-ELEC",
+   "nom": "Électronique et capteurs",
+   "description": "Capteurs optiques, accéléromètres, cellules de force, microcontrôleurs, acquisition."
+  },
+  {
+   "id": "C-PROG",
+   "nom": "Calcul scientifique et programmation",
+   "description": "Python, traitement du signal, ajustement de modèles, simulation."
+  },
+  {
+   "id": "C-METRO",
+   "nom": "Métrologie et protocoles d'essai",
+   "description": "Plans d'expérience, incertitudes, répétabilité, comparaison entre laboratoires."
+  },
+  {
+   "id": "C-ACC",
+   "nom": "Accord",
+   "description": "Accorder, juger la stabilité, l'inharmonicité et les unissons à l'oreille et à l'appareil."
+  },
+  {
+   "id": "C-REG",
+   "nom": "Réglage et harmonisation",
+   "description": "Métier du technicien : régler une mécanique, égaliser les poids, harmoniser les marteaux."
+  },
+  {
+   "id": "C-EBEN",
+   "nom": "Ébénisterie et lutherie",
+   "description": "Travail du bois massif, collages, placage, finition, table d'harmonie."
+  },
+  {
+   "id": "C-METAL",
+   "nom": "Métallurgie et fonderie",
+   "description": "Fontes, aciers, soudage, traitement thermique, tréfilage."
+  },
+  {
+   "id": "C-JEU",
+   "nom": "Pratique pianistique",
+   "description": "Juger le toucher, la répétition, la dynamique et le timbre en jouant."
+  },
+  {
+   "id": "C-INDUS",
+   "nom": "Industrialisation et coûts",
+   "description": "Nomenclatures, coûts de revient, approvisionnement, petite série."
+  },
+  {
+   "id": "C-SECU",
+   "nom": "Sécurité et normes",
+   "description": "Énergie stockée, essais destructifs, sécurité des utilisateurs, normes applicables."
+  },
+  {
+   "id": "C-DOC",
+   "nom": "Documentation et traduction",
+   "description": "Rédiger, dessiner, traduire, rendre une connaissance transmissible."
+  }
+ ]
+}
