@@ -2,6 +2,8 @@
 
 # Q-MEC-10 · Tolérances et dispersion sur 88 notes
 
+*[English version](Q-MEC-10.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

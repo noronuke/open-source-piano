@@ -2,6 +2,8 @@
 
 # Q-COR-01 · Plan de cordes et inharmonicité
 
+*[English version](Q-COR-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

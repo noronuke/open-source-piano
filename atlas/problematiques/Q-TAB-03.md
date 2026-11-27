@@ -2,6 +2,8 @@
 
 # Q-TAB-03 · Dimensionnement du barrage de table
 
+*[English version](Q-TAB-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

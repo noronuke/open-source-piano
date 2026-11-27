@@ -2,6 +2,8 @@
 
 # Q-TAB-02 · Bombé et charge des cordes sur le chevalet
 
+*[English version](Q-TAB-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

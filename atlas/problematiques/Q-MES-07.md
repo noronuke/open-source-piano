@@ -2,6 +2,8 @@
 
 # Q-MES-07 · Relever les cotes d'une mécanique existante
 
+*[English version](Q-MES-07.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

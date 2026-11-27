@@ -4,6 +4,8 @@
 
 *Plate and structure*
 
+*[English version](S-CAD.en.md)*
+
 Le cadre en fonte, le barrage arrière du piano droit, la ceinture et les poutres du piano à queue : la structure qui tient la tension des cordes, de l'ordre de 20 tonnes sur un grand piano.
 
 [Retour à l'atlas](../README.md)

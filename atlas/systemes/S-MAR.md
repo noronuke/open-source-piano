@@ -4,6 +4,8 @@
 
 *Hammers and felts*
 
+*[English version](S-MAR.en.md)*
+
 La tête de marteau, son bois et son feutre de laine pressé. Le feutre est un ressort non linéaire et hystérétique : il décide du timbre, de la dynamique et de l'usure.
 
 [Retour à l'atlas](../README.md)

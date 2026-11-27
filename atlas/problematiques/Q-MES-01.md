@@ -2,6 +2,8 @@
 
 # Q-MES-01 · Banc de poids de touche statique et dynamique
 
+*[English version](Q-MES-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

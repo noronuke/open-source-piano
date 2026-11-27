@@ -2,6 +2,8 @@
 
 # Nomenclature des pièces (116)
 
+*[English version](pieces.en.md)*
+
 *Bill of parts.* Piano droit et piano à queue. [Retour à l'atlas](README.md)
 
 ## [Clavier](systemes/S-CLA.md) (15)

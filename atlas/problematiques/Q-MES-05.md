@@ -2,6 +2,8 @@
 
 # Q-MES-05 · Banc d'une octave sonnante (jalon 3)
 
+*[English version](Q-MES-05.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

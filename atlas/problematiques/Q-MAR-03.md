@@ -2,6 +2,8 @@
 
 # Q-MAR-03 · Feutres de marteau alternatifs
 
+*[English version](Q-MAR-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Marteaux et feutres](../systemes/S-MAR.md) |

@@ -4,6 +4,8 @@
 
 *Soundboard, ribs and bridges*
 
+*[English version](S-TAB.en.md)*
+
 La plaque d'épicéa qui transforme la vibration des cordes en son, ses barres collées (le « barrage de table », à ne pas confondre avec le barrage du piano droit), son bombé et les chevalets qui reçoivent les cordes.
 
 [Retour à l'atlas](../README.md)

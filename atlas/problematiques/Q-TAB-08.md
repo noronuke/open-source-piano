@@ -2,6 +2,8 @@
 
 # Q-TAB-08 · Fabriquer une table bombée en atelier
 
+*[English version](Q-TAB-08.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

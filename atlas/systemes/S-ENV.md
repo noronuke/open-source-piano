@@ -4,6 +4,8 @@
 
 *Environment*
 
+*[English version](S-ENV.en.md)*
+
 Humidité et température : le bois bouge, l'accord bouge, les garnitures gonflent. Concevoir pour le climat réel, pas pour le laboratoire.
 
 [Retour à l'atlas](../README.md)

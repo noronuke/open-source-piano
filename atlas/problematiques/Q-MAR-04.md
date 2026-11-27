@@ -2,6 +2,8 @@
 
 # Q-MAR-04 · Masse du marteau et point de frappe par note
 
+*[English version](Q-MAR-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Marteaux et feutres](../systemes/S-MAR.md) |

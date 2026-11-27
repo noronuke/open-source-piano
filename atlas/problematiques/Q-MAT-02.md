@@ -2,6 +2,8 @@
 
 # Q-MAT-02 · Draps et feutres de garniture : caractériser et remplacer
 
+*[English version](Q-MAT-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Matériaux et procédés](../systemes/S-MAT.md) |

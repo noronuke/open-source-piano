@@ -2,6 +2,8 @@
 
 # Q-COR-06 · Couplage des unissons et double décroissance
 
+*[English version](Q-COR-06.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

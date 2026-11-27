@@ -2,6 +2,8 @@
 
 # Q-TAB-05 · Rayonnement acoustique de la table
 
+*[English version](Q-TAB-05.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

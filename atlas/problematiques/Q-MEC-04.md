@@ -2,6 +2,8 @@
 
 # Q-MEC-04 · Répétition double du piano à queue
 
+*[English version](Q-MEC-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

@@ -2,6 +2,8 @@
 
 # Q-COR-04 · Stabilité de l'accord
 
+*[English version](Q-COR-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

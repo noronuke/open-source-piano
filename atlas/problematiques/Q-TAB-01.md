@@ -2,6 +2,8 @@
 
 # Q-TAB-01 · Modes propres de la table : modèle orthotrope
 
+*[English version](Q-TAB-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

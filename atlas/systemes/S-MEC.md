@@ -4,6 +4,8 @@
 
 *Action*
 
+*[English version](S-MEC.en.md)*
+
 La chaîne de leviers entre la touche et le marteau : chevalet (bascule), échappement, noix ou rouleau, attrapes, étouffoirs. Deux familles : la mécanique de piano droit et la mécanique à répétition double du piano à queue.
 
 [Retour à l'atlas](../README.md)

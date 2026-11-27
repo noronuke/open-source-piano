@@ -2,6 +2,8 @@
 
 # Q-MEC-01 · Frottement des axes : drap, PTFE, roulements, flexures
 
+*[English version](Q-MEC-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

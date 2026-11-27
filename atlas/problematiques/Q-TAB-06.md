@@ -2,6 +2,8 @@
 
 # Q-TAB-06 · Matériaux alternatifs pour la table
 
+*[English version](Q-TAB-06.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

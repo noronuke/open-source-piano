@@ -2,6 +2,8 @@
 
 # Q-MES-04 · Protocole de réglage normalisé et outillage libre
 
+*[English version](Q-MES-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

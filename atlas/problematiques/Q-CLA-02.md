@@ -2,6 +2,8 @@
 
 # Q-CLA-02 · Frottement des touches dans leurs garnitures
 
+*[English version](Q-CLA-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Clavier](../systemes/S-CLA.md) |

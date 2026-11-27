@@ -2,6 +2,8 @@
 
 # Q-COR-03 · Tenue des chevilles dans le sommier
 
+*[English version](Q-COR-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

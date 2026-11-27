@@ -2,6 +2,8 @@
 
 # Q-MES-03 · Mesurer la table : mobilité au chevalet et modes
 
+*[English version](Q-MES-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

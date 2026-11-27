@@ -2,6 +2,8 @@
 
 # Q-MEC-02 · Géométrie et rapport de levier de la mécanique
 
+*[English version](Q-MEC-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

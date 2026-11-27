@@ -2,6 +2,8 @@
 
 # Q-CLA-01 · Dispersion du poids des touches et équilibrage
 
+*[English version](Q-CLA-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Clavier](../systemes/S-CLA.md) |

@@ -2,6 +2,8 @@
 
 # Q-MEC-05 · Répétition de la mécanique de piano droit
 
+*[English version](Q-MEC-05.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

@@ -2,6 +2,8 @@
 
 # Q-MEC-06 · Étouffoirs : étouffer vite et sans bruit
 
+*[English version](Q-MEC-06.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

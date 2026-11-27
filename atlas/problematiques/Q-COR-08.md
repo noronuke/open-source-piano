@@ -2,6 +2,8 @@
 
 # Q-COR-08 · Corrosion et vieillissement des cordes
 
+*[English version](Q-COR-08.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

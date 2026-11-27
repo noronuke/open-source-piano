@@ -2,6 +2,8 @@
 
 # Q-COR-02 · Conception des cordes filées
 
+*[English version](Q-COR-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

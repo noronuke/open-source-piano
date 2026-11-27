@@ -4,6 +4,8 @@
 
 *Materials and processes*
 
+*[English version](S-MAT.en.md)*
+
 Bois, feutres, drap, cuir, colles, métaux, plastiques, impression 3D, usinage : les matières premières du piano et la façon de les mettre en forme, avec leurs substituts possibles.
 
 [Retour à l'atlas](../README.md)

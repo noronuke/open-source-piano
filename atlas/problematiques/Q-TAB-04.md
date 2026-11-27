@@ -2,6 +2,8 @@
 
 # Q-TAB-04 · Impédance au chevalet : puissance contre tenue du son
 
+*[English version](Q-TAB-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

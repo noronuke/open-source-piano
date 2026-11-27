@@ -2,6 +2,8 @@
 
 # Q-CAD-01 · Charge des cordes sur le cadre
 
+*[English version](Q-CAD-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Cadre et structure](../systemes/S-CAD.md) |

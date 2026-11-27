@@ -2,6 +2,8 @@
 
 # Q-CAD-04 · Raideur de la structure en bois
 
+*[English version](Q-CAD-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Cadre et structure](../systemes/S-CAD.md) |

@@ -2,6 +2,8 @@
 
 # Q-MEC-07 · Attrapes : saisir le marteau sans rebond
 
+*[English version](Q-MEC-07.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

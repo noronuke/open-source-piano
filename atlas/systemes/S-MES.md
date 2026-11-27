@@ -4,6 +4,8 @@
 
 *Measurement, regulation and tooling*
 
+*[English version](S-MES.en.md)*
+
 Les bancs, capteurs, gabarits et outils qui permettent de mesurer, régler et comparer : sans mesure partagée, pas de projet ouvert.
 
 [Retour à l'atlas](../README.md)

@@ -2,6 +2,8 @@
 
 # Q-MAR-01 · Compression, fatigue et usure du feutre de marteau
 
+*[English version](Q-MAR-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Marteaux et feutres](../systemes/S-MAR.md) |

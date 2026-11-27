@@ -2,6 +2,8 @@
 
 # Q-CAD-05 · Sécurité : énergie stockée et rupture
 
+*[English version](Q-CAD-05.en.md)*
+
 | | |
 |---|---|
 | Système | [Cadre et structure](../systemes/S-CAD.md) |

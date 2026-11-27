@@ -2,6 +2,8 @@
 
 # Q-CLA-04 · Raideur et matériau des touches
 
+*[English version](Q-CLA-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Clavier](../systemes/S-CLA.md) |

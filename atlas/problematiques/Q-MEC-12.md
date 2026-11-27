@@ -2,6 +2,8 @@
 
 # Q-MEC-12 · Mécanique d'étude imprimable (jalon 1)
 
+*[English version](Q-MEC-12.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

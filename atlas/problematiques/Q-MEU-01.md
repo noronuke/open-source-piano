@@ -2,6 +2,8 @@
 
 # Q-MEU-01 · Pédales et tringlerie
 
+*[English version](Q-MEU-01.en.md)*
+
 | | |
 |---|---|
 | Système | [Meuble et pédalier](../systemes/S-MEU.md) |

@@ -2,6 +2,8 @@
 
 # Q-MES-02 · Capteurs de mouvement de la mécanique
 
+*[English version](Q-MES-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

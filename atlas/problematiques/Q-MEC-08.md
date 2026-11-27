@@ -2,6 +2,8 @@
 
 # Q-MEC-08 · Bruits parasites de la mécanique et du pédalier
 
+*[English version](Q-MEC-08.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

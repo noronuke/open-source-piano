@@ -2,6 +2,8 @@
 
 # Q-COR-05 · Terminaisons de la longueur parlante : agrafes ou barre de pression
 
+*[English version](Q-COR-05.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

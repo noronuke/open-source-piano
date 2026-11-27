@@ -2,6 +2,8 @@
 
 # Q-MEC-09 · Ressorts : dimensionnement, dispersion et fatigue
 
+*[English version](Q-MEC-09.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

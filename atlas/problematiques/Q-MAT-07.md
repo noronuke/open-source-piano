@@ -2,6 +2,8 @@
 
 # Q-MAT-07 · Coût et fabrication en petite série
 
+*[English version](Q-MAT-07.en.md)*
+
 | | |
 |---|---|
 | Système | [Matériaux et procédés](../systemes/S-MAT.md) |

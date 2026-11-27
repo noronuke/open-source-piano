@@ -4,6 +4,8 @@
 
 *Keyboard*
 
+*[English version](S-CLA.en.md)*
+
 Les touches, leviers du premier genre qui reçoivent le doigt : leur bois, leurs plombs, leurs garnitures, le châssis qui les porte. C'est ici que naît le toucher : poids, inertie, frottement.
 
 [Retour à l'atlas](../README.md)

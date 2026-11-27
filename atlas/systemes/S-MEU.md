@@ -4,6 +4,8 @@
 
 *Case and pedals*
 
+*[English version](S-MEU.en.md)*
+
 La caisse, le couvercle, le cylindre, les pieds, la lyre, les pédales et leur tringlerie : ce qui porte, protège et commande.
 
 [Retour à l'atlas](../README.md)

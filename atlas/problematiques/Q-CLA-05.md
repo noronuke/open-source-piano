@@ -2,6 +2,8 @@
 
 # Q-CLA-05 · Claviers à touches étroites
 
+*[English version](Q-CLA-05.en.md)*
+
 | | |
 |---|---|
 | Système | [Clavier](../systemes/S-CLA.md) |

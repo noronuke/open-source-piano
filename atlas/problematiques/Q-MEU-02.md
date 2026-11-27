@@ -2,6 +2,8 @@
 
 # Q-MEU-02 · Pédale tonale libre
 
+*[English version](Q-MEU-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Meuble et pédalier](../systemes/S-MEU.md) |

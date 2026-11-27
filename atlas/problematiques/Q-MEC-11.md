@@ -2,6 +2,8 @@
 
 # Q-MEC-11 · Modèle multicorps libre d'une note
 
+*[English version](Q-MEC-11.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

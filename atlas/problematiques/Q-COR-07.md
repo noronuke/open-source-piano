@@ -2,6 +2,8 @@
 
 # Q-COR-07 · Longueurs non parlantes et duplex
 
+*[English version](Q-COR-07.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

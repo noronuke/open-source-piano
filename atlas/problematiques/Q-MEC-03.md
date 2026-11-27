@@ -2,6 +2,8 @@
 
 # Q-MEC-03 · Échappement : géométrie, sortie et sensation
 
+*[English version](Q-MEC-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Mécanique](../systemes/S-MEC.md) |

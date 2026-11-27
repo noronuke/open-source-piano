@@ -2,6 +2,8 @@
 
 # Q-MEU-04 · Piano démontable et transportable
 
+*[English version](Q-MEU-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Meuble et pédalier](../systemes/S-MEU.md) |

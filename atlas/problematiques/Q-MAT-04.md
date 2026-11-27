@@ -2,6 +2,8 @@
 
 # Q-MAT-04 · Bois locaux et substitution des essences
 
+*[English version](Q-MAT-04.en.md)*
+
 | | |
 |---|---|
 | Système | [Matériaux et procédés](../systemes/S-MAT.md) |

@@ -4,6 +4,8 @@
 
 *Strings and tuning*
 
+*[English version](S-COR.en.md)*
+
 Le plan de cordes (longueurs, diamètres, tensions), les cordes lisses et filées, les chevilles, le sommier, les agrafes et la barre de pression : tout ce qui fixe la hauteur des notes et la garde dans le temps.
 
 [Retour à l'atlas](../README.md)

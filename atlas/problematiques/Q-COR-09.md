@@ -2,6 +2,8 @@
 
 # Q-COR-09 · Relever le plan de cordes d'un piano existant
 
+*[English version](Q-COR-09.en.md)*
+
 | | |
 |---|---|
 | Système | [Cordes et accord](../systemes/S-COR.md) |

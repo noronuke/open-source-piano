@@ -2,6 +2,8 @@
 
 # Q-MEU-03 · Meuble : poids, vibrations parasites et rayonnement
 
+*[English version](Q-MEU-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Meuble et pédalier](../systemes/S-MEU.md) |

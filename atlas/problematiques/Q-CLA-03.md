@@ -2,6 +2,8 @@
 
 # Q-CLA-03 · Inertie de la touche : plombs ou ressorts
 
+*[English version](Q-CLA-03.en.md)*
+
 | | |
 |---|---|
 | Système | [Clavier](../systemes/S-CLA.md) |

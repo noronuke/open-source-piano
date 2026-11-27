@@ -2,6 +2,8 @@
 
 # Q-MES-06 · Logiciel libre d'analyse d'accord et d'inharmonicité
 
+*[English version](Q-MES-06.en.md)*
+
 | | |
 |---|---|
 | Système | [Mesure, réglage et outillage](../systemes/S-MES.md) |

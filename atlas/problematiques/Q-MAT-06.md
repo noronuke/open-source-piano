@@ -2,6 +2,8 @@
 
 # Q-MAT-06 · Cuirs et peaux : alternatives
 
+*[English version](Q-MAT-06.en.md)*
+
 | | |
 |---|---|
 | Système | [Matériaux et procédés](../systemes/S-MAT.md) |

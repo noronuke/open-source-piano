@@ -2,6 +2,8 @@
 
 # Q-CAD-02 · Alternatives à la fonte
 
+*[English version](Q-CAD-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Cadre et structure](../systemes/S-CAD.md) |

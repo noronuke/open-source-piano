@@ -2,6 +2,8 @@
 
 # Q-TAB-07 · Fentes et perte de bombé
 
+*[English version](Q-TAB-07.en.md)*
+
 | | |
 |---|---|
 | Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |

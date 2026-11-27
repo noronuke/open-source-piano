@@ -2,6 +2,8 @@
 
 # Q-MAR-02 · Dureté et harmonisation
 
+*[English version](Q-MAR-02.en.md)*
+
 | | |
 |---|---|
 | Système | [Marteaux et feutres](../systemes/S-MAR.md) |
