@@ -32,7 +32,7 @@ thing only: to make sure the piano stays open.*
 
 | You want to | Go to |
 |---|---|
-| Pick an engineering problem to work on (103 parts, 54 open problems, rated by difficulty and skill) | [`atlas/`](atlas/README.md), the technical atlas |
+| Pick an engineering problem to work on (103 parts, 62 open problems, rated by difficulty and skill) | [`atlas/`](atlas/README.md), the technical atlas |
 | Measure a dimension on a piano | [`mesures/campagne.md`](mesures/campagne.md), then the "Measurement" form in [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose) |
 | Translate ten words | [`glossaire/`](glossaire/README.md) |
 | Ask a question, share an idea, introduce yourself | [Discussions](https://github.com/noronuke/open-source-piano/discussions) |
@@ -113,7 +113,7 @@ libre.*
 
 | Vous voulez | Allez voir |
 |---|---|
-| Choisir une problématique d'ingénierie à attaquer (103 pièces, 54 questions ouvertes, classées par difficulté et compétence) | [`atlas/`](atlas/README.md), l'atlas technique |
+| Choisir une problématique d'ingénierie à attaquer (103 pièces, 62 questions ouvertes, classées par difficulté et compétence) | [`atlas/`](atlas/README.md), l'atlas technique |
 | Mesurer une cote sur un piano | [`mesures/campagne.md`](mesures/campagne.md), puis le formulaire « Mesure » des [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose) |
 | Traduire dix mots | [`glossaire/`](glossaire/README.md) |
 | Poser une question, proposer une idée, vous présenter | [Discussions](https://github.com/noronuke/open-source-piano/discussions) |

@@ -8,19 +8,20 @@ La caisse, le couvercle, le cylindre, les pieds, la lyre, les pédales et leur t
 
 [Retour à l'atlas](../README.md)
 
-## Problématiques (3)
+## Problématiques (4)
 
 | Id | Titre | Difficulté | Compétences | Statut |
 |---|---|---|---|---|
 | [Q-MEU-01](../problematiques/Q-MEU-01.md) | Pédales et tringlerie | 2 | Conception mécanique, Tribologie, Réglage et harmonisation | ouvert |
 | [Q-MEU-02](../problematiques/Q-MEU-02.md) | Pédale tonale libre | 3 | Conception mécanique, Réglage et harmonisation, CAO paramétrique | ouvert |
 | [Q-MEU-03](../problematiques/Q-MEU-03.md) | Meuble : poids, vibrations parasites et rayonnement | 3 | Acoustique musicale, Ébénisterie et lutherie, Calcul par éléments finis | ouvert |
+| [Q-MEU-04](../problematiques/Q-MEU-04.md) | Piano démontable et transportable | 4 | Conception mécanique, Résistance des matériaux, Sécurité et normes, Industrialisation et coûts | ouvert |
 
 ## Pièces (13)
 
 | Id | Pièce | English | Fonction | Matériaux actuels | Ordres de grandeur | Problématiques |
 |---|---|---|---|---|---|---|
-| P-MEU-CAISSE | Caisse (meuble) | Case | Habille, protège et porte l'instrument. | Panneaux plaqués, massif, aggloméré sur les pianos économiques. | Masse totale d'un droit de l'ordre de 200 à 250 kg, d'un queue de 250 à 500 kg, à vérifier. | [Q-MEU-03](../problematiques/Q-MEU-03.md), [Q-MAT-07](../problematiques/Q-MAT-07.md) |
+| P-MEU-CAISSE | Caisse (meuble) | Case | Habille, protège et porte l'instrument. | Panneaux plaqués, massif, aggloméré sur les pianos économiques. | Masse totale d'un droit de l'ordre de 200 à 250 kg, d'un queue de 250 à 500 kg, à vérifier. | [Q-MEU-03](../problematiques/Q-MEU-03.md), [Q-MAT-07](../problematiques/Q-MAT-07.md), [Q-MEU-04](../problematiques/Q-MEU-04.md) |
 | P-MEU-COUVERCLE | Couvercle et béquille | Lid and lid prop | Couvre l'instrument ; sur le queue, réflecteur réglable par la béquille. | Panneau plaqué, charnière piano. |  | [Q-MEU-03](../problematiques/Q-MEU-03.md), [Q-CAD-05](../problematiques/Q-CAD-05.md) |
 | P-MEU-CYLINDRE | Cylindre | Fallboard | Couvercle du clavier. | Bois plaqué, parfois freiné (fermeture lente). |  | [Q-CAD-05](../problematiques/Q-CAD-05.md) |
 | P-MEU-PUPITRE | Pupitre | Music desk | Porte la partition. | Bois. |  |  |

@@ -8,24 +8,25 @@ Les touches, leviers du premier genre qui reçoivent le doigt : leur bois, leurs
 
 [Retour à l'atlas](../README.md)
 
-## Problématiques (4)
+## Problématiques (5)
 
 | Id | Titre | Difficulté | Compétences | Statut |
 |---|---|---|---|---|
 | [Q-CLA-01](../problematiques/Q-CLA-01.md) | Dispersion du poids des touches et équilibrage | 2 | Conception mécanique, Réglage et harmonisation, Calcul scientifique et programmation, Métrologie et protocoles d'essai | ouvert |
 | [Q-CLA-02](../problematiques/Q-CLA-02.md) | Frottement des touches dans leurs garnitures | 2 | Tribologie, Textiles et feutres, Métrologie et protocoles d'essai | ouvert |
 | [Q-CLA-04](../problematiques/Q-CLA-04.md) | Raideur et matériau des touches | 2 | Résistance des matériaux, Science du bois, Science des matériaux | ouvert |
+| [Q-CLA-05](../problematiques/Q-CLA-05.md) | Claviers à touches étroites | 2 | Conception mécanique, CAO paramétrique, Pratique pianistique | ouvert |
 | [Q-CLA-03](../problematiques/Q-CLA-03.md) | Inertie de la touche : plombs ou ressorts | 3 | Dynamique et vibrations, Conception mécanique, Pratique pianistique | ouvert |
 
 ## Pièces (13)
 
 | Id | Pièce | English | Fonction | Matériaux actuels | Ordres de grandeur | Problématiques |
 |---|---|---|---|---|---|---|
-| P-CLA-TOUCHE | Touche | Key | Levier du premier genre qui transmet l'enfoncement du doigt au pilote de la mécanique. | Épicéa, tilleul ou pin, parfois bois reconstitué ; touches de queue plus longues que celles de droit. | Enfoncement d'environ 10 mm ; longueur de l'ordre de 40 à 50 cm (droit) et 45 à 60 cm (queue), à vérifier. | [Q-CLA-01](../problematiques/Q-CLA-01.md), [Q-CLA-03](../problematiques/Q-CLA-03.md), [Q-CLA-04](../problematiques/Q-CLA-04.md), [Q-ENV-01](../problematiques/Q-ENV-01.md) |
+| P-CLA-TOUCHE | Touche | Key | Levier du premier genre qui transmet l'enfoncement du doigt au pilote de la mécanique. | Épicéa, tilleul ou pin, parfois bois reconstitué ; touches de queue plus longues que celles de droit. | Enfoncement d'environ 10 mm ; longueur de l'ordre de 40 à 50 cm (droit) et 45 à 60 cm (queue), à vérifier. | [Q-CLA-01](../problematiques/Q-CLA-01.md), [Q-CLA-03](../problematiques/Q-CLA-03.md), [Q-CLA-04](../problematiques/Q-CLA-04.md), [Q-ENV-01](../problematiques/Q-ENV-01.md), [Q-CLA-05](../problematiques/Q-CLA-05.md) |
 | P-CLA-PLAQUAGE | Plaquage de touche | Keytop | Surface de contact du doigt sur les touches blanches. | Ivoire autrefois (interdit), aujourd'hui acrylique, résines imitant l'ivoire, os. | Épaisseur de l'ordre de 2 mm, à vérifier. | [Q-MAT-07](../problematiques/Q-MAT-07.md) |
 | P-CLA-DIESE | Feinte (dièse) | Sharp (accidental) | Touche noire, surélevée, collée sur la touche. | Ébène autrefois, aujourd'hui bois teinté ou plastique. | Hauteur de l'ordre de 12 mm au-dessus de la touche blanche, à vérifier. | [Q-CLA-01](../problematiques/Q-CLA-01.md) |
 | P-CLA-PLOMB | Plomb de touche | Key lead | Masse insérée dans la touche pour régler le poids d'enfoncement et l'inertie. | Plomb (toxique, en voie d'abandon), laiton, acier, tungstène. | Quelques plombs de 10 à 15 g par touche, plus nombreux dans les basses, à vérifier. | [Q-CLA-01](../problematiques/Q-CLA-01.md), [Q-CLA-03](../problematiques/Q-CLA-03.md), [Q-MAT-07](../problematiques/Q-MAT-07.md) |
-| P-CLA-CHASSIS | Châssis de clavier | Key frame | Cadre qui porte les barres de balancier, de guide et arrière. | Hêtre, érable ou résineux, parfois aluminium. | Doit rester plan au dixième de millimètre sur toute la largeur du clavier, à vérifier. | [Q-CLA-02](../problematiques/Q-CLA-02.md), [Q-ENV-01](../problematiques/Q-ENV-01.md), [Q-MAT-05](../problematiques/Q-MAT-05.md) |
+| P-CLA-CHASSIS | Châssis de clavier | Key frame | Cadre qui porte les barres de balancier, de guide et arrière. | Hêtre, érable ou résineux, parfois aluminium. | Doit rester plan au dixième de millimètre sur toute la largeur du clavier, à vérifier. | [Q-CLA-02](../problematiques/Q-CLA-02.md), [Q-ENV-01](../problematiques/Q-ENV-01.md), [Q-MAT-05](../problematiques/Q-MAT-05.md), [Q-CLA-05](../problematiques/Q-CLA-05.md) |
 | P-CLA-POINTE-BAL | Pointe de balancier | Balance pin | Axe de rotation de la touche, fixé dans la barre de balancier. | Acier nickelé. | Diamètre de l'ordre de 4 mm, à vérifier. | [Q-CLA-02](../problematiques/Q-CLA-02.md) |
 | P-CLA-POINTE-GUI | Pointe de guide | Front rail pin | Guide latéral de l'avant de la touche. | Acier nickelé, section ovale pour régler le jeu. | Jeu latéral de quelques centièmes de millimètre, à vérifier. | [Q-CLA-02](../problematiques/Q-CLA-02.md) |
 | P-CLA-GARN-MORT | Garniture de mortaise | Key bushing | Drap collé dans les mortaises de balancier et de guide : guide sans jeu, sans bruit, avec peu de frottement. | Drap de laine tissé et feutré. | Épaisseur de l'ordre de 1 mm ; frottement de la touche de l'ordre de 10 à 15 g ramené au doigt, à vérifier. | [Q-CLA-02](../problematiques/Q-CLA-02.md), [Q-MAT-02](../problematiques/Q-MAT-02.md), [Q-ENV-01](../problematiques/Q-ENV-01.md) |

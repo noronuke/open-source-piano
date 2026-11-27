@@ -75,7 +75,8 @@
     "Q-CLA-01",
     "Q-CLA-03",
     "Q-CLA-04",
-    "Q-ENV-01"
+    "Q-ENV-01",
+    "Q-CLA-05"
    ]
   },
   {
@@ -127,7 +128,8 @@
    "problematiques": [
     "Q-CLA-02",
     "Q-ENV-01",
-    "Q-MAT-05"
+    "Q-MAT-05",
+    "Q-CLA-05"
    ]
   },
   {
@@ -242,7 +244,8 @@
    "problematiques": [
     "Q-MEC-02",
     "Q-MEC-05",
-    "Q-MEC-10"
+    "Q-MEC-10",
+    "Q-MEC-12"
    ]
   },
   {
@@ -281,7 +284,8 @@
    "problematiques": [
     "Q-MEC-01",
     "Q-MEC-03",
-    "Q-MAT-06"
+    "Q-MAT-06",
+    "Q-MEC-12"
    ]
   },
   {
@@ -526,7 +530,8 @@
    "problematiques": [
     "Q-MEC-02",
     "Q-MEC-04",
-    "Q-MEC-10"
+    "Q-MEC-10",
+    "Q-MEC-11"
    ]
   },
   {
@@ -705,7 +710,8 @@
    "problematiques": [
     "Q-MAR-01",
     "Q-MAR-02",
-    "Q-MAR-03"
+    "Q-MAR-03",
+    "Q-MEC-11"
    ]
   },
   {
@@ -756,7 +762,9 @@
    "problematiques": [
     "Q-COR-01",
     "Q-COR-04",
-    "Q-COR-06"
+    "Q-COR-06",
+    "Q-COR-08",
+    "Q-MES-06"
    ]
   },
   {
@@ -769,7 +777,9 @@
    "ordres_de_grandeur": "Diamètre extérieur jusqu'à 5 mm et plus dans l'extrême grave, à vérifier.",
    "problematiques": [
     "Q-COR-01",
-    "Q-COR-02"
+    "Q-COR-02",
+    "Q-COR-08",
+    "Q-MES-06"
    ]
   },
   {
@@ -890,7 +900,8 @@
     "Q-TAB-05",
     "Q-TAB-06",
     "Q-TAB-07",
-    "Q-ENV-01"
+    "Q-ENV-01",
+    "Q-TAB-08"
    ]
   },
   {
@@ -904,7 +915,8 @@
    "problematiques": [
     "Q-TAB-03",
     "Q-TAB-02",
-    "Q-TAB-01"
+    "Q-TAB-01",
+    "Q-TAB-08"
    ]
   },
   {
@@ -982,7 +994,9 @@
    "problematiques": [
     "Q-CAD-01",
     "Q-CAD-02",
-    "Q-CAD-05"
+    "Q-CAD-05",
+    "Q-MEU-04",
+    "Q-MES-05"
    ]
   },
   {
@@ -1046,7 +1060,8 @@
    "ordres_de_grandeur": "Masse totale d'un droit de l'ordre de 200 à 250 kg, d'un queue de 250 à 500 kg, à vérifier.",
    "problematiques": [
     "Q-MEU-03",
-    "Q-MAT-07"
+    "Q-MAT-07",
+    "Q-MEU-04"
    ]
   },
   {
@@ -1317,7 +1332,10 @@
    "problematiques": [
     "Q-MES-02",
     "Q-MES-04",
-    "Q-MES-01"
+    "Q-MES-01",
+    "Q-MEC-11",
+    "Q-MEC-12",
+    "Q-MES-05"
    ]
   },
   {
@@ -1330,7 +1348,9 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-MES-02",
-    "Q-MES-03"
+    "Q-MES-03",
+    "Q-MES-06",
+    "Q-MEC-11"
    ]
   },
   {
@@ -1523,6 +1543,29 @@
      "url": ""
     }
    ]
+  },
+  {
+   "id": "Q-CLA-05",
+   "titre": "Claviers à touches étroites",
+   "systeme": "S-CLA",
+   "enonce": "Peut-on proposer, avec la même mécanique, un clavier aux touches plus étroites pour les petites mains, et que faut-il changer ?",
+   "pourquoi": "Une grande partie des pianistes ont des mains trop petites pour certaines oeuvres sur un clavier standard. Des claviers à touches étroites existent, mais restent rares et chers.",
+   "etat_de_l_art": "Des claviers réduits (par exemple au format dit 7/8) sont fabriqués par quelques artisans et défendus par des associations de pianistes ; la largeur de l'octave passe d'environ 165 mm à environ 140 mm (à vérifier).",
+   "pistes": [
+    "Paramétrer la largeur des touches dans le modèle CAO",
+    "Lister ce qui change : touches, châssis, mécanique (pas de note), étouffoirs, ou seulement les touches avec une mécanique standard",
+    "Clavier interchangeable sur un même piano"
+   ],
+   "calculs": "Pas d'une touche blanche : largeur d'octave / 7 ; vérifier la géométrie des touches coudées si la mécanique garde son pas d'origine.",
+   "mesures": "Largeur d'octave, empans de pianistes volontaires, essais de jeu.",
+   "competences": [
+    "C-MECA",
+    "C-CAO",
+    "C-JEU"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": []
   },
   {
    "id": "Q-MEC-01",
@@ -1859,6 +1902,71 @@
     {
      "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
      "url": ""
+    }
+   ]
+  },
+  {
+   "id": "Q-MEC-11",
+   "titre": "Modèle multicorps libre d'une note",
+   "systeme": "S-MEC",
+   "enonce": "Écrire un modèle dynamique libre et documenté d'une note complète (touche, mécanique, marteau, corde) qui reproduise les mesures et serve à tester une idée avant de la fabriquer.",
+   "pourquoi": "Fabriquer un prototype prend des semaines ; un modèle validé permet d'en tester cent en une journée. Les modèles publiés sont décrits dans des articles, rarement fournis en code libre.",
+   "etat_de_l_art": "Hirschkorn, McPhee et Birkett ont publié un modèle multicorps complet d'une mécanique de queue validé par mesures ; Chabassier, Chaigne et Joly simulent corde, table et rayonnement. Aucun modèle libre complet de la mécanique n'est connu à ce jour (à vérifier).",
+   "pistes": [
+    "Commencer par la touche et le marteau en vol libre (deux corps), puis ajouter l'échappement",
+    "Python avec intégration numérique simple, contacts par pénalité",
+    "Valider contre les mesures du banc de Q-MES-02"
+   ],
+   "calculs": "Équations de Lagrange pour chaque corps rigide, contacts modélisés par des ressorts amortis non linéaires, frottement de Coulomb régularisé aux pivots.",
+   "mesures": "Trajectoires de la touche et du marteau, forces au doigt (Q-MES-01, Q-MES-02).",
+   "competences": [
+    "C-DYN",
+    "C-PROG",
+    "C-MECA"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Hirschkorn M., McPhee J., Birkett S., Dynamic modeling and experimental testing of a piano action mechanism, ASME J. Computational and Nonlinear Dynamics 1, 2006",
+     "url": ""
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations. I: Timing in the grand piano action, JASA 88, 1990",
+     "url": ""
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations. II: The motion of the key and hammer, JASA 90, 1991",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "Q-MEC-12",
+   "titre": "Mécanique d'étude imprimable (jalon 1)",
+   "systeme": "S-MEC",
+   "enonce": "Rendre la mécanique d'une note fabricable avec une imprimante 3D et quelques pièces du commerce, réglable comme une vraie, à partir de cotes mesurées et libres.",
+   "pourquoi": "C'est le premier objet du projet : une note qu'on peut fabriquer, régler et étudier chez soi. Elle sert de banc pour presque toutes les autres problématiques.",
+   "etat_de_l_art": "Des mécaniques de démonstration imprimées existent en ligne, sans prétention de réglage réel. Le projet dispose d'un modèle paramétrique d'une note de droit, dont les cotes doivent encore être remplacées par des mesures libres (voir mecanique/).",
+   "pistes": [
+    "Relever les cotes de la campagne de mesures (mesures/campagne.md)",
+    "Choisir les pièces à imprimer et celles à acheter (axes, ressorts, feutres)",
+    "Valider qu'elle se règle avec les gestes et réglages habituels"
+   ],
+   "calculs": "Rapport de levier et équilibre (Q-MEC-02, Q-CLA-01) ; tolérances d'impression et jeux des axes (Q-MAT-03).",
+   "mesures": "Cotes réelles des pièces imprimées, poids de touche, distance d'échappement, répétition.",
+   "competences": [
+    "C-CAO",
+    "C-3D",
+    "C-REG",
+    "C-METRO"
+   ],
+   "difficulte": 2,
+   "statut": "en cours",
+   "sources": [
+    {
+     "titre": "mecanique/README.md, Open Source Piano",
+     "url": "https://github.com/noronuke/open-source-piano/blob/main/mecanique/README.md"
     }
    ]
   },
@@ -2258,6 +2366,38 @@
    ]
   },
   {
+   "id": "Q-COR-08",
+   "titre": "Corrosion et vieillissement des cordes",
+   "systeme": "S-COR",
+   "enonce": "Comment la corrosion et la fatigue changent le son et la tenue des cordes, et quels traitements ou matériaux allongent leur vie ?",
+   "pourquoi": "Les cordes rouillées cassent à l'accord et sonnent plus mal ; les cordes filées perdent leur brillance avec les années. Le remplacement est coûteux.",
+   "etat_de_l_art": "Le fil à piano est un acier à haute teneur en carbone, nu ou étamé, parfois nickelé ; les filées vieillissent par oxydation et encrassement du filage. Peu de mesures publiées sur l'évolution du son.",
+   "pistes": [
+    "Vieillissement accéléré (brouillard salin, humidité) d'échantillons",
+    "Mesurer B et la décroissance avant et après",
+    "Revêtements et leur effet sur l'accord (frottement aux points de renvoi)"
+   ],
+   "calculs": "Perte de section par corrosion et augmentation de la contrainte : sigma = 4T / (pi d^2) ; une perte de 2 % du diamètre augmente la contrainte d'environ 4 %.",
+   "mesures": "Diamètre, rupture en traction, spectre et décroissance de cordes vieillies.",
+   "competences": [
+    "C-METAL",
+    "C-ACOU",
+    "C-ACC"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Piano wire",
+     "url": "https://en.wikipedia.org/wiki/Piano_wire"
+    },
+    {
+     "titre": "Conklin H. A., Design and tone in the mechanoacoustic piano. Part III: Piano strings and scale design, JASA 100, 1996",
+     "url": ""
+    }
+   ]
+  },
+  {
    "id": "Q-TAB-01",
    "titre": "Modes propres de la table : modèle orthotrope",
    "systeme": "S-TAB",
@@ -2533,6 +2673,38 @@
    ]
   },
   {
+   "id": "Q-TAB-08",
+   "titre": "Fabriquer une table bombée en atelier",
+   "systeme": "S-TAB",
+   "enonce": "Avec quels moyens d'atelier (forme, presse à vide, cintrage des barres) fabriquer une table barrée et bombée de façon reproductible ?",
+   "pourquoi": "La table est le coeur sonore du piano et la pièce la plus délicate à fabriquer. Sans méthode d'atelier reproductible, le projet dépend de fournisseurs spécialisés.",
+   "etat_de_l_art": "Deux méthodes classiques : barres cintrées (le bombé vient des barres) ou collage de la table sur une forme bombée sous presse ; humidité contrôlée au collage. Savoir-faire peu documenté publiquement.",
+   "pistes": [
+    "Forme bombée en panneaux usinés et presse à vide",
+    "Barres cintrées à la forme ou rabotées en arc",
+    "Contrôle du bombé et de l'humidité à chaque étape"
+   ],
+   "calculs": "Flèche d'une table bombée sur un rayon R et une corde c : f = c^2 / (8 R). Avec un rayon de l'ordre de 15 à 25 m sur 1 m, la flèche est de quelques millimètres, à vérifier.",
+   "mesures": "Bombé avant et après collage, humidité, modes de la table finie (Q-MES-03).",
+   "competences": [
+    "C-EBEN",
+    "C-BOIS",
+    "C-FAB"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": ""
+    },
+    {
+     "titre": "Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003",
+     "url": ""
+    }
+   ]
+  },
+  {
    "id": "Q-CAD-01",
    "titre": "Charge des cordes sur le cadre",
    "systeme": "S-CAD",
@@ -2784,6 +2956,30 @@
      "url": ""
     }
    ]
+  },
+  {
+   "id": "Q-MEU-04",
+   "titre": "Piano démontable et transportable",
+   "systeme": "S-MEU",
+   "enonce": "Peut-on concevoir un piano dont les sous-ensembles se séparent pour le transport et le montage par deux personnes, sans perdre en tenue d'accord ?",
+   "pourquoi": "Un piano pèse de 200 à 500 kg ; le transport coûte cher et blesse. Un piano libre pourrait aller là où les pianos ne vont pas, s'il se démonte.",
+   "etat_de_l_art": "Quelques pianos de voyage ou démontables ont existé historiquement ; l'accord doit tenir malgré les liaisons démontables, ce qui pousse à garder la structure tendue d'un seul bloc.",
+   "pistes": [
+    "Découper en sous-ensembles : bloc tendu (cadre, sommier, table), mécanique et clavier, meuble",
+    "Liaisons démontables avec positionnement précis (pions, butées)",
+    "Viser des sous-ensembles de moins de 50 kg"
+   ],
+   "calculs": "Masse par sous-ensemble ; raideur des liaisons démontables comparée à celle de la structure.",
+   "mesures": "Masse, temps de montage, dérive d'accord après démontage et remontage.",
+   "competences": [
+    "C-MECA",
+    "C-RDM",
+    "C-SECU",
+    "C-INDUS"
+   ],
+   "difficulte": 4,
+   "statut": "ouvert",
+   "sources": []
   },
   {
    "id": "Q-MAT-01",
@@ -3111,6 +3307,71 @@
     {
      "titre": "docs/mesurer.md, Open Source Piano",
      "url": "https://github.com/noronuke/open-source-piano/blob/main/docs/mesurer.md"
+    }
+   ]
+  },
+  {
+   "id": "Q-MES-05",
+   "titre": "Banc d'une octave sonnante (jalon 3)",
+   "systeme": "S-MES",
+   "enonce": "Concevoir un banc d'essai d'une octave avec cordes, chevalet et petite table, pour comparer des choix de cordes, de marteaux et de table à moindre coût.",
+   "pourquoi": "On ne peut pas comparer des cordes, des marteaux ou des tables sans les entendre. Un banc d'une octave coûte bien moins qu'un piano et peut tourner d'un atelier à l'autre.",
+   "etat_de_l_art": "Les laboratoires d'acoustique utilisent des monocordes et des bancs de cordes ; aucun banc ouvert reproduisant une octave de piano n'est connu (à vérifier). C'est le jalon 3 du projet.",
+   "pistes": [
+    "Structure en acier ou en bois tendu pour 25 à 40 cordes",
+    "Petite table interchangeable",
+    "Mécanique d'étude (Q-MEC-12) répliquée sur l'octave"
+   ],
+   "calculs": "Charge de l'octave (somme des tensions, Q-CAD-01) ; dimensionnement de la structure et coefficient de sécurité (Q-CAD-05).",
+   "mesures": "Spectres, décroissances, stabilité d'accord sur le banc.",
+   "competences": [
+    "C-MECA",
+    "C-ACOU",
+    "C-EBEN",
+    "C-RDM"
+   ],
+   "difficulte": 3,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/"
+    }
+   ]
+  },
+  {
+   "id": "Q-MES-06",
+   "titre": "Logiciel libre d'analyse d'accord et d'inharmonicité",
+   "systeme": "S-MES",
+   "enonce": "Mesurer avec un logiciel libre les partiels, l'inharmonicité B, la décroissance et l'écart d'accord de chaque note, à partir d'un simple enregistrement.",
+   "pourquoi": "Mesurer l'inharmonicité, la décroissance et l'accord de chaque note est la base de presque toutes les comparaisons. Un outil libre rend les mesures comparables entre ateliers.",
+   "etat_de_l_art": "Les accordeurs électroniques mesurent B et les partiels ; les méthodes de mesure de l'inharmonicité sont publiées (Fletcher, Galembo et Askenfelt). Peu d'outils libres sont dédiés au piano.",
+   "pistes": [
+    "Script Python : transformée de Fourier, détection des partiels, ajustement de fn = n f1 racine(1 + B n^2)",
+    "Mesure de la double décroissance (Q-COR-06)",
+    "Format de résultats commun pour la campagne de mesures"
+   ],
+   "calculs": "Ajustement par moindres carrés de (fn / n)^2 = f1^2 (1 + B n^2) : droite en fonction de n^2, de pente f1^2 B.",
+   "mesures": "Enregistrements de chaque note dans des conditions décrites (micro, distance, vitesse de frappe).",
+   "competences": [
+    "C-PROG",
+    "C-ACOU",
+    "C-ACC"
+   ],
+   "difficulte": 2,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Fletcher H., Normal vibration frequencies of a stiff piano string, JASA 36, 1964",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Inharmonicity",
+     "url": "https://en.wikipedia.org/wiki/Inharmonicity"
+    },
+    {
+     "titre": "Galembo A., Askenfelt A., Signal representation and estimation of spectral parameters by inharmonic comb filters with application to the piano, IEEE Trans. Speech and Audio Processing 7, 1999",
+     "url": ""
     }
    ]
   },
