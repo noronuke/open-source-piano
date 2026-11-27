@@ -2544,7 +2544,7 @@
     "Validation contre des mesures modales d'une vraie table (Q-MES-03)",
     "Étude de sensibilité : épaisseur, barres, contour, bombé"
    ],
-   "calculs": "Plaque orthotrope : raideurs D1 = E_L h^3 / (12 (1 - nu_LR nu_RL)), D2 = E_R h^3 / (12 ...). Épicéa : E_L de 10 à 16 GPa, E_R de 0,6 à 1 GPa, rho de 380 à 470 kg/m3 (Wood Handbook, à vérifier). Premiers modes de table de l'ordre de 50 à 100 Hz.",
+   "calculs": "Plaque orthotrope : raideurs en flexion D1 = E_L h^3 / (12 (1 - nu_LR nu_RL)) dans le sens du fil et D2 = E_R h^3 / (12 (1 - nu_LR nu_RL)) en travers. Épicéa : E_L de 10 à 16 GPa, E_R de 0,6 à 1 GPa, rho de 380 à 470 kg/m3 (Wood Handbook, à vérifier). Premiers modes d'une table montée de l'ordre de 50 à 100 Hz, à vérifier.",
    "mesures": "Fréquences et formes modales d'une table nue puis montée, propriétés du bois utilisé.",
    "competences": [
     "C-MEF",
