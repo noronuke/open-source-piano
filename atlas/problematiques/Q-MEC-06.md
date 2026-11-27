@@ -44,6 +44,7 @@ Signal de la corde (micro ou capteur) avant et après la retombée de l'étouffo
 - P-MEC-RESS-ETF : Ressort d'étouffoir (Damper spring), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-ETF-Q : Levier d'étouffoir de queue (Grand damper underlever), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-FIL-ETF : Fil et guide d'étouffoir de queue (Grand damper wire and guide rail), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-PLOMB-ETF : Plomb de levier d'étouffoir (queue) (Damper underlever lead), voir [Mécanique](../systemes/S-MEC.md)
 
 ## Sources
 

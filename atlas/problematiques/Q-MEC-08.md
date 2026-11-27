@@ -42,6 +42,7 @@ Enregistrements avec micro proche, localisation par élimination, avant et aprè
 - P-MEC-BARRE-ETF : Barre de soulèvement des étouffoirs (Damper lift rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-REPOSE-MART : Repose-marteaux (Hammer rest rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-FIL-ETF : Fil et guide d'étouffoir de queue (Grand damper wire and guide rail), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-TIGE-PILOTE : Tige de pilote (anciens droits) (Sticker), voir [Mécanique](../systemes/S-MEC.md)
 - P-COR-FEUTRE-MUET : Drap d'amortissement des longueurs mortes (String braid (understring felt)), voir [Cordes et accord](../systemes/S-COR.md)
 - P-MEU-TRINGLES : Tringles et leviers de pédale (Trapwork), voir [Meuble et pédalier](../systemes/S-MEU.md)
 - P-MEU-CHARNIERES : Charnières (Hinges), voir [Meuble et pédalier](../systemes/S-MEU.md)

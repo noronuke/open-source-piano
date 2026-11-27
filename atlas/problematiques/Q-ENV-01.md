@@ -43,6 +43,7 @@ Humidité relative et température ambiantes, humidité du bois, accord, frottem
 - P-MEC-FOURCHE : Fourche (Flange), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-GARN-AXE : Garniture d'axe (Centre pin bushing), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-BARRE-CENT : Barre de centres (Main action rail), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-BARRE-MART-Q : Barre de marteaux (queue) (Hammer flange rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-COR-SOMMIER : Sommier de chevilles (Pinblock (wrest plank)), voir [Cordes et accord](../systemes/S-COR.md)
 - P-TAB-TABLE : Table d'harmonie (Soundboard), voir [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md)
 - P-CAD-BARRAGE : Barrage (piano droit) (Back frame (back posts)), voir [Cadre et structure](../systemes/S-CAD.md)

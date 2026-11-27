@@ -38,6 +38,7 @@ Dureté, spectre à vitesses fixes (frappeur), avant et après chaque geste d'ha
 ## Pièces concernées
 
 - P-MAR-FEUTRE : Feutre de marteau (Hammer felt), voir [Marteaux et feutres](../systemes/S-MAR.md)
+- P-MEU-UNACORDA : Déplacement du clavier (pédale douce de queue) (Keyboard shift (una corda)), voir [Meuble et pédalier](../systemes/S-MEU.md)
 - P-MES-AIGUILLES : Aiguilles à harmoniser (Voicing needles), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
 
 ## Sources

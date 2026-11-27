@@ -42,6 +42,7 @@ Temps de réglage, cotes avant et après.
 - P-MEC-POUPEE-D : Poupée d'échappement de droit (Upright let-off button), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-POUPEE-Q : Poupée d'échappement de queue (Grand let-off button), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-VIS-REP : Vis de chute (de répétition) (Drop screw), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-BARRE-POUPEES : Barre de poupées (Let-off rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-MES-CALIBRES : Règles et calibres de réglage (Regulating gauges), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
 - P-MES-BANC-MEC : Gabarit de mécanique (banc d'une note) (Action model (one-note jig)), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
 - P-MES-OUTILS-AXE : Outils de garniture et d'axe (Bushing and centre pin tools), voir [Mesure, réglage et outillage](../systemes/S-MES.md)

@@ -2,7 +2,7 @@
 
 # Atlas technique · Technical atlas
 
-Version du catalogue : 2026-11-27 · 10 systèmes, 103 pièces, 62 problématiques, 23 compétences.
+Version du catalogue : 2026-11-27 · 10 systèmes, 109 pièces, 62 problématiques, 23 compétences.
 
 ## Français
 
@@ -23,12 +23,12 @@ The atlas maps the piano as an engineering object: every part, what it does and 
 | Id | Système | System | Pièces | Problématiques |
 |---|---|---|---|---|
 | S-CLA | [Clavier](systemes/S-CLA.md) | Keyboard | 13 | 5 |
-| S-MEC | [Mécanique](systemes/S-MEC.md) | Action | 35 | 12 |
+| S-MEC | [Mécanique](systemes/S-MEC.md) | Action | 40 | 12 |
 | S-MAR | [Marteaux et feutres](systemes/S-MAR.md) | Hammers and felts | 5 | 4 |
 | S-COR | [Cordes et accord](systemes/S-COR.md) | Strings and tuning | 10 | 8 |
 | S-TAB | [Table d'harmonie, barres et chevalets](systemes/S-TAB.md) | Soundboard, ribs and bridges | 7 | 8 |
 | S-CAD | [Cadre et structure](systemes/S-CAD.md) | Plate and structure | 5 | 5 |
-| S-MEU | [Meuble et pédalier](systemes/S-MEU.md) | Case and pedals | 13 | 4 |
+| S-MEU | [Meuble et pédalier](systemes/S-MEU.md) | Case and pedals | 14 | 4 |
 | S-MAT | [Matériaux et procédés](systemes/S-MAT.md) | Materials and processes | 5 | 7 |
 | S-MES | [Mesure, réglage et outillage](systemes/S-MES.md) | Measurement, regulation and tooling | 9 | 6 |
 | S-ENV | [Environnement](systemes/S-ENV.md) | Environment | 1 | 3 |

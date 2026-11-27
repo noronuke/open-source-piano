@@ -1,6 +1,6 @@
 <!-- Fichier généré par atlas/generer.py depuis atlas/catalogue.json : ne pas modifier à la main. -->
 
-# Nomenclature des pièces (103)
+# Nomenclature des pièces (109)
 
 *Bill of parts.* Piano droit et piano à queue. [Retour à l'atlas](README.md)
 
@@ -22,7 +22,7 @@
 | P-CLA-FEUTRE-AV | Feutre de barre de guide | Front rail felt | Butée de fin de course de la touche ; fixe l'enfoncement. |
 | P-CLA-BAGUETTE | Baguette de clavier et joues | Key slip and cheek blocks | Habillage et maintien du clavier devant et sur les côtés. |
 
-## [Mécanique](systemes/S-MEC.md) (35)
+## [Mécanique](systemes/S-MEC.md) (40)
 
 | Id | Pièce | English | Fonction |
 |---|---|---|---|
@@ -61,6 +61,11 @@
 | P-MEC-ETF-Q | Levier d'étouffoir de queue | Grand damper underlever | Levier soulevé par l'arrière de la touche ; porte le fil et la tête d'étouffoir. |
 | P-MEC-FIL-ETF | Fil et guide d'étouffoir de queue | Grand damper wire and guide rail | Relie le levier à la tête, guidé dans une barre garnie. |
 | P-MEC-SOSTENUTO | Barre et onglets de pédale tonale | Sostenuto rod and tabs | Retient levés les étouffoirs des notes tenues au moment où l'on enfonce la pédale tonale. |
+| P-MEC-BARRE-MART-Q | Barre de marteaux (queue) | Hammer flange rail | Barre de la mécanique de queue qui porte les fourches de marteau. |
+| P-MEC-BARRE-CHEV-Q | Barre des chevalets (queue) | Wippen rail | Barre qui porte les fourches des chevalets à répétition. |
+| P-MEC-BARRE-POUPEES | Barre de poupées | Let-off rail | Barre qui porte les poupées d'échappement de toute la mécanique. |
+| P-MEC-TIGE-PILOTE | Tige de pilote (anciens droits) | Sticker | Tige articulée entre la touche et le chevalet sur les pianos droits à clavier bas ou anciens. |
+| P-MEC-PLOMB-ETF | Plomb de levier d'étouffoir (queue) | Damper underlever lead | Équilibre le levier d'étouffoir de queue pour régler la force d'étouffement et la charge sur la touche. |
 
 ## [Marteaux et feutres](systemes/S-MAR.md) (5)
 
@@ -109,7 +114,7 @@
 | P-CAD-POUTRES | Poutres (piano à queue) | Beams (braces) | Charpente sous la table du piano à queue, liée à la ceinture. |
 | P-CAD-BOULONS | Boulons de cadre et vis de nez | Plate bolts and nose bolts | Lient le cadre à la structure en bois et au sommier. |
 
-## [Meuble et pédalier](systemes/S-MEU.md) (13)
+## [Meuble et pédalier](systemes/S-MEU.md) (14)
 
 | Id | Pièce | English | Fonction |
 |---|---|---|---|
@@ -126,6 +131,7 @@
 | P-MEU-SOURDINE | Barre de sourdine (modérateur) | Practice (muffler) rail | Interpose une bande de feutre entre marteaux et cordes (piano droit) pour jouer doucement. |
 | P-MEU-PANNEAUX | Panneaux avant | Upper and lower panels | Ferment le piano droit devant la mécanique et les pédales ; jouent sur le rayonnement. |
 | P-MEU-CHARNIERES | Charnières | Hinges | Articulent couvercle, cylindre et pupitre. |
+| P-MEU-UNACORDA | Déplacement du clavier (pédale douce de queue) | Keyboard shift (una corda) | Décale clavier et mécanique pour que le marteau frappe une corde de moins ou une autre zone du feutre. |
 
 ## [Matériaux et procédés](systemes/S-MAT.md) (5)
 

@@ -25,7 +25,7 @@ La chaîne de leviers entre la touche et le marteau : chevalet (bascule), échap
 | [Q-MEC-05](../problematiques/Q-MEC-05.md) | Répétition de la mécanique de piano droit | 4 | Conception mécanique, Dynamique et vibrations, Pratique pianistique | ouvert |
 | [Q-MEC-11](../problematiques/Q-MEC-11.md) | Modèle multicorps libre d'une note | 4 | Dynamique et vibrations, Calcul scientifique et programmation, Conception mécanique | ouvert |
 
-## Pièces (35)
+## Pièces (40)
 
 | Id | Pièce | English | Fonction | Matériaux actuels | Ordres de grandeur | Problématiques |
 |---|---|---|---|---|---|---|
@@ -64,3 +64,8 @@ La chaîne de leviers entre la touche et le marteau : chevalet (bascule), échap
 | P-MEC-ETF-Q | Levier d'étouffoir de queue | Grand damper underlever | Levier soulevé par l'arrière de la touche ; porte le fil et la tête d'étouffoir. | Bois, axe et garniture, plomb d'équilibrage. |  | [Q-MEC-06](../problematiques/Q-MEC-06.md), [Q-MEC-01](../problematiques/Q-MEC-01.md) |
 | P-MEC-FIL-ETF | Fil et guide d'étouffoir de queue | Grand damper wire and guide rail | Relie le levier à la tête, guidé dans une barre garnie. | Fil de laiton, barre de bois garnie de drap. |  | [Q-MEC-06](../problematiques/Q-MEC-06.md), [Q-MEC-08](../problematiques/Q-MEC-08.md) |
 | P-MEC-SOSTENUTO | Barre et onglets de pédale tonale | Sostenuto rod and tabs | Retient levés les étouffoirs des notes tenues au moment où l'on enfonce la pédale tonale. | Métal, bois, feutre. |  | [Q-MEU-02](../problematiques/Q-MEU-02.md) |
+| P-MEC-BARRE-MART-Q | Barre de marteaux (queue) | Hammer flange rail | Barre de la mécanique de queue qui porte les fourches de marteau. | Bois dur ou aluminium. |  | [Q-MEC-10](../problematiques/Q-MEC-10.md), [Q-ENV-01](../problematiques/Q-ENV-01.md) |
+| P-MEC-BARRE-CHEV-Q | Barre des chevalets (queue) | Wippen rail | Barre qui porte les fourches des chevalets à répétition. | Bois dur ou aluminium. |  | [Q-MEC-10](../problematiques/Q-MEC-10.md) |
+| P-MEC-BARRE-POUPEES | Barre de poupées | Let-off rail | Barre qui porte les poupées d'échappement de toute la mécanique. | Bois dur. |  | [Q-MEC-03](../problematiques/Q-MEC-03.md), [Q-MES-04](../problematiques/Q-MES-04.md) |
+| P-MEC-TIGE-PILOTE | Tige de pilote (anciens droits) | Sticker | Tige articulée entre la touche et le chevalet sur les pianos droits à clavier bas ou anciens. | Bois, garnitures de drap. |  | [Q-MEC-02](../problematiques/Q-MEC-02.md), [Q-MEC-08](../problematiques/Q-MEC-08.md) |
+| P-MEC-PLOMB-ETF | Plomb de levier d'étouffoir (queue) | Damper underlever lead | Équilibre le levier d'étouffoir de queue pour régler la force d'étouffement et la charge sur la touche. | Plomb, laiton. |  | [Q-MEC-06](../problematiques/Q-MEC-06.md), [Q-CLA-01](../problematiques/Q-CLA-01.md) |

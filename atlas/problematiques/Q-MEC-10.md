@@ -43,6 +43,8 @@ Dispersion réelle de cotes sur des mécaniques existantes (campagne de mesures)
 - P-MEC-BARRE-CENT : Barre de centres (Main action rail), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-CONSOLES : Consoles de mécanique (Action brackets), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-BASCULE-Q : Chevalet à répétition double (Grand repetition wippen), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-BARRE-MART-Q : Barre de marteaux (queue) (Hammer flange rail), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-BARRE-CHEV-Q : Barre des chevalets (queue) (Wippen rail), voir [Mécanique](../systemes/S-MEC.md)
 
 ## Sources
 

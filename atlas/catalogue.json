@@ -687,6 +687,70 @@
    ]
   },
   {
+   "id": "P-MEC-BARRE-MART-Q",
+   "systeme": "S-MEC",
+   "nom": "Barre de marteaux (queue)",
+   "nom_en": "Hammer flange rail",
+   "fonction": "Barre de la mécanique de queue qui porte les fourches de marteau.",
+   "materiaux_actuels": "Bois dur ou aluminium.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-10",
+    "Q-ENV-01"
+   ]
+  },
+  {
+   "id": "P-MEC-BARRE-CHEV-Q",
+   "systeme": "S-MEC",
+   "nom": "Barre des chevalets (queue)",
+   "nom_en": "Wippen rail",
+   "fonction": "Barre qui porte les fourches des chevalets à répétition.",
+   "materiaux_actuels": "Bois dur ou aluminium.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-10"
+   ]
+  },
+  {
+   "id": "P-MEC-BARRE-POUPEES",
+   "systeme": "S-MEC",
+   "nom": "Barre de poupées",
+   "nom_en": "Let-off rail",
+   "fonction": "Barre qui porte les poupées d'échappement de toute la mécanique.",
+   "materiaux_actuels": "Bois dur.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-03",
+    "Q-MES-04"
+   ]
+  },
+  {
+   "id": "P-MEC-TIGE-PILOTE",
+   "systeme": "S-MEC",
+   "nom": "Tige de pilote (anciens droits)",
+   "nom_en": "Sticker",
+   "fonction": "Tige articulée entre la touche et le chevalet sur les pianos droits à clavier bas ou anciens.",
+   "materiaux_actuels": "Bois, garnitures de drap.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-02",
+    "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEC-PLOMB-ETF",
+   "systeme": "S-MEC",
+   "nom": "Plomb de levier d'étouffoir (queue)",
+   "nom_en": "Damper underlever lead",
+   "fonction": "Équilibre le levier d'étouffoir de queue pour régler la force d'étouffement et la charge sur la touche.",
+   "materiaux_actuels": "Plomb, laiton.",
+   "ordres_de_grandeur": "",
+   "problematiques": [
+    "Q-MEC-06",
+    "Q-CLA-01"
+   ]
+  },
+  {
    "id": "P-MAR-TETE",
    "systeme": "S-MAR",
    "nom": "Tête de marteau (bois)",
@@ -1209,6 +1273,19 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-MEC-08"
+   ]
+  },
+  {
+   "id": "P-MEU-UNACORDA",
+   "systeme": "S-MEU",
+   "nom": "Déplacement du clavier (pédale douce de queue)",
+   "nom_en": "Keyboard shift (una corda)",
+   "fonction": "Décale clavier et mécanique pour que le marteau frappe une corde de moins ou une autre zone du feutre.",
+   "materiaux_actuels": "Levier, ressort de rappel, butée réglable sur la sole.",
+   "ordres_de_grandeur": "Décalage de l'ordre de quelques millimètres, à vérifier.",
+   "problematiques": [
+    "Q-MEU-01",
+    "Q-MAR-02"
    ]
   },
   {

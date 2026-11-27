@@ -43,6 +43,7 @@ Distance d'échappement, effort au doigt pendant la course, instant d'échappeme
 - P-MEC-ECH-Q : Échappement de queue (Grand jack), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-ROULEAU : Rouleau (Knuckle), voir [Mécanique](../systemes/S-MEC.md)
 - P-MEC-POUPEE-Q : Poupée d'échappement de queue (Grand let-off button), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-BARRE-POUPEES : Barre de poupées (Let-off rail), voir [Mécanique](../systemes/S-MEC.md)
 
 ## Sources
 

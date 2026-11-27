@@ -44,6 +44,7 @@ Force en fonction de la course, jeu mort, bruit.
 - P-MEU-TRINGLES : Tringles et leviers de pédale (Trapwork), voir [Meuble et pédalier](../systemes/S-MEU.md)
 - P-MEU-RESS-PED : Ressorts de pédale (Pedal springs), voir [Meuble et pédalier](../systemes/S-MEU.md)
 - P-MEU-SOURDINE : Barre de sourdine (modérateur) (Practice (muffler) rail), voir [Meuble et pédalier](../systemes/S-MEU.md)
+- P-MEU-UNACORDA : Déplacement du clavier (pédale douce de queue) (Keyboard shift (una corda)), voir [Meuble et pédalier](../systemes/S-MEU.md)
 
 ## Sources
 
