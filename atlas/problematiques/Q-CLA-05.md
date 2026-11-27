@@ -40,6 +40,10 @@ Largeur d'octave, empans de pianistes volontaires, essais de jeu.
 - P-CLA-TOUCHE : Touche (Key), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-CHASSIS : Châssis de clavier (Key frame), voir [Clavier](../systemes/S-CLA.md)
 
+## Sources
+
+- PASK, Pianists for Alternatively Sized Keyboards (association de pianistes)
+
 ## Pour s'y mettre
 
 Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.

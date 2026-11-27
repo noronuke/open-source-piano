@@ -285,7 +285,8 @@
     "Q-MEC-01",
     "Q-MEC-03",
     "Q-MAT-06",
-    "Q-MEC-12"
+    "Q-MEC-12",
+    "Q-MES-07"
    ]
   },
   {
@@ -828,7 +829,8 @@
     "Q-COR-04",
     "Q-COR-06",
     "Q-COR-08",
-    "Q-MES-06"
+    "Q-MES-06",
+    "Q-COR-09"
    ]
   },
   {
@@ -843,7 +845,8 @@
     "Q-COR-01",
     "Q-COR-02",
     "Q-COR-08",
-    "Q-MES-06"
+    "Q-MES-06",
+    "Q-COR-09"
    ]
   },
   {
@@ -1395,7 +1398,8 @@
    "materiaux_actuels": "Acier, aluminium.",
    "ordres_de_grandeur": "",
    "problematiques": [
-    "Q-MES-04"
+    "Q-MES-04",
+    "Q-MES-07"
    ]
   },
   {
@@ -1412,7 +1416,8 @@
     "Q-MES-01",
     "Q-MEC-11",
     "Q-MEC-12",
-    "Q-MES-05"
+    "Q-MES-05",
+    "Q-MES-07"
    ]
   },
   {
@@ -1440,7 +1445,8 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-ENV-01",
-    "Q-ENV-02"
+    "Q-ENV-02",
+    "Q-ENV-04"
    ]
   },
   {
@@ -1478,7 +1484,8 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-ENV-01",
-    "Q-ENV-03"
+    "Q-ENV-03",
+    "Q-ENV-04"
    ]
   }
  ],
@@ -1642,7 +1649,12 @@
    ],
    "difficulte": 2,
    "statut": "ouvert",
-   "sources": []
+   "sources": [
+    {
+     "titre": "PASK, Pianists for Alternatively Sized Keyboards (association de pianistes)",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "Q-MEC-01",
@@ -2471,6 +2483,42 @@
     {
      "titre": "Conklin H. A., Design and tone in the mechanoacoustic piano. Part III: Piano strings and scale design, JASA 100, 1996",
      "url": ""
+    }
+   ]
+  },
+  {
+   "id": "Q-COR-09",
+   "titre": "Relever le plan de cordes d'un piano existant",
+   "systeme": "S-COR",
+   "enonce": "Mesurer longueurs parlantes, diamètres et types de cordes de toutes les notes d'un piano, et en déduire tensions et inharmonicité.",
+   "pourquoi": "Concevoir un plan de cordes (Q-COR-01) et calculer la charge du cadre (Q-CAD-01) demande des plans de référence. Les plans des constructeurs ne sont pas libres ; des relevés sur des pianos réels, oui.",
+   "etat_de_l_art": "Les techniciens relèvent les plans de cordes pour commander des cordes de remplacement ; les relevés sont rarement publiés. Les formules de tension et d'inharmonicité sont classiques (Q-COR-01).",
+   "pistes": [
+    "Mesurer chaque longueur parlante (de la terminaison au chevalet) et chaque diamètre au micromètre",
+    "Noter le type de corde (lisse, filée simple, double) et le diamètre extérieur des filées",
+    "Tableur libre : tension, contrainte, B par note, courbes"
+   ],
+   "calculs": "T = 4 L^2 f^2 mu ; B = pi^3 E d^4 / (64 T L^2) ; contrainte sigma = 4T / (pi d^2). Comparer B calculé et B mesuré (Q-MES-06).",
+   "mesures": "Longueurs parlantes, diamètres, fréquences ; ne pas publier de marque ni de numéro de série, seulement le type d'instrument et sa taille.",
+   "competences": [
+    "C-METRO",
+    "C-ACC",
+    "C-PROG"
+   ],
+   "difficulte": 1,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Fletcher H., Normal vibration frequencies of a stiff piano string, JASA 36, 1964",
+     "url": ""
+    },
+    {
+     "titre": "Conklin H. A., Design and tone in the mechanoacoustic piano. Part III: Piano strings and scale design, JASA 100, 1996",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Piano wire",
+     "url": "https://en.wikipedia.org/wiki/Piano_wire"
     }
    ]
   },
@@ -3453,6 +3501,38 @@
    ]
   },
   {
+   "id": "Q-MES-07",
+   "titre": "Relever les cotes d'une mécanique existante",
+   "systeme": "S-MES",
+   "enonce": "Mesurer et publier, selon la méthode du projet, les cotes d'une note de mécanique de piano droit ou de queue : positions des axes, longueurs de levier, masses, réglages.",
+   "pourquoi": "Le modèle du projet ne pourra être publié que lorsque ses cotes reposeront sur des mesures libres. Chaque relevé publié fait avancer le jalon 1 et sert à toutes les problématiques de la mécanique.",
+   "etat_de_l_art": "La méthode de relevé et la liste des cotes prioritaires sont dans le dépôt (docs/mesurer.md, mesures/campagne.md) ; un formulaire « Mesure » existe dans les Issues.",
+   "pistes": [
+    "Choisir une note du médium d'un piano accessible",
+    "Relever les cotes de la campagne avec pied à coulisse, réglet et balance",
+    "Photographier avec une règle dans le champ, publier via le formulaire"
+   ],
+   "calculs": "Incertitude de chaque cote (résolution de l'instrument, répétabilité sur trois relevés) ; rapport de levier déduit (Q-MEC-02).",
+   "mesures": "Cotes de la campagne, masses des pièces, réglages (enfoncement, échappement, course du marteau).",
+   "competences": [
+    "C-METRO",
+    "C-REG",
+    "C-DOC"
+   ],
+   "difficulte": 1,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "mesures/campagne.md, Open Source Piano",
+     "url": "https://github.com/noronuke/open-source-piano/blob/main/mesures/campagne.md"
+    },
+    {
+     "titre": "docs/mesurer.md, Open Source Piano",
+     "url": "https://github.com/noronuke/open-source-piano/blob/main/docs/mesurer.md"
+    }
+   ]
+  },
+  {
    "id": "Q-ENV-01",
    "titre": "Humidité et dimensions",
    "systeme": "S-ENV",
@@ -3536,6 +3616,38 @@
     "C-REG"
    ],
    "difficulte": 3,
+   "statut": "ouvert",
+   "sources": [
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Equilibrium moisture content",
+     "url": "https://en.wikipedia.org/wiki/Equilibrium_moisture_content"
+    }
+   ]
+  },
+  {
+   "id": "Q-ENV-04",
+   "titre": "Suivre un piano pendant une année",
+   "systeme": "S-ENV",
+   "enonce": "Enregistrer humidité, température et accord d'un piano réel pendant une année pour relier chiffres climatiques et dérive d'accord.",
+   "pourquoi": "Tout le monde sait que l'humidité désaccorde le piano ; presque personne ne publie de données suivies. Une année de mesures sur quelques pianos donnerait des chiffres solides à toutes les problématiques climatiques.",
+   "etat_de_l_art": "Les enregistreurs d'humidité et de température sont bon marché ; un accordeur électronique ou un logiciel (Q-MES-06) mesure l'écart d'accord. Les relations générales humidité-bois sont dans le Wood Handbook.",
+   "pistes": [
+    "Enregistreur placé dans le piano et un autre dans la pièce",
+    "Mesure de l'accord de quelques notes de référence chaque semaine, sans réaccorder",
+    "Publication des séries dans un format commun"
+   ],
+   "calculs": "Corrélation entre écart d'accord (cents) et humidité relative moyenne sur les jours précédents ; recherche du retard (inertie du bois).",
+   "mesures": "Humidité relative et température toutes les heures, écart d'accord hebdomadaire de notes choisies.",
+   "competences": [
+    "C-METRO",
+    "C-ACC",
+    "C-ELEC"
+   ],
+   "difficulte": 1,
    "statut": "ouvert",
    "sources": [
     {
