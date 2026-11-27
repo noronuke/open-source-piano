@@ -70,7 +70,7 @@
    "nom_en": "Key",
    "fonction": "Levier du premier genre qui transmet l'enfoncement du doigt au pilote de la mécanique.",
    "materiaux_actuels": "Épicéa, tilleul ou pin, parfois bois reconstitué ; touches de queue plus longues que celles de droit.",
-   "ordres_de_grandeur": "Enfoncement d'environ 10 mm ; longueur de l'ordre de 40 à 50 cm (droit) et 45 à 60 cm (queue), à vérifier.",
+   "ordres_de_grandeur": "Enfoncement des touches blanches de 9,5 à 11 mm sur un piano moderne (Igrec). Partie avant, du balancier au point de mesure situé à 13 mm du bord : 200 à 250 mm dans les exemples d'Igrec ; la longueur totale est à relever (Q-MES-07).",
    "problematiques": [
     "Q-CLA-01",
     "Q-CLA-03",
@@ -78,6 +78,12 @@
     "Q-ENV-01",
     "Q-CLA-05",
     "Q-MAT-05"
+   ],
+   "sources": [
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    }
    ]
   },
   {
@@ -87,7 +93,7 @@
    "nom_en": "Keytop",
    "fonction": "Surface de contact du doigt sur les touches blanches.",
    "materiaux_actuels": "Ivoire autrefois (interdit), aujourd'hui acrylique, résines imitant l'ivoire, os.",
-   "ordres_de_grandeur": "Épaisseur de l'ordre de 2 mm, à vérifier.",
+   "ordres_de_grandeur": "Épaisseur à relever au pied à coulisse (avec et sans le nez de touche) : aucune valeur sourcée pour l'instant.",
    "problematiques": [
     "Q-MAT-07"
    ]
@@ -99,9 +105,15 @@
    "nom_en": "Sharp (accidental)",
    "fonction": "Touche noire, surélevée, collée sur la touche.",
    "materiaux_actuels": "Ébène autrefois, aujourd'hui bois teinté ou plastique.",
-   "ordres_de_grandeur": "Hauteur de l'ordre de 12 mm au-dessus de la touche blanche, à vérifier.",
+   "ordres_de_grandeur": "Dépasse la touche blanche de 12,0 à 12,7 mm, pour rester au-dessus d'elle quand elle est enfoncée (Igrec).",
    "problematiques": [
     "Q-CLA-01"
+   ],
+   "sources": [
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    }
    ]
   },
   {
@@ -111,11 +123,21 @@
    "nom_en": "Key lead",
    "fonction": "Masse insérée dans la touche pour régler le poids d'enfoncement et l'inertie.",
    "materiaux_actuels": "Plomb (toxique, en voie d'abandon), laiton, acier, tungstène.",
-   "ordres_de_grandeur": "Quelques plombs de 10 à 15 g par touche, plus nombreux dans les basses, à vérifier.",
+   "ordres_de_grandeur": "Un plomb d'un demi-pouce (12,7 mm) pèse environ 14 g. Sur une mécanique de queue bien proportionnée : pas plus de cinq plombs dans les basses, trois au médium, un ou aucun dans l'aigu ; un queue de concert à marteaux lourds peut en avoir cinq ou six dans l'extrême grave (Igrec). Ils sont plus nombreux dans les basses parce que les marteaux y sont plus lourds (Conklin).",
    "problematiques": [
     "Q-CLA-01",
     "Q-CLA-03",
     "Q-MAT-07"
+   ],
+   "sources": [
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    }
    ]
   },
   {
@@ -125,7 +147,7 @@
    "nom_en": "Key frame",
    "fonction": "Cadre qui porte les barres de balancier, de guide et arrière.",
    "materiaux_actuels": "Hêtre, érable ou résineux, parfois aluminium.",
-   "ordres_de_grandeur": "Doit rester plan au dixième de millimètre sur toute la largeur du clavier, à vérifier.",
+   "ordres_de_grandeur": "Doit porter sur la sole sur toute sa largeur ; la planéité requise n'est pas publiée : elle se déduit de la chaîne de cotes (Q-MEC-10) et se contrôle à la règle et aux cales.",
    "problematiques": [
     "Q-CLA-02",
     "Q-ENV-01",
@@ -139,10 +161,16 @@
    "nom": "Pointe de balancier",
    "nom_en": "Balance pin",
    "fonction": "Axe de rotation de la touche, fixé dans la barre de balancier.",
-   "materiaux_actuels": "Acier nickelé.",
-   "ordres_de_grandeur": "Diamètre de l'ordre de 4 mm, à vérifier.",
+   "materiaux_actuels": "Laiton ou acier doux nickelé (brevet US 7 638 696).",
+   "ordres_de_grandeur": "Diamètre courant de 3,5 mm en Europe et de 3,71 mm aux États-Unis, 4,12 mm sur d'anciens pianos d'un grand fabricant ; longueurs de 54 et 67 mm (brevet US 7 638 696).",
    "problematiques": [
     "Q-CLA-02"
+   ],
+   "sources": [
+    {
+     "titre": "Clark B., Reduced friction piano action pins, brevet US 7 638 696, 2009",
+     "url": "https://patents.google.com/patent/US7638696B2/en"
+    }
    ]
   },
   {
@@ -152,7 +180,7 @@
    "nom_en": "Front rail pin",
    "fonction": "Guide latéral de l'avant de la touche.",
    "materiaux_actuels": "Acier nickelé, section ovale pour régler le jeu.",
-   "ordres_de_grandeur": "Jeu latéral de quelques centièmes de millimètre, à vérifier.",
+   "ordres_de_grandeur": "Le serrage se règle en tournant la pointe ovale dans sa garniture ; aucune valeur de jeu sourcée pour l'instant (à mesurer, Q-CLA-02).",
    "problematiques": [
     "Q-CLA-02"
    ]
@@ -164,11 +192,17 @@
    "nom_en": "Key bushing",
    "fonction": "Drap collé dans les mortaises de balancier et de guide : guide sans jeu, sans bruit, avec peu de frottement.",
    "materiaux_actuels": "Drap de laine tissé et feutré.",
-   "ordres_de_grandeur": "Épaisseur de l'ordre de 1 mm ; frottement de la touche de l'ordre de 10 à 15 g ramené au doigt, à vérifier.",
+   "ordres_de_grandeur": "Le frottement total d'une note (touche et mécanique) vaut la moitié de l'écart entre enfoncement et remontée : 12 g dans l'exemple d'Igrec (48 g et 24 g). La part des garnitures de touche se mesure touche seule (Q-CLA-02). Épaisseur du drap : à relever.",
    "problematiques": [
     "Q-CLA-02",
     "Q-MAT-02",
     "Q-ENV-01"
+   ],
+   "sources": [
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    }
    ]
   },
   {
@@ -241,7 +275,7 @@
    "nom_en": "Upright wippen",
    "fonction": "Levier qui reçoit la poussée du pilote et porte l'échappement et la cuillère.",
    "materiaux_actuels": "Charme, érable, parfois matériau composite ou plastique moulé.",
-   "ordres_de_grandeur": "Masse de l'ordre de 10 g, à vérifier.",
+   "ordres_de_grandeur": "Masse à relever à la balance (Q-MES-07) : aucune valeur sourcée pour l'instant.",
    "problematiques": [
     "Q-MEC-02",
     "Q-MEC-05",
@@ -257,10 +291,16 @@
    "nom_en": "Upright jack",
    "fonction": "Pousse la noix puis s'échappe sous elle juste avant que le marteau touche la corde.",
    "materiaux_actuels": "Charme ou érable.",
-   "ordres_de_grandeur": "Échappement réglé à quelques millimètres de la corde, à vérifier.",
+   "ordres_de_grandeur": "La distance d'échappement se règle typiquement entre 1 et 3 mm de la corde, selon le diamètre des cordes, l'intervalle entre deux réglages et le goût du pianiste (Askenfelt et Jansson, sur un queue).",
    "problematiques": [
     "Q-MEC-03",
     "Q-MEC-05"
+   ],
+   "sources": [
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
+    }
    ]
   },
   {
@@ -298,10 +338,20 @@
    "nom_en": "Hammer shank",
    "fonction": "Relie la noix (ou le rouleau) à la tête de marteau ; sa raideur influence le contact marteau-corde.",
    "materiaux_actuels": "Charme ou érable, parfois fibre de carbone.",
-   "ordres_de_grandeur": "Diamètre de l'ordre de 8 mm, à vérifier.",
+   "ordres_de_grandeur": "Sur un queue, le manche chargé de sa tête a un premier mode de flexion vers 50 Hz et un second vers 250 Hz (Askenfelt et Jansson), et un mode majeur vers 260 Hz une fois installé (Conklin). Diamètre : à relever.",
    "problematiques": [
     "Q-MAR-04",
     "Q-MEC-10"
+   ],
+   "sources": [
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    }
    ]
   },
   {
@@ -325,10 +375,20 @@
    "nom_en": "Centre pin",
    "fonction": "Pivot des pièces de la mécanique, serré dans un côté, libre dans la garniture de l'autre.",
    "materiaux_actuels": "Laiton nickelé ou maillechort.",
-   "ordres_de_grandeur": "Diamètres normalisés autour de 1,3 mm, à vérifier.",
+   "ordres_de_grandeur": "De l'ordre de 1,2 mm : 0,048 pouce (1,22 mm) pour l'axe de la fourche de marteau décrite dans deux brevets (US 3 942 403, 1976 ; US 4 386 455, 1983).",
    "problematiques": [
     "Q-MEC-01",
     "Q-MEC-10"
+   ],
+   "sources": [
+    {
+     "titre": "Pramberger J. J., Bushing for piano action, brevet US 3 942 403, 1976",
+     "url": "https://patents.google.com/patent/US3942403A/en"
+    },
+    {
+     "titre": "Drasche W. G., Bearings for piano action mechanism employing bushing cloth and method of fabricating same, brevet US 4 386 455, 1983",
+     "url": "https://patents.google.com/patent/US4386455A/en"
+    }
    ]
   },
   {
@@ -338,11 +398,17 @@
    "nom_en": "Centre pin bushing",
    "fonction": "Drap enroulé dans le trou du palier : guide sans jeu et sans bruit, frottement maîtrisé.",
    "materiaux_actuels": "Drap de laine ; essais historiques en PTFE.",
-   "ordres_de_grandeur": "Frottement d'un axe de l'ordre de quelques grammes au bout de la pièce, à vérifier.",
+   "ordres_de_grandeur": "Exemple d'un brevet : axe de 1,22 mm dans un trou de 2,71 mm garni de drap des deux côtés (US 4 386 455). Le frottement se mesure en grammes à une distance donnée de l'axe ; aucune valeur cible sourcée pour l'instant (Q-MEC-01).",
    "problematiques": [
     "Q-MEC-01",
     "Q-MAT-02",
     "Q-ENV-01"
+   ],
+   "sources": [
+    {
+     "titre": "Drasche W. G., Bearings for piano action mechanism employing bushing cloth and method of fabricating same, brevet US 4 386 455, 1983",
+     "url": "https://patents.google.com/patent/US4386455A/en"
+    }
    ]
   },
   {
@@ -429,7 +495,7 @@
    "nom_en": "Main action rail",
    "fonction": "Poutre qui porte les fourches de toute la mécanique.",
    "materiaux_actuels": "Bois dur, souvent aluminium extrudé sur les mécaniques modernes.",
-   "ordres_de_grandeur": "Doit rester droite au dixième de millimètre sur toute la longueur, à vérifier.",
+   "ordres_de_grandeur": "Sa rectitude conditionne l'alignement des 88 notes ; la tolérance n'est pas publiée : à établir par la chaîne de cotes (Q-MEC-10).",
    "problematiques": [
     "Q-MEC-10",
     "Q-ENV-01"
@@ -762,10 +828,20 @@
    "nom_en": "Hammer moulding",
    "fonction": "Noyau en bois sur lequel est collé le feutre ; porte une partie de la masse.",
    "materiaux_actuels": "Charme, érable, acajou.",
-   "ordres_de_grandeur": "Masse totale du marteau de l'ordre de 10 g dans les basses à 5 g dans les aigus, à vérifier.",
+   "ordres_de_grandeur": "Tête de marteau de queue d'environ 11 g dans l'extrême grave à 3,5 g dans l'extrême aigu (Conklin). Igrec donne 8 à 12 g pour le premier marteau des basses ; avec le manche (1,5 à 2 g), le poids de frappe va de 9,5 à 14 g dans le grave et descend vers 3,5 à 7 g dans l'aigu.",
    "problematiques": [
     "Q-MAR-04",
     "Q-MAT-04"
+   ],
+   "sources": [
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    }
    ]
   },
   {
@@ -775,12 +851,22 @@
    "nom_en": "Hammer felt",
    "fonction": "Frappe la corde : sa raideur non linéaire décide du timbre selon la force du jeu.",
    "materiaux_actuels": "Feutre de laine pressé à chaud, d'épaisseur décroissante des basses aux aigus.",
-   "ordres_de_grandeur": "Temps de contact de l'ordre de 1 à 4 ms, vitesse du marteau de 0,5 à 6 m/s (Askenfelt et Jansson).",
+   "ordres_de_grandeur": "Temps de contact d'environ 4 ms dans les basses à moins de 1 ms dans l'extrême aigu (Askenfelt et Jansson). Vitesse du marteau typiquement de 1 à 4 m/s du pianissimo au fortissimo (Giordano 2016), jusqu'à environ 5 m/s mesurés en forte (Askenfelt et Jansson).",
    "problematiques": [
     "Q-MAR-01",
     "Q-MAR-02",
     "Q-MAR-03",
     "Q-MEC-11"
+   ],
+   "sources": [
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
+    },
+    {
+     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016",
+     "url": "https://acousticstoday.org/the-invention-and-evolution-of-the-piano/"
+    }
    ]
   },
   {
@@ -827,7 +913,7 @@
    "nom_en": "Plain string",
    "fonction": "Corde d'acier des médiums et aigus, deux ou trois par note.",
    "materiaux_actuels": "Fil d'acier à haute résistance (corde à piano).",
-   "ordres_de_grandeur": "Diamètres de l'ordre de 0,8 à 1,6 mm ; tension par corde de l'ordre de 700 à 900 N, à vérifier.",
+   "ordres_de_grandeur": "Sur un queue moderne, de 0,8 mm dans l'extrême aigu à 1,0 mm une octave sous le do central ; au-delà d'environ 1,2 mm, l'inharmonicité deviendrait gênante (Giordano 2016). Les numéros courants de fil vont de 0,74 mm (n° 12) à 1,30 mm (n° 23) (Wikipédia, Piano wire). Tension moyenne des cordes d'un queue de concert : environ 830 N (Conklin).",
    "problematiques": [
     "Q-COR-01",
     "Q-COR-04",
@@ -835,6 +921,20 @@
     "Q-COR-08",
     "Q-MES-06",
     "Q-COR-09"
+   ],
+   "sources": [
+    {
+     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016",
+     "url": "https://acousticstoday.org/the-invention-and-evolution-of-the-piano/"
+    },
+    {
+     "titre": "Wikipédia (en), Piano wire",
+     "url": "https://en.wikipedia.org/wiki/Piano_wire"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    }
    ]
   },
   {
@@ -844,13 +944,19 @@
    "nom_en": "Wound string",
    "fonction": "Corde des basses : âme d'acier entourée d'un ou deux filages de cuivre qui ajoutent de la masse sans trop de raideur.",
    "materiaux_actuels": "Âme acier, filage cuivre (parfois fer doux).",
-   "ordres_de_grandeur": "Diamètre extérieur jusqu'à 5 mm et plus dans l'extrême grave, à vérifier.",
+   "ordres_de_grandeur": "Âme d'environ 1 mm ; fil de filage de 0,5 mm à plus de 1 mm en allant vers le grave, avec un ou deux filages (Giordano 2016). Diamètre extérieur : à relever (Q-COR-09).",
    "problematiques": [
     "Q-COR-01",
     "Q-COR-02",
     "Q-COR-08",
     "Q-MES-06",
     "Q-COR-09"
+   ],
+   "sources": [
+    {
+     "titre": "Giordano N., The invention and evolution of the piano, Acoustics Today 12 (1), 2016",
+     "url": "https://acousticstoday.org/the-invention-and-evolution-of-the-piano/"
+    }
    ]
   },
   {
@@ -860,11 +966,17 @@
    "nom_en": "Tuning pin",
    "fonction": "Axe fileté enfoncé dans le sommier, autour duquel la corde s'enroule ; tient la tension par frottement.",
    "materiaux_actuels": "Acier, souvent bleui ou nickelé.",
-   "ordres_de_grandeur": "Diamètre de l'ordre de 7 mm ; couple de rotation de l'ordre de 10 à 20 N.m, à vérifier.",
+   "ordres_de_grandeur": "Diamètre de 0,281 pouce (7,1 mm), standard aux États-Unis en 1956, enfoncée dans un trou de 0,925 à 0,975 fois son diamètre. Couple de rotation jugé idéal : 50 à 100 livres-pouces (5,6 à 11,3 N.m) sur toute la vie de l'instrument ; à 35 livres-pouces (4 N.m) ou moins, la cheville est dite lâche ; elle casse vers 350 livres-pouces (40 N.m) (brevet US 2 736 224).",
    "problematiques": [
     "Q-COR-03",
     "Q-COR-04",
     "Q-CAD-03"
+   ],
+   "sources": [
+    {
+     "titre": "Trinkle C., Pin block, brevet US 2 736 224, 1956",
+     "url": "https://patents.google.com/patent/US2736224A/en"
+    }
    ]
   },
   {
@@ -874,11 +986,17 @@
    "nom_en": "Pinblock (wrest plank)",
    "fonction": "Bloc de bois lamellé qui tient les chevilles par serrage.",
    "materiaux_actuels": "Érable ou hêtre lamellés croisés, collés.",
-   "ordres_de_grandeur": "Épaisseur de l'ordre de 30 à 40 mm, à vérifier.",
+   "ordres_de_grandeur": "Exemple du brevet US 2 736 224 (1956) : 1 3/8 pouce (35 mm) d'épaisseur en cinq plis d'érable dur croisés, deux plis de 1/8 pouce dehors et trois de 3/8 pouce dedans.",
    "problematiques": [
     "Q-COR-03",
     "Q-CAD-03",
     "Q-ENV-01"
+   ],
+   "sources": [
+    {
+     "titre": "Trinkle C., Pin block, brevet US 2 736 224, 1956",
+     "url": "https://patents.google.com/patent/US2736224A/en"
+    }
    ]
   },
   {
@@ -963,8 +1081,8 @@
    "nom": "Table d'harmonie",
    "nom_en": "Soundboard",
    "fonction": "Plaque mince qui rayonne le son ; reçoit l'énergie des cordes par les chevalets.",
-   "materiaux_actuels": "Épicéa à fil serré, assemblé en lames, fil parallèle aux touches environ.",
-   "ordres_de_grandeur": "Épaisseur de l'ordre de 6 à 10 mm ; surface de l'ordre de 1 m2 (droit) à 2 m2 (queue de concert), à vérifier.",
+   "materiaux_actuels": "Épicéa à fil serré, assemblé en lames ; les barres sont collées en travers du fil.",
+   "ordres_de_grandeur": "Épaisseur de 6,5 à 9,5 mm environ sur les pianos modernes (Conklin). Surface : à relever, aucune valeur sourcée pour l'instant.",
    "problematiques": [
     "Q-TAB-01",
     "Q-TAB-02",
@@ -973,6 +1091,12 @@
     "Q-TAB-07",
     "Q-ENV-01",
     "Q-TAB-08"
+   ],
+   "sources": [
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    }
    ]
   },
   {
@@ -982,12 +1106,18 @@
    "nom_en": "Ribs",
    "fonction": "Barres collées en travers du fil : raidissent la table dans la direction faible et tiennent le bombé.",
    "materiaux_actuels": "Épicéa ou pin.",
-   "ordres_de_grandeur": "Une dizaine de barres, de l'ordre de 20 mm de haut, à vérifier.",
+   "ordres_de_grandeur": "Nombre et section : à relever. Mesures de Wogram sur un droit : retirer une barre sur deux équivaut à réduire leur hauteur d'un quart ; mieux vaut des barres étroites et hautes que basses et larges, car la raideur compte plus que la masse.",
    "problematiques": [
     "Q-TAB-03",
     "Q-TAB-02",
     "Q-TAB-01",
     "Q-TAB-08"
+   ],
+   "sources": [
+    {
+     "titre": "Wogram K., The strings and the soundboard, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/wogram/index.html"
+    }
    ]
   },
   {
@@ -1061,13 +1191,19 @@
    "nom_en": "Cast-iron plate",
    "fonction": "Tient la tension cumulée des cordes et les positionne.",
    "materiaux_actuels": "Fonte grise moulée au sable.",
-   "ordres_de_grandeur": "Tension totale des cordes de l'ordre de 20 tonnes-force sur un grand piano ; masse du cadre de l'ordre de 100 à 200 kg, à vérifier.",
+   "ordres_de_grandeur": "Charge totale des cordes d'environ 210 000 N (21 tonnes-force) sur un queue de concert de 274 cm, pour une tension moyenne de 830 N par corde ; cadre de 160 à 180 kg à cette taille (Conklin).",
    "problematiques": [
     "Q-CAD-01",
     "Q-CAD-02",
     "Q-CAD-05",
     "Q-MEU-04",
     "Q-MES-05"
+   ],
+   "sources": [
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    }
    ]
   },
   {
@@ -1128,11 +1264,21 @@
    "nom_en": "Case",
    "fonction": "Habille, protège et porte l'instrument.",
    "materiaux_actuels": "Panneaux plaqués, massif, aggloméré sur les pianos économiques.",
-   "ordres_de_grandeur": "Masse totale d'un droit de l'ordre de 200 à 250 kg, d'un queue de 250 à 500 kg, à vérifier.",
+   "ordres_de_grandeur": "Un petit droit pèse déjà de l'ordre de 136 kg et un queue de concert environ 480 kg (Wikipédia, Piano). Sur un grand queue moderne, la caisse seule peut peser 150 à 200 kg et la ceinture des meilleurs instruments a 80 à 90 mm d'épaisseur (Conklin).",
    "problematiques": [
     "Q-MEU-03",
     "Q-MAT-07",
     "Q-MEU-04"
+   ],
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Piano",
+     "url": "https://en.wikipedia.org/wiki/Piano"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    }
    ]
   },
   {
@@ -1291,10 +1437,16 @@
    "nom_en": "Keyboard shift (una corda)",
    "fonction": "Décale clavier et mécanique pour que le marteau frappe une corde de moins ou une autre zone du feutre.",
    "materiaux_actuels": "Levier, ressort de rappel, butée réglable sur la sole.",
-   "ordres_de_grandeur": "Décalage de l'ordre de quelques millimètres, à vérifier.",
+   "ordres_de_grandeur": "Le décalage suffit pour que le marteau ne frappe plus que deux des trois cordes, sur une partie du feutre moins tassée ; les cordes modernes sont trop serrées pour un vrai jeu sur une seule corde (Wikipédia, Soft pedal). Valeur en millimètres : à relever.",
    "problematiques": [
     "Q-MEU-01",
     "Q-MAR-02"
+   ],
+   "sources": [
+    {
+     "titre": "Wikipédia (en), Soft pedal",
+     "url": "https://en.wikipedia.org/wiki/Soft_pedal"
+    }
    ]
   },
   {
@@ -1391,10 +1543,24 @@
    "nom_en": "Key weights",
    "fonction": "Mesurent le poids d'enfoncement et de remontée des touches.",
    "materiaux_actuels": "Laiton, acier.",
-   "ordres_de_grandeur": "Poids d'enfoncement courant de l'ordre de 45 à 55 g, de remontée de 20 à 30 g, à vérifier.",
+   "ordres_de_grandeur": "Enfoncement visé d'environ 50 g dans les basses à 46 à 47 g dans les aigus (48 g au médium) ; au-delà de 55 g la mécanique paraît lourde, à 45 g ou moins légère ; remontée d'au moins 20 g (23 à 24 g pour 48 g d'enfoncement) ; écarts d'une note à l'autre dans plus ou moins 2 g (Igrec). Valeur nominale habituellement autour de 50 g (Conklin, Stanwood).",
    "problematiques": [
     "Q-MES-01",
     "Q-CLA-01"
+   ],
+   "sources": [
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    },
+    {
+     "titre": "Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)",
+     "url": "http://www.stanwoodpiano.com/june2014.pdf"
+    }
    ]
   },
   {
@@ -1513,7 +1679,7 @@
     "Remplacer le plomb par du laiton ou de l'acier : volumes, perçages, effet sur l'inertie",
     "Plombs vissés amovibles pour régler sans repercer"
    ],
-   "calculs": "Équilibre statique autour du balancier : poids au doigt = (somme des moments des masses de la touche, du chevalet et du marteau ramenés au balancier, moins ceux des plombs) / bras de levier avant. Frottement F = (DW - UW) / 2 ; équilibre B = (DW + UW) / 2. Ordres de grandeur : DW de l'ordre de 50 g, UW de l'ordre de 25 g, F de l'ordre de 12 g, à vérifier.",
+   "calculs": "Équilibre statique autour du balancier : poids au doigt = (somme des moments des masses de la touche, du chevalet et du marteau ramenés au balancier, moins ceux des plombs) / bras de levier avant. Frottement F = (DW - UW) / 2 ; équilibre B = (DW + UW) / 2. Exemple d'Igrec : B = 36 g et F = 12 g donnent DW = 48 g et UW = 24 g. Sensibilité : avec un rapport de levier de 6, retirer 1 g au marteau retire 6 g à DW, à UW et à B à la fois (Igrec).",
    "mesures": "Poids d'enfoncement et de remontée de chaque touche, masse des marteaux, rapport de levier (déplacement marteau / déplacement touche) au gabarit, position et masse des plombs existants.",
    "competences": [
     "C-MECA",
@@ -1525,8 +1691,8 @@
    "statut": "ouvert",
    "sources": [
     {
-     "titre": "Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990",
-     "url": ""
+     "titre": "Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)",
+     "url": "http://www.stanwoodpiano.com/june2014.pdf"
     },
     {
      "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
@@ -1535,6 +1701,14 @@
     {
      "titre": "Igrec M., Pianos Inside Out, 2013",
      "url": ""
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
     }
    ]
   },
@@ -1544,13 +1718,13 @@
    "systeme": "S-CLA",
    "enonce": "Quelle garniture et quel jeu donnent un guidage sans bruit ni flottement avec le moins de frottement possible, et stable dans le temps ?",
    "pourquoi": "Le frottement des touches s'ajoute au poids ressenti et varie avec l'humidité ; trop de jeu, la touche flotte et claque ; trop serré, elle colle.",
-   "etat_de_l_art": "Les garnitures de mortaise sont en drap de laine ; le réglage se fait au pinçage ou au gonflage (vapeur) des garnitures, et par pointes de guide ovales qu'on tourne. Le frottement total d'une touche montée se situe autour de 10 à 15 g au doigt selon les ateliers (à vérifier).",
+   "etat_de_l_art": "Les garnitures de mortaise sont en drap de laine ; le réglage se fait au pinçage ou au gonflage (vapeur) des garnitures, et par pointes de guide ovales qu'on tourne. Les pointes ne sont pas des paliers : elles guident la touche, qui bascule sur le balancier, et le frottement des garnitures sur les pointes s'ajoute directement à l'effort du pianiste (brevet US 7 638 696). Le frottement total d'une note montée (touche et mécanique), moitié de l'écart entre enfoncement et remontée, vaut 12 g dans l'exemple d'Igrec.",
    "pistes": [
     "Comparer drap de laine, feutre synthétique, PTFE et douilles imprimées sur un banc de frottement",
     "Pointes de guide à section contrôlée et garnitures à épaisseur calibrée",
     "Mortaises usinées à la CNC avec une tolérance serrée pour supprimer le rattrapage manuel"
    ],
-   "calculs": "Couple de frottement à la pointe de balancier : C = mu x N x r (mu coefficient, N effort normal, r rayon de la pointe) ; ramené au doigt : F = C / bras avant. Avec mu de 0,2 à 0,4 pour drap sur acier (à vérifier), N de l'ordre de 1 à 2 N, r de 2 mm et un bras de 0,25 m, F reste sous 1 g : l'essentiel du frottement vient donc d'ailleurs (guide, pilote, mécanique), à mesurer.",
+   "calculs": "Ramener chaque frottement au doigt par le travail : F_doigt x course au doigt = somme des (force de frottement x glissement) à chaque contact. À la pointe de guide, la garniture glisse sur presque toute la course de la touche : son frottement (2 mu N, N serrage de chaque côté) passe presque entier au doigt. À la pointe de balancier, la garniture est presque sur l'axe de basculement : pour une garniture à 15 mm au-dessus de cet axe et une touche de 250 mm de bras avant enfoncée de 10 mm, elle glisse d'environ 15 x 10 / 250 = 0,6 mm, et son frottement ne compte au doigt que pour 0,6 / 10 = 6 %. Le coefficient mu du drap sur une pointe nickelée n'est pas publié : à mesurer (Q-MAT-02).",
    "mesures": "Frottement de la touche seule (sans mécanique) et montée ; jeu latéral au guide ; répéter à 40 % et 70 % d'humidité relative.",
    "competences": [
     "C-TRIBO",
@@ -1567,6 +1741,14 @@
     {
      "titre": "Igrec M., Pianos Inside Out, 2013",
      "url": ""
+    },
+    {
+     "titre": "Clark B., Reduced friction piano action pins, brevet US 7 638 696, 2009",
+     "url": "https://patents.google.com/patent/US7638696B2/en"
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
     }
    ]
   },
@@ -1576,13 +1758,13 @@
    "systeme": "S-CLA",
    "enonce": "Peut-on alléger les touches (moins de plomb) sans perdre le contrôle du jeu rapide et du pianissimo, par exemple avec des ressorts d'aide ou une autre répartition des masses ?",
    "pourquoi": "Les plombs augmentent l'inertie : la touche résiste plus au jeu rapide qu'on ne le voit au poids statique. Les ressorts d'aide existent, mais leur effet sur la sensation dynamique est discuté.",
-   "etat_de_l_art": "Askenfelt et Jansson ont mesuré les mouvements de touche et de marteau : à forte dynamique, l'inertie domine l'effort au doigt. Des fabricants ont proposé des ressorts ou des aimants pour alléger le plomb ; les modèles multicorps (Hirschkorn, McPhee, Birkett) permettent de comparer les solutions.",
+   "etat_de_l_art": "Askenfelt et Jansson ont mesuré les mouvements de touche et de marteau : à forte dynamique, l'inertie domine l'effort au doigt. Stanwood rappelle les ordres de grandeur d'Ortmann : l'effort minimal au doigt passe d'environ 80 g en pianissimo à 280 g en mezzo forte et 900 g et plus en fortissimo, et 70 à 80 % de l'effort sert à lancer le marteau. Les plombs compensent le marteau en statique, pas en dynamique (Conklin). Des fabricants ont proposé des ressorts ou des aimants pour alléger le plomb : un chevalet à ressort d'aide permet de retirer un ou deux plombs par touche (Igrec) ; les modèles multicorps (Hirschkorn, McPhee, Birkett) permettent de comparer les solutions.",
    "pistes": [
     "Modèle dynamique à un degré de liberté de la touche et du marteau, puis multicorps",
     "Comparer à masse égale ressenti statique et dynamique : plomb à l'avant, plomb à l'arrière, ressort",
     "Essais en aveugle avec des pianistes sur un banc d'une note"
    ],
-   "calculs": "Inertie ramenée au doigt : I_eq = somme(m_i x (r_i / r_doigt)^2) (masses et bras ramenés au balancier, le marteau avec le carré du rapport de levier). Le marteau compte environ 25 à 36 fois sa masse si le rapport est de 5 à 6.",
+   "calculs": "Inertie ramenée au doigt : I_eq = somme(m_i x (r_i / r_doigt)^2) (masses et bras ramenés au balancier, le marteau avec le carré du rapport de levier). Le marteau compte environ 25 à 36 fois sa masse si le rapport est de 5 à 6 (Stanwood trouve un rapport moyen de 6,0 sur un piano mesuré).",
    "mesures": "Force au doigt en fonction du temps pour des enfoncements rapides (capteur de force), vitesse du marteau à l'impact.",
    "competences": [
     "C-DYN",
@@ -1601,8 +1783,16 @@
      "url": ""
     },
     {
-     "titre": "Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990",
-     "url": ""
+     "titre": "Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)",
+     "url": "http://www.stanwoodpiano.com/june2014.pdf"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
     }
    ]
   },
@@ -1618,7 +1808,7 @@
     "Comparer épicéa, tilleul, peuplier, pin local, lamellé et sandwich bois-fibre",
     "Section optimisée (hauteur variable) à masse égale"
    ],
-   "calculs": "Flèche d'une poutre en appui (balancier) chargée au bout : f = F L^3 / (3 E I), I = b h^3 / 12. Exemple indicatif : F = 1 N, L = 0,25 m, E = 10 GPa, b = 22 mm, h = 25 mm donne une flèche de l'ordre de 0,02 mm, à vérifier.",
+   "calculs": "Approximation de la touche en console encastrée au balancier, chargée au bout : f = F L^3 / (3 E I), avec I = b h^3 / 12. Exemple calculé : F = 1 N, L = 0,25 m, E = 10 GPa, b = 22 mm, h = 25 mm donnent I = 2,9 x 10^-8 m^4 et f = 0,018 mm. En jeu fort, l'effort au doigt peut atteindre l'équivalent de plusieurs kilogrammes (Conklin) : à 30 N, la flèche passe à environ 0,55 mm, soit plus de 5 % d'un enfoncement de 10 mm. La flèche varie comme L^3 / h^3 : une touche deux fois plus longue à section égale fléchit huit fois plus.",
    "mesures": "Flèche sous charge connue, masse et position du centre de gravité de chaque touche, module des bois utilisés.",
    "competences": [
     "C-RDM",
@@ -1630,11 +1820,15 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
      "url": ""
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
     }
    ]
   },
@@ -1644,13 +1838,13 @@
    "systeme": "S-CLA",
    "enonce": "Peut-on proposer, avec la même mécanique, un clavier aux touches plus étroites pour les petites mains, et que faut-il changer ?",
    "pourquoi": "Une grande partie des pianistes ont des mains trop petites pour certaines oeuvres sur un clavier standard. Des claviers à touches étroites existent, mais restent rares et chers.",
-   "etat_de_l_art": "Des claviers réduits (par exemple au format dit 7/8) sont fabriqués par quelques artisans et défendus par des associations de pianistes ; la largeur de l'octave passe d'environ 165 mm à environ 140 mm (à vérifier).",
+   "etat_de_l_art": "Des claviers réduits sont fabriqués par quelques artisans et défendus par des associations de pianistes. L'octave d'un clavier moderne mesure 164 à 165 mm ; le format dit 7/8, mis au point dans les années 1970, la ramène à 140 mm, le format 15/16 à 152 mm, et il existe un format à 130 mm (Wikipédia, Musical keyboard).",
    "pistes": [
     "Paramétrer la largeur des touches dans le modèle CAO",
     "Lister ce qui change : touches, châssis, mécanique (pas de note), étouffoirs, ou seulement les touches avec une mécanique standard",
     "Clavier interchangeable sur un même piano"
    ],
-   "calculs": "Pas d'une touche blanche : largeur d'octave / 7 ; vérifier la géométrie des touches coudées si la mécanique garde son pas d'origine.",
+   "calculs": "Pas d'une touche blanche : largeur d'octave / 7, soit 165 / 7 = 23,6 mm sur un clavier standard et 140 / 7 = 20 mm au format 7/8 ; vérifier la géométrie des touches coudées si la mécanique garde son pas d'origine.",
    "mesures": "Largeur d'octave, empans de pianistes volontaires, essais de jeu.",
    "competences": [
     "C-MECA",
@@ -1662,7 +1856,11 @@
    "sources": [
     {
      "titre": "PASK, Pianists for Alternatively Sized Keyboards (association de pianistes)",
-     "url": ""
+     "url": "https://paskpiano.org/"
+    },
+    {
+     "titre": "Wikipédia (en), Musical keyboard",
+     "url": "https://en.wikipedia.org/wiki/Musical_keyboard"
     }
    ]
   },
@@ -1672,14 +1870,14 @@
    "systeme": "S-MEC",
    "enonce": "Quel pivot donne un frottement faible, régulier, silencieux et durable : drap de laine, PTFE, roulement miniature, pivot flexible (flexure) ?",
    "pourquoi": "Une mécanique compte plusieurs pivots par note, soit quelques centaines au total. Leur frottement s'ajoute au poids ressenti, doit être assez fort pour amortir et faire taire les pièces, assez faible pour ne pas freiner la répétition, et rester stable avec l'humidité.",
-   "etat_de_l_art": "Le standard est l'axe en laiton nickelé dans une garniture de drap de laine. Un grand fabricant a essayé des garnitures en PTFE dans les années 1960 à 1980, puis les a abandonnées (bruits et variations liées au gonflement du bois autour, à vérifier). Les pivots flexibles (flexures) et roulements miniatures sont connus en mécanique de précision mais très peu essayés dans le piano.",
+   "etat_de_l_art": "Le standard est l'axe en laiton nickelé ou en maillechort dans une garniture de drap de laine. Un grand fabricant a monté des garnitures en PTFE sur ses pianos à queue de 1962 à 1983 : le PTFE, rigide et insensible à l'humidité, était serré dans du bois qui, lui, gonfle et se rétracte ; les mécaniques devenaient trop dures ou trop libres selon la saison et cliquetaient, et les pianos concernés ont été regarnis de drap (Barron 2006). Des brevets décrivent aussi des garnitures en drap enduit de fluoropolymère (US 4 386 455). Les pivots flexibles (flexures) et roulements miniatures sont connus en mécanique de précision mais très peu essayés dans le piano.",
    "pistes": [
     "Banc de frottement d'axe : test du balancement libre (nombre d'oscillations) et couple mesuré",
     "Pivot flexible imprimé ou usiné (lame croisée), avec sa raideur de rappel comptée dans l'équilibre",
     "Douilles PTFE ou polymère chargé dans un palier en bois stabilisé ou en polymère",
     "Roulements miniatures sur les pièces lourdes (marteau) seulement"
    ],
-   "calculs": "Couple de frottement d'un palier : C = mu x N x r, r rayon de l'axe (de l'ordre de 0,65 mm). Le serrage dans le drap crée l'essentiel de N, pas le poids. Coefficient du PTFE de l'ordre de 0,05 à 0,1 contre 0,2 et plus pour le drap (à vérifier). Raideur d'une lame flexible : k = E b t^3 / (12 L) par lame en flexion simple.",
+   "calculs": "Couple de frottement d'un palier : C = mu x N x r, r rayon de l'axe (0,61 mm pour un axe de 0,048 pouce, brevets US 3 942 403 et US 4 386 455). Le serrage dans le drap crée l'essentiel de N, pas le poids. Coefficient de frottement du PTFE sur acier poli : 0,05 à 0,10 (Wikipédia, Polytetrafluoroethylene) ; celui du drap de laine n'est pas publié, à mesurer (Q-MAT-02). Raideur angulaire d'une lame flexible en flexion pure : k = E b t^3 / (12 L) par lame, en N.m par radian.",
    "mesures": "Couple de frottement de chaque type de pivot (grammes au bout de la pièce), évolution avec 1 million de cycles et entre 30 et 80 % d'humidité, bruit au retour.",
    "competences": [
     "C-TRIBO",
@@ -1705,6 +1903,22 @@
     {
      "titre": "Wikipédia (en), Flexure bearing",
      "url": "https://en.wikipedia.org/wiki/Flexure_bearing"
+    },
+    {
+     "titre": "Barron J., Piano: The Making of a Steinway Concert Grand, Holt, 2006, p. 160-161",
+     "url": ""
+    },
+    {
+     "titre": "Wikipédia (en), Steinway & Sons (garnitures en PTFE de 1962 à 1983, d'après Barron 2006)",
+     "url": "https://en.wikipedia.org/wiki/Steinway_%26_Sons"
+    },
+    {
+     "titre": "Pramberger J. J., Bushing for piano action, brevet US 3 942 403, 1976",
+     "url": "https://patents.google.com/patent/US3942403A/en"
+    },
+    {
+     "titre": "Drasche W. G., Bearings for piano action mechanism employing bushing cloth and method of fabricating same, brevet US 4 386 455, 1983",
+     "url": "https://patents.google.com/patent/US4386455A/en"
     }
    ]
   },
@@ -1714,13 +1928,13 @@
    "systeme": "S-MEC",
    "enonce": "Comment choisir les longueurs de levier et les points de contact pour obtenir le bon rapport touche-marteau, une force régulière sur toute la course et un réglage facile ?",
    "pourquoi": "Le rapport de levier décide de la vitesse du marteau pour une vitesse de touche donnée, donc de la puissance, du poids ressenti et du contrôle. Il varie au cours de la course, et la position du pilote ou de la noix change tout.",
-   "etat_de_l_art": "Sur les mécaniques courantes, le marteau parcourt de l'ordre de 45 à 48 mm pour 10 mm d'enfoncement, soit un rapport global proche de 5 (à vérifier). Pfeiffer a analysé la relation touche-chevalet ; Stanwood et d'autres ont mesuré l'effet du déplacement du pilote. Les modèles multicorps de Waterloo (Hirschkorn, McPhee, Birkett) reproduisent la cinématique complète. Un modèle paramétrique d'une note de piano droit existe dans le projet ; il sera publié quand ses cotes reposeront sur des mesures libres (voir mecanique/).",
+   "etat_de_l_art": "Sur un queue, la distance au repos entre marteau et corde se règle vers 45 à 47 mm (Askenfelt et Jansson) ; Igrec la donne normalisée entre 45 et 48 mm, pour un enfoncement de 9,5 à 11 mm. Le marteau parcourt donc environ cinq fois la course de la touche dans le même temps, et va environ cinq fois plus vite qu'elle (Askenfelt et Jansson). Pfeiffer a analysé la relation touche-chevalet ; Stanwood relie rapport de levier, poids de frappe et équilibre de la touche par son équation d'équilibre. Les modèles multicorps de Waterloo (Hirschkorn, McPhee, Birkett) reproduisent la cinématique complète. Un modèle paramétrique d'une note de piano droit existe dans le projet ; il sera publié quand ses cotes reposeront sur des mesures libres (voir mecanique/).",
    "pistes": [
     "Modèle géométrique paramétrique de la chaîne touche-chevalet-noix-marteau (CadQuery ou FreeCAD)",
     "Courbe du rapport instantané sur toute la course, et sensibilité à chaque cote",
     "Optimiser les points de contact pour un rapport constant et une friction de roulement minimale au pilote"
    ],
-   "calculs": "Rapport global R = (course du marteau) / (enfoncement), par exemple 48 mm / 10 mm = 4,8 en droit et queue courants, à vérifier. Rapport instantané = produit des rapports de chaque levier (bras de sortie / bras d'entrée) ; vitesse du marteau = R x vitesse de la touche.",
+   "calculs": "Rapport global R = (course du marteau) / (enfoncement) : de 45 / 11 = 4,1 à 48 / 9,5 = 5,1 avec les plages ci-dessus. Rapport instantané = produit des rapports de chaque levier (bras de sortie / bras d'entrée) ; vitesse du marteau = R x vitesse de la touche. Igrec mesure le rapport de levier comme la montée du marteau pour 6 mm d'enfoncement et le classe de 5:1 (bas) à 7:1 (haut).",
    "mesures": "Position du marteau en fonction de l'enfoncement (capteur optique ou vidéo), positions des contacts sur une mécanique existante.",
    "competences": [
     "C-MECA",
@@ -1740,8 +1954,16 @@
      "url": ""
     },
     {
-     "titre": "Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990",
-     "url": ""
+     "titre": "Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)",
+     "url": "http://www.stanwoodpiano.com/june2014.pdf"
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
     }
    ]
   },
@@ -1862,7 +2084,7 @@
     "Modèle de l'étouffoir comme amortisseur visqueux appliqué à la corde",
     "Feutres synthétiques ou mixtes"
    ],
-   "calculs": "Décroissance exponentielle : amplitude A(t) = A0 x exp(-t / tau) ; temps pour 60 dB : T60 = 6,9 tau. Cible indicative : quelques dixièmes de seconde après relâchement, à vérifier.",
+   "calculs": "Décroissance exponentielle : amplitude A(t) = A0 x exp(-t / tau) ; temps pour 60 dB : T60 = ln(1000) x tau = 6,9 tau ; pour 40 dB, 4,6 tau. Repère mesuré : en staccato, l'étouffoir retombe environ 80 ms après le contact du marteau et arrête la corde après quelques rebonds (Askenfelt et Jansson) ; la durée d'étouffement à viser n'est pas publiée, elle est à fixer par la mesure et l'écoute.",
    "mesures": "Signal de la corde (micro ou capteur) avant et après la retombée de l'étouffoir, force d'appui, bruit de contact.",
    "competences": [
     "C-ACOU",
@@ -1880,6 +2102,10 @@
     {
      "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
      "url": ""
+    },
+    {
+     "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html"
     }
    ]
   },
@@ -1895,7 +2121,7 @@
     "Géométrie d'attrape qui saisit à toutes les dynamiques",
     "Garnitures synthétiques à frottement contrôlé"
    ],
-   "calculs": "Énergie à dissiper : E = 1/2 m v^2, avec m de 5 à 10 g et v de retour de 1 à 3 m/s, soit quelques millijoules.",
+   "calculs": "Énergie à dissiper : E = 1/2 m v^2 ; avec m de 5 à 10 g et v de retour de 1 à 3 m/s, de 2,5 mJ (0,5 x 0,005 x 1^2) à 45 mJ (0,5 x 0,010 x 3^2). m est la masse ramenée au point de frappe (tête et part du manche), à mesurer.",
    "mesures": "Hauteur de saisie, rebond (vidéo rapide), dispersion sur 88 notes.",
    "competences": [
     "C-DYN",
@@ -2010,7 +2236,7 @@
    "systeme": "S-MEC",
    "enonce": "Écrire un modèle dynamique libre et documenté d'une note complète (touche, mécanique, marteau, corde) qui reproduise les mesures et serve à tester une idée avant de la fabriquer.",
    "pourquoi": "Fabriquer un prototype prend des semaines ; un modèle validé permet d'en tester cent en une journée. Les modèles publiés sont décrits dans des articles, rarement fournis en code libre.",
-   "etat_de_l_art": "Hirschkorn, McPhee et Birkett ont publié un modèle multicorps complet d'une mécanique de queue validé par mesures ; Chabassier, Chaigne et Joly simulent corde, table et rayonnement. Aucun modèle libre complet de la mécanique n'est connu à ce jour (à vérifier).",
+   "etat_de_l_art": "Hirschkorn, McPhee et Birkett ont publié un modèle multicorps complet d'une mécanique de queue validé par mesures ; Chabassier, Chaigne et Joly simulent corde, table et rayonnement. Nous n'avons pas trouvé de modèle libre complet de la mécanique, code compris (recherche du 27/11/2026) : signalez-en un dans les discussions.",
    "pistes": [
     "Commencer par la touche et le marteau en vol libre (deux corps), puis ajouter l'échappement",
     "Python avec intégration numérique simple, contacts par pénalité",
@@ -2081,7 +2307,7 @@
     "Ajuster K, p et les paramètres d'hystérésis note par note",
     "Suivi du tassement après 100 000 frappes sur un frappeur automatique"
    ],
-   "calculs": "F = K u^p (u écrasement). Avec Stulov : F(t) = Q0 [u^p - (eps/tau) intégrale de u^p(s) exp((s-t)/tau) ds]. Ordres de grandeur : écrasement maximal de l'ordre du millimètre, force de pointe de quelques dizaines à quelques centaines de newtons, à vérifier.",
+   "calculs": "F = K u^p (u écrasement). Avec Stulov : F(t) = Q0 [u^p - (eps/tau) intégrale de u^p(s) exp((s-t)/tau) ds]. Échelles naturelles du choc (Hall) : temps m c / (2T), déplacement m c V / (2T), force 2 T V / c, avec m la masse du marteau, c la vitesse des ondes sur la corde, T la tension et V la vitesse du marteau ; en mezzo forte au médium, environ 1 ms, 1 mm et 10 N. Exemple calculé : corde de 726 N et 6,2 g/m (c = 343 m/s), V = 2 m/s, d'où 2 T V / c = 8,5 N : les forces de contact se comptent en dizaines de newtons.",
    "mesures": "Force et écrasement pendant l'impact, sur marteaux neufs et usés ; profondeur des rainures.",
    "competences": [
     "C-TEXT",
@@ -2107,6 +2333,10 @@
     {
      "titre": "Conklin H. A., Design and tone in the mechanoacoustic piano. Part I: Piano hammers and tonal effects, JASA 99, 1996",
      "url": ""
+    },
+    {
+     "titre": "Hall D. E., The hammer and the string, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/hall/hall.html"
     }
    ]
   },
@@ -2185,7 +2415,7 @@
    "systeme": "S-MAR",
    "enonce": "Comment répartir la masse des marteaux et choisir le point de frappe pour chaque note (timbre, puissance, poids de touche) ?",
    "pourquoi": "Le point de frappe (souvent vers 1/7 à 1/9 de la longueur parlante) et la masse du marteau fixent quels harmoniques sont excités et quel poids sent le doigt.",
-   "etat_de_l_art": "Le choix du point de frappe pour éteindre le 7e ou le 9e harmonique est une règle ancienne ; Hall et Conklin montrent que l'effet est plus subtil (durée de contact, masse relative marteau/corde).",
+   "etat_de_l_art": "Le choix du point de frappe pour éteindre le 7e ou le 9e harmonique est une règle ancienne ; Hall et Conklin montrent que l'effet est plus subtil (durée de contact, masse relative marteau/corde). Conklin rappelle que les livres donnent 1/7 à 1/9 de la longueur parlante, mais que sur les queues modernes ce rapport vaut un peu moins de 1/8 dans les basses, décroît jusque vers le La 4 puis plus vite, et se situe entre 1/12 et 1/17 pour le dernier marteau, placé pour le son le plus fort.",
    "pistes": [
     "Calculer pour chaque note le rapport masse du marteau / masse de corde",
     "Simulation corde-marteau (modèle de Chaigne et Askenfelt) pour plusieurs points de frappe",
@@ -2212,6 +2442,10 @@
     {
      "titre": "Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
      "url": "https://www.speech.kth.se/music/5_lectures/"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
     }
    ]
   },
@@ -2227,7 +2461,7 @@
     "Critères explicites : tension régulière, contrainte de 30 à 60 % de la rupture, B progressif",
     "Étude de la transition filées-lisses : chevalet séparé, longueurs, B des deux côtés"
    ],
-   "calculs": "Fréquence : f1 = (1 / 2L) racine(T / mu), mu = rho pi d^2 / 4. Inharmonicité : fn = n f1 racine(1 + B n^2), B = pi^3 E d^4 / (64 T L^2). Contrainte : sigma = 4T / (pi d^2). Exemple La 440 Hz : L de l'ordre de 0,39 m, d = 1 mm, rho = 7850 kg/m3 donne T de l'ordre de 750 N, à vérifier.",
+   "calculs": "Fréquence : f1 = (1 / 2L) racine(T / mu), mu = rho pi d^2 / 4. Inharmonicité : fn = n f1 racine(1 + B n^2), B = pi^3 E d^4 / (64 T L^2). Contrainte : sigma = 4T / (pi d^2). Exemple calculé pour un La 440 Hz, avec des cotes indicatives : L = 0,39 m, d = 1 mm et rho = 7850 kg/m3 (norme ASTM A228) donnent mu = 6,2 g/m, T = 4 L^2 f^2 mu = 726 N et sigma = 924 MPa, soit 32 à 35 % de la rupture d'un fil de 2 620 à 2 930 MPa (Wikipédia, Piano wire) ; avec E = 207 GPa, B = 9 x 10^-4.",
    "mesures": "Longueurs parlantes, diamètres et fréquences d'un piano de référence ; B mesuré par analyse spectrale de chaque note.",
    "competences": [
     "C-ACOU",
@@ -2302,13 +2536,13 @@
    "systeme": "S-COR",
    "enonce": "Quel sommier (essence, lamellation, sens des fils) et quel ajustement de cheville donnent un couple régulier, durable et peu sensible à l'humidité ?",
    "pourquoi": "Si la cheville tourne trop facilement, l'accord ne tient pas ; trop dur, on ne peut pas accorder finement. Le sommier vieillit et se fend.",
-   "etat_de_l_art": "Sommiers en érable ou hêtre lamellés croisés ; chevilles filetées de l'ordre de 7 mm enfoncées dans un trou plus petit. Les couples visés sont de l'ordre de 10 à 20 N.m selon les sources de métier (à vérifier). Il existe des sommiers en bois densifié.",
+   "etat_de_l_art": "Sommiers en érable ou hêtre lamellés croisés ; chevilles filetées de 7,1 mm (0,281 pouce) enfoncées dans un trou de 0,925 à 0,975 fois leur diamètre. Un brevet de 1956 juge idéal un couple de 50 à 100 livres-pouces (5,6 à 11,3 N.m) tenu toute la vie de l'instrument, dit lâche une cheville à 35 livres-pouces (4 N.m) ou moins, et rapporte un essai où, après trois cycles humide-sec, le couple des chevilles d'un sommier ordinaire était tombé de 240 à environ 20 livres-pouces (27 à 2,3 N.m) (brevet US 2 736 224). Il existe des sommiers en bois densifié.",
    "pistes": [
     "Banc de couple de cheville (clé dynamométrique), mesures en fonction du diamètre de perçage et de l'essence",
     "Sommier lamellé collé en atelier (Q-CAD-03)",
     "Effet de l'humidité sur le couple (cycles)"
    ],
-   "calculs": "Couple de maintien nécessaire > T x r_enroulement (T tension, r rayon de la cheville), soit environ 750 N x 3,5 mm = 2,6 N.m : le couple de frottement doit être plusieurs fois supérieur pour la stabilité, à vérifier.",
+   "calculs": "Couple de maintien nécessaire > T x r (T tension, r rayon de la cheville) : 750 N x 3,57 mm = 2,7 N.m. Le brevet US 2 736 224 fait le même calcul (250 livres x 0,14 pouce = 35 livres-pouces, soit 1 112 N x 3,56 mm = 4,0 N.m) et juge idéal un couple de 1,4 à 2,9 fois ce minimum (50 à 100 livres-pouces).",
    "mesures": "Couple de rotation et de décollement de chevilles dans des éprouvettes de sommier, avant et après cycles d'humidité.",
    "competences": [
     "C-BOIS",
@@ -2329,7 +2563,11 @@
     },
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
+    },
+    {
+     "titre": "Trinkle C., Pin block, brevet US 2 736 224, 1956",
+     "url": "https://patents.google.com/patent/US2736224A/en"
     }
    ]
   },
@@ -2544,7 +2782,7 @@
     "Validation contre des mesures modales d'une vraie table (Q-MES-03)",
     "Étude de sensibilité : épaisseur, barres, contour, bombé"
    ],
-   "calculs": "Plaque orthotrope : raideurs en flexion D1 = E_L h^3 / (12 (1 - nu_LR nu_RL)) dans le sens du fil et D2 = E_R h^3 / (12 (1 - nu_LR nu_RL)) en travers. Épicéa : E_L de 10 à 16 GPa, E_R de 0,6 à 1 GPa, rho de 380 à 470 kg/m3 (Wood Handbook, à vérifier). Premiers modes d'une table montée de l'ordre de 50 à 100 Hz, à vérifier.",
+   "calculs": "Plaque orthotrope : raideurs en flexion D1 = E_L h^3 / (12 (1 - nu_LR nu_RL)) dans le sens du fil et D2 = E_R h^3 / (12 (1 - nu_LR nu_RL)) en travers. Épicéas d'Amérique du Nord à 12 % d'humidité (Wood Handbook, tableaux 5-1, 5-2 et 5-3a) : module en flexion de 8,9 à 11,4 GPa (à majorer de 10 % pour avoir E_L), E_R / E_L de 0,078 (Sitka) à 0,128 (Engelmann), nu_LR = 0,37 et nu_RL = 0,04 (Sitka), densité de 390 à 470 kg/m3 (densité relative de 0,35 à 0,42). Exemple Sitka : E_L = 11,9 GPa et E_R = 0,93 GPa, environ 13 fois moins en travers (Wogram donne 20 pour 1). Premiers modes mesurés : 49 Hz pour une table de queue de concert sans cadre ni cordes, vers 60 Hz piano monté et accordé (Conklin) ; sur un droit, 115 Hz cordes tendues et 70 Hz sans cordes (Wogram).",
    "mesures": "Fréquences et formes modales d'une table nue puis montée, propriétés du bois utilisé.",
    "competences": [
     "C-MEF",
@@ -2577,7 +2815,15 @@
     },
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    },
+    {
+     "titre": "Wogram K., The strings and the soundboard, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/wogram/index.html"
     }
    ]
   },
@@ -2593,7 +2839,7 @@
     "Mesure du bombé et de la charge sur pianos neufs et anciens",
     "Barres en lamellé pour garder le bombé"
    ],
-   "calculs": "Appui d'une corde sur le chevalet : F = T (sin alpha1 + sin alpha2), alpha angles de part et d'autre ; avec 1 degré de chaque côté et T = 750 N, environ 26 N par corde ; sur plus de 200 cordes, plusieurs kilonewtons au total, à vérifier.",
+   "calculs": "Appui d'une corde sur le chevalet : F = T (sin alpha1 + sin alpha2), alpha angles de part et d'autre. Exemple calculé, avec un angle supposé qu'il faut mesurer : 1 degré de chaque côté et T = 750 N donnent 26 N par corde ; 220 cordes à ce régime font environ 5,8 kN, soit de l'ordre de 600 kgf.",
    "mesures": "Flèche de la table (règle et comparateur), angle des cordes au chevalet (jauge), évolution dans le temps.",
    "competences": [
     "C-RDM",
@@ -2660,13 +2906,13 @@
    "systeme": "S-TAB",
    "enonce": "Comment régler la mobilité de la table au chevalet pour équilibrer puissance (transfert rapide d'énergie) et durée du son (transfert lent) ?",
    "pourquoi": "Une table très mobile au chevalet prend vite l'énergie des cordes : son puissant mais court. Une table rigide rend le son long mais faible. Trouver le bon compromis note par note est le coeur de la conception.",
-   "etat_de_l_art": "Giordano a mesuré l'impédance d'une table ; Conklin et Chaigne et coll. relient impédance, décroissance et puissance. Les valeurs sont de l'ordre de 10^3 kg/s aux fréquences moyennes (à vérifier).",
+   "etat_de_l_art": "Giordano a mesuré l'impédance d'une table ; Conklin et Chaigne et coll. relient impédance, décroissance et puissance. Sur un piano droit, Wogram mesure au chevalet une impédance d'entrée d'environ 1 000 kg/s vers 100 Hz, qui décroît jusqu'à environ 10 kg/s vers 10 kHz, d'environ 6 dB par octave au-dessus de 1 kHz.",
    "pistes": [
     "Mesurer la mobilité au chevalet le long du clavier (Q-MES-03)",
     "Relier mobilité et temps de décroissance mesurés note par note",
     "Modifier localement la raideur et la masse du chevalet"
    ],
-   "calculs": "Comparer l'impédance de la corde Z_c = racine(T mu) (de l'ordre de 1 à 5 kg/s) à celle de la table au chevalet Z_t (de l'ordre de 10^3 kg/s, à vérifier) : la part d'énergie transmise à chaque aller-retour est de l'ordre de 4 Z_c / Z_t (pour Z_t réelle) ; plus ce rapport est petit, plus le son dure et moins il est puissant.",
+   "calculs": "Comparer l'impédance de la corde Z_c = racine(T mu) à celle de la table au chevalet Z_t. Exemple calculé : corde de La 440 Hz de 726 N et 6,2 g/m, Z_c = 2,1 kg/s ; avec Z_t = 1 000 kg/s (Wogram, vers 100 Hz), la part d'énergie transmise à chaque aller-retour, 4 Z_c Z_t / (Z_c + Z_t)^2, vaut environ 4 Z_c / Z_t = 0,8 % (pour Z_t réelle). Plus ce rapport est petit, plus le son dure et moins il est puissant.",
    "mesures": "Mobilité au chevalet (marteau d'impact et accéléromètre), décroissance des notes.",
    "competences": [
     "C-ACOU",
@@ -2691,6 +2937,10 @@
     {
      "titre": "Giordano N., Physics of the Piano, Oxford University Press, 2010",
      "url": ""
+    },
+    {
+     "titre": "Wogram K., The strings and the soundboard, dans Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/wogram/index.html"
     }
    ]
   },
@@ -2706,7 +2956,7 @@
     "Mesures en champ proche et lointain",
     "Rôle du meuble et du couvercle (Q-MEU-03)"
    ],
-   "calculs": "Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D), D = E h^3 / 12 (1 - nu^2). Épicéa seul, 8 mm, sens du fil (E de l'ordre de 12 GPa) : fc de l'ordre de 1,5 kHz ; en travers du fil, plusieurs kilohertz pour la plaque nue, beaucoup moins une fois barrée, à vérifier.",
+   "calculs": "Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D), D = E h^3 / (12 (1 - nu^2)). Exemple calculé pour de l'épicéa de Sitka de 8 mm (Wood Handbook : E_L = 11,9 GPa, E_R = 0,93 GPa, rho = 450 kg/m3 ; c = 343 m/s) : fc = 1,6 kHz dans le sens du fil et 5,6 kHz en travers pour la plaque nue ; les barres, qui raidissent la table en travers du fil, abaissent cette seconde valeur.",
    "mesures": "Puissance acoustique par note, directivité, en salle sourde ou par intensimétrie.",
    "competences": [
     "C-ACOU",
@@ -2731,6 +2981,10 @@
     {
      "titre": "Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003",
      "url": ""
+    },
+    {
+     "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     }
    ]
   },
@@ -2746,7 +3000,7 @@
     "Table sandwich (peaux fines, âme légère) calculée pour la même raideur et une masse moindre",
     "Comparer sur un banc d'une octave (jalon 3)"
    ],
-   "calculs": "Indice de rayonnement R = racine(E / rho^3) ; épicéa de l'ordre de 12 m4/(kg s), à vérifier. Raideur égale d'une plaque : E h^3 constant.",
+   "calculs": "Indice de rayonnement R = racine(E / rho^3), en m^4/(kg s). Exemple calculé pour l'épicéa de Sitka (Wood Handbook : E_L = 11,9 GPa, rho = 450 kg/m3) : R = 11,4. Raideur égale d'une plaque : E h^3 constant ; masse surfacique rho h.",
    "mesures": "Module (vibration en flexion libre), densité et amortissement d'éprouvettes, puis modes d'une table.",
    "competences": [
     "C-BOIS",
@@ -2767,7 +3021,7 @@
     },
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     }
    ]
   },
@@ -2783,7 +3037,7 @@
     "Choisir l'humidité d'assemblage selon le climat de destination",
     "Collages et barres qui limitent la compression"
    ],
-   "calculs": "Retrait radial (table débitée sur quartier) de l'ordre de 0,15 % et tangentiel de 0,25 % par point d'humidité du bois (Wood Handbook, à vérifier) ; sur 1 m de table en travers du fil, 1 point d'humidité du bois en plus donne de l'ordre de 1,5 mm de gonflement, empêché par les barres, d'où la compression.",
+   "calculs": "Retrait de l'épicéa de Sitka du vert à l'anhydre : 4,3 % radial et 7,5 % tangentiel (Wood Handbook, tableau 4-3) ; supposé linéaire sous le point de saturation des fibres (environ 30 %, équation 4-9), cela fait 0,14 % radial et 0,25 % tangentiel par point d'humidité du bois. Sur 1 m de table débitée sur quartier, en travers du fil, 1 point d'humidité en plus donne environ 1,4 mm de gonflement, empêché par les barres, d'où la compression.",
    "mesures": "Humidité du bois, largeur des fentes, flèche de la table au fil des saisons.",
    "competences": [
     "C-BOIS",
@@ -2795,7 +3049,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Wikipédia (en), Equilibrium moisture content",
@@ -2819,7 +3073,7 @@
     "Barres cintrées à la forme ou rabotées en arc",
     "Contrôle du bombé et de l'humidité à chaque étape"
    ],
-   "calculs": "Flèche d'une table bombée sur un rayon R et une corde c : f = c^2 / (8 R). Avec un rayon de l'ordre de 15 à 25 m sur 1 m, la flèche est de quelques millimètres, à vérifier.",
+   "calculs": "Flèche d'une table bombée sur un rayon R et une corde c : f = c^2 / (8 R), approximation des petites flèches. Exemple calculé : R = 20 m sur c = 1 m donne f = 6,3 mm ; R = 10 m donne 12,5 mm. Les rayons réels ne sont pas publiés de façon sûre : à mesurer à la règle et aux cales sur des tables neuves et anciennes (Q-TAB-02).",
    "mesures": "Bombé avant et après collage, humidité, modes de la table finie (Q-MES-03).",
    "competences": [
     "C-EBEN",
@@ -2831,7 +3085,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003",
@@ -2851,7 +3105,7 @@
     "Modèle éléments finis d'un cadre simplifié, contraintes et flèches",
     "Mesure des déformations d'un cadre réel lors de la mise en tension (jauges)"
    ],
-   "calculs": "Charge totale = somme des tensions de toutes les cordes (environ 220 à 240 cordes de 600 à 1000 N, soit 150 à 200 kN). Fonte grise : résistance à la traction de l'ordre de 150 à 300 MPa, fragile ; coefficient de sécurité élevé, à vérifier.",
+   "calculs": "Charge totale = somme des tensions de toutes les cordes : environ 210 kN (21 tonnes-force) pour un queue de concert de 274 cm, soit une tension moyenne d'environ 830 N (Conklin) ; plus de 20 tonnes pour un grand queue moderne (Wikipédia, Piano, d'après Fletcher et Rossing). Fonte grise : résistance à la traction de 152 MPa (classe 20) à 431 MPa (classe 60) selon la norme ASTM A48, matériau fragile, module E de 69 à 145 GPa (Wikipédia, Gray iron, d'après Schweitzer) ; le coefficient de sécurité est à justifier par le calcul et l'essai.",
    "mesures": "Tensions calculées, déformations mesurées du cadre et du sommier lors de la montée en tension.",
    "competences": [
     "C-RDM",
@@ -2872,6 +3126,18 @@
     {
      "titre": "Wikipédia (en), Cast iron",
      "url": "https://en.wikipedia.org/wiki/Cast_iron"
+    },
+    {
+     "titre": "Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990",
+     "url": "https://www.speech.kth.se/music/5_lectures/conklin/conklin.html"
+    },
+    {
+     "titre": "Wikipédia (en), Piano",
+     "url": "https://en.wikipedia.org/wiki/Piano"
+    },
+    {
+     "titre": "Wikipédia (en), Gray iron (classes ASTM A48, d'après Schweitzer 2003)",
+     "url": "https://en.wikipedia.org/wiki/Gray_iron"
     }
    ]
   },
@@ -2887,7 +3153,7 @@
     "Structure mixte bois lamellé et tirants d'acier",
     "Comparer par éléments finis raideur, masse, coût, amortissement"
    ],
-   "calculs": "Raideur spécifique E / rho : acier et aluminium de l'ordre de 25 MN.m/kg, fonte grise de l'ordre de 14 à 19 (E de 100 à 140 GPa, à vérifier) ; la fonte compense par la forme (sections épaisses moulées) et son amortissement. La différence se fait sur la forme, les assemblages et l'amortissement.",
+   "calculs": "Raideur spécifique E / rho : acier (200 GPa, 7 900 kg/m3) et alliage d'aluminium 6061 (68 GPa, 2 700 kg/m3) autour de 25 MN.m/kg (Wikipédia, Specific modulus) ; fonte grise de 9 à 21 MN.m/kg (E de 69 à 145 GPa selon la classe, Wikipédia, Gray iron ; densité des fontes de 6 800 à 7 800 kg/m3, Engineering ToolBox). La fonte compense par la forme (sections épaisses moulées) et son amortissement : la différence se fait sur la forme, les assemblages et l'amortissement.",
    "mesures": "Flèche sous tension, stabilité d'accord, amortissement par impact.",
    "competences": [
     "C-RDM",
@@ -2906,6 +3172,18 @@
     {
      "titre": "Wikipédia (en), Cast iron",
      "url": "https://en.wikipedia.org/wiki/Cast_iron"
+    },
+    {
+     "titre": "Wikipédia (en), Specific modulus",
+     "url": "https://en.wikipedia.org/wiki/Specific_modulus"
+    },
+    {
+     "titre": "Wikipédia (en), Gray iron (classes ASTM A48, d'après Schweitzer 2003)",
+     "url": "https://en.wikipedia.org/wiki/Gray_iron"
+    },
+    {
+     "titre": "Engineering ToolBox, Metals and alloys: densities",
+     "url": "https://www.engineeringtoolbox.com/metal-alloys-densities-d_50.html"
     }
    ]
   },
@@ -2921,7 +3199,7 @@
     "Comparer orientations des plis sur éprouvettes",
     "Contrôle non destructif du collage"
    ],
-   "calculs": "Pression de collage nécessaire de l'ordre de 0,7 à 1 MPa pour les bois durs (à vérifier) ; sur 1 m x 0,2 m, environ 15 à 20 tonnes de serrage : la presse à vide ne suffit pas, il faut des serre-joints ou une presse.",
+   "calculs": "Pression de serrage au collage : environ 0,7 MPa pour les bois légers, jusqu'à 1,7 MPa pour les plus denses (Wood Handbook, chapitre 10). Sur 1 m x 0,2 m, cela fait de 140 à 340 kN, soit 14 à 35 tonnes-force. Une presse à vide plafonne à la pression atmosphérique (0,1 MPa), sept à dix-sept fois trop peu : il faut des serre-joints ou une presse.",
    "mesures": "Couple de chevilles, résistance au cisaillement des plans de colle.",
    "competences": [
     "C-BOIS",
@@ -2933,7 +3211,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",
@@ -2981,7 +3259,7 @@
     "Règles d'atelier pour la mise en tension d'un prototype (écrans, lunettes, montée progressive)",
     "Essais destructifs sur éprouvettes de cadre alternatif"
    ],
-   "calculs": "Énergie élastique d'une corde : E = T^2 L / (2 E_acier A). Exemple : T = 750 N, L = 1 m, A = 0,785 mm2, E = 200 GPa donne environ 1,8 J par corde, plusieurs centaines de joules au total, à vérifier.",
+   "calculs": "Énergie élastique d'une corde : E = T^2 L / (2 E_acier A). Exemple calculé : T = 750 N, L = 1 m, A = 0,785 mm2 (fil de 1 mm), E_acier = 207 GPa (ASTM A228) donnent 1,7 J. Pour tout le plan de cordes, faire la somme corde par corde (Q-COR-09) : avec quelque 230 cordes stockant chacune de l'ordre du joule, le total se compte en centaines de joules.",
    "mesures": "Allongement et tension en montée, contrôles visuels du cadre.",
    "competences": [
     "C-SECU",
@@ -3128,7 +3406,7 @@
     "Essais de cisaillement après cycles d'humidité",
     "Colles animales prêtes à l'emploi et colles réversibles modernes"
    ],
-   "calculs": "Résistance en cisaillement des joints de bois : de l'ordre de 5 à 15 MPa selon la colle et l'essence (à vérifier).",
+   "calculs": "Un joint de structure doit être plus résistant que le bois (Wood Handbook, chapitre 10) : sa résistance en cisaillement est donc bornée par celle du bois parallèlement au fil, qui vaut à 12 % d'humidité 6,8 MPa (tilleul d'Amérique), 7,9 MPa (épicéa de Sitka), 13,9 MPa (hêtre d'Amérique) et 16,1 MPa (érable à sucre) (Wood Handbook, tableau 5-3a).",
    "mesures": "Cisaillement de joints, démontage à la chaleur, vieillissement accéléré.",
    "competences": [
     "C-MATX",
@@ -3144,7 +3422,7 @@
     },
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     }
    ]
   },
@@ -3229,7 +3507,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Bucur V., Acoustics of Wood, 2e éd., Springer, 2006",
@@ -3249,7 +3527,7 @@
     "Gabarits de perçage des axes",
     "Fichiers FAO paramétriques reliés au modèle CAO"
    ],
-   "calculs": "Temps de cycle et coût par pièce ; précision atteignable selon la machine (de l'ordre de 0,05 mm pour une fraiseuse d'atelier, à vérifier).",
+   "calculs": "Temps de cycle et coût par pièce ; précision réelle de la machine à mesurer sur des pièces témoins (aucune valeur générale sourcée), à comparer aux tolérances issues de la chaîne de cotes (Q-MEC-10).",
    "mesures": "Dimensions réelles des pièces usinées, dispersion, temps.",
    "competences": [
     "C-FAB",
@@ -3323,7 +3601,7 @@
     "Mesure de la courbe force-course complète, pas seulement des poids statiques",
     "Protocole de comparaison entre ateliers"
    ],
-   "calculs": "Étalonnage de la cellule de force, incertitude (de l'ordre de 0,5 g visé, à vérifier).",
+   "calculs": "Étalonnage de la cellule de force et incertitude : les techniciens visent des écarts entre notes voisines dans plus ou moins 2 g (Igrec), et un pianiste sent 0,5 g de différence de masse de marteau (Stanwood) ; le banc doit donc mesurer nettement mieux que le gramme, par exemple à 0,5 g près (objectif proposé par le projet).",
    "mesures": "Courbes force-course de touches et de notes complètes.",
    "competences": [
     "C-ELEC",
@@ -3335,12 +3613,16 @@
    "statut": "ouvert",
    "sources": [
     {
-     "titre": "Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990",
-     "url": ""
+     "titre": "Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)",
+     "url": "http://www.stanwoodpiano.com/june2014.pdf"
     },
     {
      "titre": "Askenfelt A., Jansson E. V., From touch to string vibrations. II: The motion of the key and hammer, JASA 90, 1991",
      "url": ""
+    },
+    {
+     "titre": "Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)",
+     "url": "https://www.pianosinsideout.com/action.pdf"
     }
    ]
   },
@@ -3451,7 +3733,7 @@
    "systeme": "S-MES",
    "enonce": "Concevoir un banc d'essai d'une octave avec cordes, chevalet et petite table, pour comparer des choix de cordes, de marteaux et de table à moindre coût.",
    "pourquoi": "On ne peut pas comparer des cordes, des marteaux ou des tables sans les entendre. Un banc d'une octave coûte bien moins qu'un piano et peut tourner d'un atelier à l'autre.",
-   "etat_de_l_art": "Les laboratoires d'acoustique utilisent des monocordes et des bancs de cordes ; aucun banc ouvert reproduisant une octave de piano n'est connu (à vérifier). C'est le jalon 3 du projet.",
+   "etat_de_l_art": "Les laboratoires d'acoustique utilisent des monocordes et des bancs de cordes. Nous n'avons pas trouvé de banc aux plans libres reproduisant une octave de piano (recherche du 27/11/2026) : signalez-en un dans les discussions. C'est le jalon 3 du projet.",
    "pistes": [
     "Structure en acier ou en bois tendu pour 25 à 40 cordes",
     "Petite table interchangeable",
@@ -3548,13 +3830,13 @@
    "systeme": "S-ENV",
    "enonce": "Comment l'humidité modifie les dimensions des pièces en bois, le bombé de la table, l'accord et le serrage des garnitures, et comment concevoir pour y résister ?",
    "pourquoi": "Le bois change de dimension avec l'humidité ; la table, le sommier, les garnitures et les touches bougent, l'accord suit. C'est la première cause de dérèglement.",
-   "etat_de_l_art": "Humidité d'équilibre du bois de l'ordre de 8 à 12 % selon le climat intérieur ; coefficients de retrait tabulés (Wood Handbook). La hauteur du piano monte avec l'humidité (table qui gonfle et pousse le chevalet).",
+   "etat_de_l_art": "Humidité d'équilibre du bois de 7,7 % à 40 % d'humidité relative et de 12 % à 65 %, à 21 °C (Wood Handbook, tableau 4-2) ; coefficients de retrait tabulés (Wood Handbook, tableau 4-3). La hauteur du piano monte avec l'humidité (table qui gonfle et pousse le chevalet).",
    "pistes": [
     "Suivre accord, humidité et température d'un piano sur une année (enregistreur)",
     "Modèle simple : humidité, bombé, tension, hauteur",
     "Conception tolérante : garnitures moins sensibles, sommier stabilisé"
    ],
-   "calculs": "Variation dimensionnelle = coefficient x variation d'humidité du bois ; tangentiel de l'ordre de 0,25 % par point, radial de 0,15 %, longitudinal négligeable (à vérifier).",
+   "calculs": "Variation dimensionnelle = coefficient x variation d'humidité du bois. Épicéa de Sitka : 0,25 % par point en tangentiel et 0,14 % en radial (retraits totaux de 7,5 % et 4,3 % répartis sur 30 points, Wood Handbook, tableau 4-3) ; en longitudinal, le retrait total n'est que de 0,1 à 0,2 % pour la plupart des essences : négligeable (Wood Handbook, chapitre 4).",
    "mesures": "Humidité relative et température ambiantes, humidité du bois, accord, frottement des touches.",
    "competences": [
     "C-BOIS",
@@ -3566,7 +3848,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Wikipédia (en), Equilibrium moisture content",
@@ -3580,13 +3862,13 @@
    "systeme": "S-ENV",
    "enonce": "Chiffrer l'effet de la température sur l'accord (dilatations des cordes, du cadre, de la table) et en tirer des règles de conception.",
    "pourquoi": "Un piano dans une salle qui chauffe se désaccorde ; comprendre l'effet de la température aide à concevoir un cadre et des cordes qui se compensent.",
-   "etat_de_l_art": "Acier des cordes et fonte du cadre ont des dilatations voisines (de l'ordre de 11 à 12 x 10^-6 par kelvin) ; les cordes chauffent plus vite que le cadre (lumière, public), d'où des dérives rapides.",
+   "etat_de_l_art": "Acier des cordes et fonte du cadre ont des dilatations voisines : 11 à 13 x 10^-6 par kelvin pour l'acier (Wikipédia, Thermal expansion), 10,8 x 10^-6 pour la fonte grise (Engineering ToolBox) ; les cordes chauffent plus vite que le cadre (lumière, public), d'où des dérives rapides.",
    "pistes": [
     "Calcul de la dérive selon les températures de corde et de cadre",
     "Mesures en salle avec projecteurs",
     "Effet de matériaux de cadre à dilatation différente (Q-CAD-02)"
    ],
-   "calculs": "Si la corde chauffe de dT sans le cadre : dT_tension / T = - E alpha dT / sigma. Avec E = 200 GPa, alpha = 12 x 10^-6 /K, sigma = 1000 MPa : -0,24 % par kelvin, soit environ -0,12 % de fréquence, de l'ordre de -2 cents par kelvin, à vérifier.",
+   "calculs": "Si la corde chauffe de dT sans le cadre : dT_tension / T = - E alpha dT / sigma. Exemple calculé avec E = 207 GPa (ASTM A228), alpha = 12 x 10^-6 /K et sigma = 1 000 MPa : -0,25 % de tension par kelvin, soit -0,12 % de fréquence, environ -2,1 cents par kelvin. Si corde et cadre chauffent ensemble, l'effet se compense presque, les deux coefficients étant voisins.",
    "mesures": "Températures de corde et de cadre (thermocouples), accord dans le temps.",
    "competences": [
     "C-ACOU",
@@ -3603,6 +3885,14 @@
     {
      "titre": "Wikipédia (en), Piano wire",
      "url": "https://en.wikipedia.org/wiki/Piano_wire"
+    },
+    {
+     "titre": "Wikipédia (en), Thermal expansion",
+     "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+    },
+    {
+     "titre": "Engineering ToolBox, Linear thermal expansion coefficients of materials",
+     "url": "https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html"
     }
    ]
   },
@@ -3630,7 +3920,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Wikipédia (en), Equilibrium moisture content",
@@ -3662,7 +3952,7 @@
    "sources": [
     {
      "titre": "Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021",
-     "url": ""
+     "url": "https://research.fs.usda.gov/treesearch/62200"
     },
     {
      "titre": "Wikipédia (en), Equilibrium moisture content",

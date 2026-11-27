@@ -29,7 +29,7 @@ Mamou-Mani et coll. ont simulé l'effet de la charge sur les modes ; Conklin dis
 
 ## Calculs à faire
 
-Appui d'une corde sur le chevalet : F = T (sin alpha1 + sin alpha2), alpha angles de part et d'autre ; avec 1 degré de chaque côté et T = 750 N, environ 26 N par corde ; sur plus de 200 cordes, plusieurs kilonewtons au total, à vérifier.
+Appui d'une corde sur le chevalet : F = T (sin alpha1 + sin alpha2), alpha angles de part et d'autre. Exemple calculé, avec un angle supposé qu'il faut mesurer : 1 degré de chaque côté et T = 750 N donnent 26 N par corde ; 220 cordes à ce régime font environ 5,8 kN, soit de l'ordre de 600 kgf.
 
 ## Mesures à faire
 
@@ -49,6 +49,6 @@ Flèche de la table (règle et comparateur), angle des cordes au chevalet (jauge
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

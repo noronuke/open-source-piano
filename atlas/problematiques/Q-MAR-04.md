@@ -19,7 +19,7 @@ Le point de frappe (souvent vers 1/7 à 1/9 de la longueur parlante) et la masse
 
 ## Ce qu'on sait déjà
 
-Le choix du point de frappe pour éteindre le 7e ou le 9e harmonique est une règle ancienne ; Hall et Conklin montrent que l'effet est plus subtil (durée de contact, masse relative marteau/corde).
+Le choix du point de frappe pour éteindre le 7e ou le 9e harmonique est une règle ancienne ; Hall et Conklin montrent que l'effet est plus subtil (durée de contact, masse relative marteau/corde). Conklin rappelle que les livres donnent 1/7 à 1/9 de la longueur parlante, mais que sur les queues modernes ce rapport vaut un peu moins de 1/8 dans les basses, décroît jusque vers le La 4 puis plus vite, et se situe entre 1/12 et 1/17 pour le dernier marteau, placé pour le son le plus fort.
 
 ## Pistes pour commencer
 
@@ -45,9 +45,10 @@ Masse des marteaux, point de frappe réel, spectre de chaque note.
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part I: Piano hammers and tonal effects, JASA 99, 1996
 - Chaigne A., Askenfelt A., Numerical simulations of piano strings, JASA 95, 1994
 - [Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/)
+- [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAR-04** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAR-04** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

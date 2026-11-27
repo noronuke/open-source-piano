@@ -29,7 +29,7 @@ Quelques fabricants et prototypes ont utilisé des cadres en acier, en aluminium
 
 ## Calculs à faire
 
-Raideur spécifique E / rho : acier et aluminium de l'ordre de 25 MN.m/kg, fonte grise de l'ordre de 14 à 19 (E de 100 à 140 GPa, à vérifier) ; la fonte compense par la forme (sections épaisses moulées) et son amortissement. La différence se fait sur la forme, les assemblages et l'amortissement.
+Raideur spécifique E / rho : acier (200 GPa, 7 900 kg/m3) et alliage d'aluminium 6061 (68 GPa, 2 700 kg/m3) autour de 25 MN.m/kg (Wikipédia, Specific modulus) ; fonte grise de 9 à 21 MN.m/kg (E de 69 à 145 GPa selon la classe, Wikipédia, Gray iron ; densité des fontes de 6 800 à 7 800 kg/m3, Engineering ToolBox). La fonte compense par la forme (sections épaisses moulées) et son amortissement : la différence se fait sur la forme, les assemblages et l'amortissement.
 
 ## Mesures à faire
 
@@ -43,9 +43,12 @@ Flèche sous tension, stabilité d'accord, amortissement par impact.
 
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part II: Piano structure, JASA 100, 1996
 - [Wikipédia (en), Cast iron](https://en.wikipedia.org/wiki/Cast_iron)
+- [Wikipédia (en), Specific modulus](https://en.wikipedia.org/wiki/Specific_modulus)
+- [Wikipédia (en), Gray iron (classes ASTM A48, d'après Schweitzer 2003)](https://en.wikipedia.org/wiki/Gray_iron)
+- [Engineering ToolBox, Metals and alloys: densities](https://www.engineeringtoolbox.com/metal-alloys-densities-d_50.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

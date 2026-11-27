@@ -29,7 +29,7 @@ La force du feutre suit à peu près une loi de puissance F = K x u^p avec p de 
 
 ## Calculs à faire
 
-F = K u^p (u écrasement). Avec Stulov : F(t) = Q0 [u^p - (eps/tau) intégrale de u^p(s) exp((s-t)/tau) ds]. Ordres de grandeur : écrasement maximal de l'ordre du millimètre, force de pointe de quelques dizaines à quelques centaines de newtons, à vérifier.
+F = K u^p (u écrasement). Avec Stulov : F(t) = Q0 [u^p - (eps/tau) intégrale de u^p(s) exp((s-t)/tau) ds]. Échelles naturelles du choc (Hall) : temps m c / (2T), déplacement m c V / (2T), force 2 T V / c, avec m la masse du marteau, c la vitesse des ondes sur la corde, T la tension et V la vitesse du marteau ; en mezzo forte au médium, environ 1 ms, 1 mm et 10 N. Exemple calculé : corde de 726 N et 6,2 g/m (c = 343 m/s), V = 2 m/s, d'où 2 T V / c = 8,5 N : les forces de contact se comptent en dizaines de newtons.
 
 ## Mesures à faire
 
@@ -46,9 +46,10 @@ Force et écrasement pendant l'impact, sur marteaux neufs et usés ; profondeur 
 - Boutillon X., Model for piano hammers: Experimental determination and digital simulation, JASA 83, 1988
 - Giordano N., Winans J. P., Piano hammers and their force compression characteristics: does a power law make sense?, JASA 107, 2000
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part I: Piano hammers and tonal effects, JASA 99, 1996
+- [Hall D. E., The hammer and the string, dans Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/hall/hall.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAR-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAR-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

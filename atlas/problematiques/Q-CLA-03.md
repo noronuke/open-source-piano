@@ -19,7 +19,7 @@ Les plombs augmentent l'inertie : la touche résiste plus au jeu rapide qu'on ne
 
 ## Ce qu'on sait déjà
 
-Askenfelt et Jansson ont mesuré les mouvements de touche et de marteau : à forte dynamique, l'inertie domine l'effort au doigt. Des fabricants ont proposé des ressorts ou des aimants pour alléger le plomb ; les modèles multicorps (Hirschkorn, McPhee, Birkett) permettent de comparer les solutions.
+Askenfelt et Jansson ont mesuré les mouvements de touche et de marteau : à forte dynamique, l'inertie domine l'effort au doigt. Stanwood rappelle les ordres de grandeur d'Ortmann : l'effort minimal au doigt passe d'environ 80 g en pianissimo à 280 g en mezzo forte et 900 g et plus en fortissimo, et 70 à 80 % de l'effort sert à lancer le marteau. Les plombs compensent le marteau en statique, pas en dynamique (Conklin). Des fabricants ont proposé des ressorts ou des aimants pour alléger le plomb : un chevalet à ressort d'aide permet de retirer un ou deux plombs par touche (Igrec) ; les modèles multicorps (Hirschkorn, McPhee, Birkett) permettent de comparer les solutions.
 
 ## Pistes pour commencer
 
@@ -29,7 +29,7 @@ Askenfelt et Jansson ont mesuré les mouvements de touche et de marteau : à for
 
 ## Calculs à faire
 
-Inertie ramenée au doigt : I_eq = somme(m_i x (r_i / r_doigt)^2) (masses et bras ramenés au balancier, le marteau avec le carré du rapport de levier). Le marteau compte environ 25 à 36 fois sa masse si le rapport est de 5 à 6.
+Inertie ramenée au doigt : I_eq = somme(m_i x (r_i / r_doigt)^2) (masses et bras ramenés au balancier, le marteau avec le carré du rapport de levier). Le marteau compte environ 25 à 36 fois sa masse si le rapport est de 5 à 6 (Stanwood trouve un rapport moyen de 6,0 sur un piano mesuré).
 
 ## Mesures à faire
 
@@ -44,10 +44,12 @@ Force au doigt en fonction du temps pour des enfoncements rapides (capteur de fo
 
 - Askenfelt A., Jansson E. V., From touch to string vibrations. II: The motion of the key and hammer, JASA 90, 1991
 - Hirschkorn M., McPhee J., Birkett S., Dynamic modeling and experimental testing of a piano action mechanism, ASME J. Computational and Nonlinear Dynamics 1, 2006
-- Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990
+- [Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)](http://www.stanwoodpiano.com/june2014.pdf)
+- [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
+- [Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)](https://www.pianosinsideout.com/action.pdf)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-03** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-03** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

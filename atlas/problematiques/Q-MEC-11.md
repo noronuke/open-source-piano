@@ -19,7 +19,7 @@ Fabriquer un prototype prend des semaines ; un modèle validé permet d'en teste
 
 ## Ce qu'on sait déjà
 
-Hirschkorn, McPhee et Birkett ont publié un modèle multicorps complet d'une mécanique de queue validé par mesures ; Chabassier, Chaigne et Joly simulent corde, table et rayonnement. Aucun modèle libre complet de la mécanique n'est connu à ce jour (à vérifier).
+Hirschkorn, McPhee et Birkett ont publié un modèle multicorps complet d'une mécanique de queue validé par mesures ; Chabassier, Chaigne et Joly simulent corde, table et rayonnement. Nous n'avons pas trouvé de modèle libre complet de la mécanique, code compris (recherche du 27/11/2026) : signalez-en un dans les discussions.
 
 ## Pistes pour commencer
 
@@ -50,6 +50,6 @@ Trajectoires de la touche et du marteau, forces au doigt (Q-MES-01, Q-MES-02).
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-11** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-11** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

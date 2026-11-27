@@ -19,7 +19,7 @@ Le bois change de dimension avec l'humidité ; la table, le sommier, les garnitu
 
 ## Ce qu'on sait déjà
 
-Humidité d'équilibre du bois de l'ordre de 8 à 12 % selon le climat intérieur ; coefficients de retrait tabulés (Wood Handbook). La hauteur du piano monte avec l'humidité (table qui gonfle et pousse le chevalet).
+Humidité d'équilibre du bois de 7,7 % à 40 % d'humidité relative et de 12 % à 65 %, à 21 °C (Wood Handbook, tableau 4-2) ; coefficients de retrait tabulés (Wood Handbook, tableau 4-3). La hauteur du piano monte avec l'humidité (table qui gonfle et pousse le chevalet).
 
 ## Pistes pour commencer
 
@@ -29,7 +29,7 @@ Humidité d'équilibre du bois de l'ordre de 8 à 12 % selon le climat intérieu
 
 ## Calculs à faire
 
-Variation dimensionnelle = coefficient x variation d'humidité du bois ; tangentiel de l'ordre de 0,25 % par point, radial de 0,15 %, longitudinal négligeable (à vérifier).
+Variation dimensionnelle = coefficient x variation d'humidité du bois. Épicéa de Sitka : 0,25 % par point en tangentiel et 0,14 % en radial (retraits totaux de 7,5 % et 4,3 % répartis sur 30 points, Wood Handbook, tableau 4-3) ; en longitudinal, le retrait total n'est que de 0,1 à 0,2 % pour la plupart des essences : négligeable (Wood Handbook, chapitre 4).
 
 ## Mesures à faire
 
@@ -53,11 +53,11 @@ Humidité relative et température ambiantes, humidité du bois, accord, frottem
 
 ## Sources
 
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 - [Wikipédia (en), Equilibrium moisture content](https://en.wikipedia.org/wiki/Equilibrium_moisture_content)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-ENV-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-ENV-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

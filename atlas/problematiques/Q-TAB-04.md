@@ -19,7 +19,7 @@ Une table très mobile au chevalet prend vite l'énergie des cordes : son puissa
 
 ## Ce qu'on sait déjà
 
-Giordano a mesuré l'impédance d'une table ; Conklin et Chaigne et coll. relient impédance, décroissance et puissance. Les valeurs sont de l'ordre de 10^3 kg/s aux fréquences moyennes (à vérifier).
+Giordano a mesuré l'impédance d'une table ; Conklin et Chaigne et coll. relient impédance, décroissance et puissance. Sur un piano droit, Wogram mesure au chevalet une impédance d'entrée d'environ 1 000 kg/s vers 100 Hz, qui décroît jusqu'à environ 10 kg/s vers 10 kHz, d'environ 6 dB par octave au-dessus de 1 kHz.
 
 ## Pistes pour commencer
 
@@ -29,7 +29,7 @@ Giordano a mesuré l'impédance d'une table ; Conklin et Chaigne et coll. relien
 
 ## Calculs à faire
 
-Comparer l'impédance de la corde Z_c = racine(T mu) (de l'ordre de 1 à 5 kg/s) à celle de la table au chevalet Z_t (de l'ordre de 10^3 kg/s, à vérifier) : la part d'énergie transmise à chaque aller-retour est de l'ordre de 4 Z_c / Z_t (pour Z_t réelle) ; plus ce rapport est petit, plus le son dure et moins il est puissant.
+Comparer l'impédance de la corde Z_c = racine(T mu) à celle de la table au chevalet Z_t. Exemple calculé : corde de La 440 Hz de 726 N et 6,2 g/m, Z_c = 2,1 kg/s ; avec Z_t = 1 000 kg/s (Wogram, vers 100 Hz), la part d'énergie transmise à chaque aller-retour, 4 Z_c Z_t / (Z_c + Z_t)^2, vaut environ 4 Z_c / Z_t = 0,8 % (pour Z_t réelle). Plus ce rapport est petit, plus le son dure et moins il est puissant.
 
 ## Mesures à faire
 
@@ -49,9 +49,10 @@ Mobilité au chevalet (marteau d'impact et accéléromètre), décroissance des 
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part II: Piano structure, JASA 100, 1996
 - Chaigne A., Cotté B., Viggiano R., Dynamical properties of piano soundboards, JASA 133, 2013
 - Giordano N., Physics of the Piano, Oxford University Press, 2010
+- [Wogram K., The strings and the soundboard, dans Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/wogram/index.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-04** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-04** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

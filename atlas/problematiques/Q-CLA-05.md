@@ -19,7 +19,7 @@ Une grande partie des pianistes ont des mains trop petites pour certaines oeuvre
 
 ## Ce qu'on sait déjà
 
-Des claviers réduits (par exemple au format dit 7/8) sont fabriqués par quelques artisans et défendus par des associations de pianistes ; la largeur de l'octave passe d'environ 165 mm à environ 140 mm (à vérifier).
+Des claviers réduits sont fabriqués par quelques artisans et défendus par des associations de pianistes. L'octave d'un clavier moderne mesure 164 à 165 mm ; le format dit 7/8, mis au point dans les années 1970, la ramène à 140 mm, le format 15/16 à 152 mm, et il existe un format à 130 mm (Wikipédia, Musical keyboard).
 
 ## Pistes pour commencer
 
@@ -29,7 +29,7 @@ Des claviers réduits (par exemple au format dit 7/8) sont fabriqués par quelqu
 
 ## Calculs à faire
 
-Pas d'une touche blanche : largeur d'octave / 7 ; vérifier la géométrie des touches coudées si la mécanique garde son pas d'origine.
+Pas d'une touche blanche : largeur d'octave / 7, soit 165 / 7 = 23,6 mm sur un clavier standard et 140 / 7 = 20 mm au format 7/8 ; vérifier la géométrie des touches coudées si la mécanique garde son pas d'origine.
 
 ## Mesures à faire
 
@@ -42,10 +42,11 @@ Largeur d'octave, empans de pianistes volontaires, essais de jeu.
 
 ## Sources
 
-- PASK, Pianists for Alternatively Sized Keyboards (association de pianistes)
+- [PASK, Pianists for Alternatively Sized Keyboards (association de pianistes)](https://paskpiano.org/)
+- [Wikipédia (en), Musical keyboard](https://en.wikipedia.org/wiki/Musical_keyboard)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

@@ -29,7 +29,7 @@ Indice de rayonnement du bois : racine(E / rho^3) (Wegst, Bucur), utilisé pour 
 
 ## Calculs à faire
 
-Indice de rayonnement R = racine(E / rho^3) ; épicéa de l'ordre de 12 m4/(kg s), à vérifier. Raideur égale d'une plaque : E h^3 constant.
+Indice de rayonnement R = racine(E / rho^3), en m^4/(kg s). Exemple calculé pour l'épicéa de Sitka (Wood Handbook : E_L = 11,9 GPa, rho = 450 kg/m3) : R = 11,4. Raideur égale d'une plaque : E h^3 constant ; masse surfacique rho h.
 
 ## Mesures à faire
 
@@ -43,10 +43,10 @@ Module (vibration en flexion libre), densité et amortissement d'éprouvettes, p
 
 - Wegst U. G. K., Wood for sound, American Journal of Botany 93, 2006
 - Bucur V., Acoustics of Wood, 2e éd., Springer, 2006
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-06** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-06** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

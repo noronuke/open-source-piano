@@ -19,7 +19,7 @@ Une mécanique compte plusieurs pivots par note, soit quelques centaines au tota
 
 ## Ce qu'on sait déjà
 
-Le standard est l'axe en laiton nickelé dans une garniture de drap de laine. Un grand fabricant a essayé des garnitures en PTFE dans les années 1960 à 1980, puis les a abandonnées (bruits et variations liées au gonflement du bois autour, à vérifier). Les pivots flexibles (flexures) et roulements miniatures sont connus en mécanique de précision mais très peu essayés dans le piano.
+Le standard est l'axe en laiton nickelé ou en maillechort dans une garniture de drap de laine. Un grand fabricant a monté des garnitures en PTFE sur ses pianos à queue de 1962 à 1983 : le PTFE, rigide et insensible à l'humidité, était serré dans du bois qui, lui, gonfle et se rétracte ; les mécaniques devenaient trop dures ou trop libres selon la saison et cliquetaient, et les pianos concernés ont été regarnis de drap (Barron 2006). Des brevets décrivent aussi des garnitures en drap enduit de fluoropolymère (US 4 386 455). Les pivots flexibles (flexures) et roulements miniatures sont connus en mécanique de précision mais très peu essayés dans le piano.
 
 ## Pistes pour commencer
 
@@ -30,7 +30,7 @@ Le standard est l'axe en laiton nickelé dans une garniture de drap de laine. Un
 
 ## Calculs à faire
 
-Couple de frottement d'un palier : C = mu x N x r, r rayon de l'axe (de l'ordre de 0,65 mm). Le serrage dans le drap crée l'essentiel de N, pas le poids. Coefficient du PTFE de l'ordre de 0,05 à 0,1 contre 0,2 et plus pour le drap (à vérifier). Raideur d'une lame flexible : k = E b t^3 / (12 L) par lame en flexion simple.
+Couple de frottement d'un palier : C = mu x N x r, r rayon de l'axe (0,61 mm pour un axe de 0,048 pouce, brevets US 3 942 403 et US 4 386 455). Le serrage dans le drap crée l'essentiel de N, pas le poids. Coefficient de frottement du PTFE sur acier poli : 0,05 à 0,10 (Wikipédia, Polytetrafluoroethylene) ; celui du drap de laine n'est pas publié, à mesurer (Q-MAT-02). Raideur angulaire d'une lame flexible en flexion pure : k = E b t^3 / (12 L) par lame, en N.m par radian.
 
 ## Mesures à faire
 
@@ -56,9 +56,13 @@ Couple de frottement de chaque type de pivot (grammes au bout de la pièce), év
 - Igrec M., Pianos Inside Out, 2013
 - [Wikipédia (en), Polytetrafluoroethylene](https://en.wikipedia.org/wiki/Polytetrafluoroethylene)
 - [Wikipédia (en), Flexure bearing](https://en.wikipedia.org/wiki/Flexure_bearing)
+- Barron J., Piano: The Making of a Steinway Concert Grand, Holt, 2006, p. 160-161
+- [Wikipédia (en), Steinway & Sons (garnitures en PTFE de 1962 à 1983, d'après Barron 2006)](https://en.wikipedia.org/wiki/Steinway_%26_Sons)
+- [Pramberger J. J., Bushing for piano action, brevet US 3 942 403, 1976](https://patents.google.com/patent/US3942403A/en)
+- [Drasche W. G., Bearings for piano action mechanism employing bushing cloth and method of fabricating same, brevet US 4 386 455, 1983](https://patents.google.com/patent/US4386455A/en)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

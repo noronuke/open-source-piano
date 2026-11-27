@@ -29,7 +29,7 @@ Colle de peau ou d'os, réversible à la chaleur et à l'eau, utilisée traditio
 
 ## Calculs à faire
 
-Résistance en cisaillement des joints de bois : de l'ordre de 5 à 15 MPa selon la colle et l'essence (à vérifier).
+Un joint de structure doit être plus résistant que le bois (Wood Handbook, chapitre 10) : sa résistance en cisaillement est donc bornée par celle du bois parallèlement au fil, qui vaut à 12 % d'humidité 6,8 MPa (tilleul d'Amérique), 7,9 MPa (épicéa de Sitka), 13,9 MPa (hêtre d'Amérique) et 16,1 MPa (érable à sucre) (Wood Handbook, tableau 5-3a).
 
 ## Mesures à faire
 
@@ -44,10 +44,10 @@ Cisaillement de joints, démontage à la chaleur, vieillissement accéléré.
 ## Sources
 
 - [Wikipédia (en), Hide glue](https://en.wikipedia.org/wiki/Hide_glue)
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAT-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAT-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

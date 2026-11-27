@@ -29,7 +29,7 @@ Les feutres d'étouffoir sont en laine, en coin dans le médium et plats dans le
 
 ## Calculs à faire
 
-Décroissance exponentielle : amplitude A(t) = A0 x exp(-t / tau) ; temps pour 60 dB : T60 = 6,9 tau. Cible indicative : quelques dixièmes de seconde après relâchement, à vérifier.
+Décroissance exponentielle : amplitude A(t) = A0 x exp(-t / tau) ; temps pour 60 dB : T60 = ln(1000) x tau = 6,9 tau ; pour 40 dB, 4,6 tau. Repère mesuré : en staccato, l'étouffoir retombe environ 80 ms après le contact du marteau et arrête la corde après quelques rebonds (Askenfelt et Jansson) ; la durée d'étouffement à viser n'est pas publiée, elle est à fixer par la mesure et l'écoute.
 
 ## Mesures à faire
 
@@ -50,9 +50,10 @@ Signal de la corde (micro ou capteur) avant et après la retombée de l'étouffo
 
 - Lehtonen H.-M., Penttinen H., Rauhala J., Välimäki V., Analysis and modeling of piano sustain-pedal effects, JASA 122, 2007
 - Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993
+- [Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-06** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-06** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

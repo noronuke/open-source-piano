@@ -29,7 +29,7 @@ Cadres en fonte grise depuis le XIXe siècle. Les calculs des fabricants ne sont
 
 ## Calculs à faire
 
-Charge totale = somme des tensions de toutes les cordes (environ 220 à 240 cordes de 600 à 1000 N, soit 150 à 200 kN). Fonte grise : résistance à la traction de l'ordre de 150 à 300 MPa, fragile ; coefficient de sécurité élevé, à vérifier.
+Charge totale = somme des tensions de toutes les cordes : environ 210 kN (21 tonnes-force) pour un queue de concert de 274 cm, soit une tension moyenne d'environ 830 N (Conklin) ; plus de 20 tonnes pour un grand queue moderne (Wikipédia, Piano, d'après Fletcher et Rossing). Fonte grise : résistance à la traction de 152 MPa (classe 20) à 431 MPa (classe 60) selon la norme ASTM A48, matériau fragile, module E de 69 à 145 GPa (Wikipédia, Gray iron, d'après Schweitzer) ; le coefficient de sécurité est à justifier par le calcul et l'essai.
 
 ## Mesures à faire
 
@@ -46,9 +46,12 @@ Tensions calculées, déformations mesurées du cadre et du sommier lors de la m
 - Conklin H. A., Design and tone in the mechanoacoustic piano. Part II: Piano structure, JASA 100, 1996
 - Giordano N., Physics of the Piano, Oxford University Press, 2010
 - [Wikipédia (en), Cast iron](https://en.wikipedia.org/wiki/Cast_iron)
+- [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
+- [Wikipédia (en), Piano](https://en.wikipedia.org/wiki/Piano)
+- [Wikipédia (en), Gray iron (classes ASTM A48, d'après Schweitzer 2003)](https://en.wikipedia.org/wiki/Gray_iron)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

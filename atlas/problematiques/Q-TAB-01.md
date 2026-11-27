@@ -29,7 +29,7 @@ Modèles éléments finis de tables (Berthaut et coll., Mamou-Mani et coll., Cha
 
 ## Calculs à faire
 
-Plaque orthotrope : raideurs en flexion D1 = E_L h^3 / (12 (1 - nu_LR nu_RL)) dans le sens du fil et D2 = E_R h^3 / (12 (1 - nu_LR nu_RL)) en travers. Épicéa : E_L de 10 à 16 GPa, E_R de 0,6 à 1 GPa, rho de 380 à 470 kg/m3 (Wood Handbook, à vérifier). Premiers modes d'une table montée de l'ordre de 50 à 100 Hz, à vérifier.
+Plaque orthotrope : raideurs en flexion D1 = E_L h^3 / (12 (1 - nu_LR nu_RL)) dans le sens du fil et D2 = E_R h^3 / (12 (1 - nu_LR nu_RL)) en travers. Épicéas d'Amérique du Nord à 12 % d'humidité (Wood Handbook, tableaux 5-1, 5-2 et 5-3a) : module en flexion de 8,9 à 11,4 GPa (à majorer de 10 % pour avoir E_L), E_R / E_L de 0,078 (Sitka) à 0,128 (Engelmann), nu_LR = 0,37 et nu_RL = 0,04 (Sitka), densité de 390 à 470 kg/m3 (densité relative de 0,35 à 0,42). Exemple Sitka : E_L = 11,9 GPa et E_R = 0,93 GPa, environ 13 fois moins en travers (Wogram donne 20 pour 1). Premiers modes mesurés : 49 Hz pour une table de queue de concert sans cadre ni cordes, vers 60 Hz piano monté et accordé (Conklin) ; sur un droit, 115 Hz cordes tendues et 70 Hz sans cordes (Wogram).
 
 ## Mesures à faire
 
@@ -48,10 +48,12 @@ Fréquences et formes modales d'une table nue puis montée, propriétés du bois
 - Ege K., Boutillon X., Rébillat M., Vibroacoustics of the piano soundboard: (non)linearity and modal properties in the low- and mid-frequency ranges, JSV 332, 2013
 - Suzuki H., Vibration and sound radiation of a piano soundboard, JASA 80, 1986
 - [Wikipédia (en), Orthotropic material](https://en.wikipedia.org/wiki/Orthotropic_material)
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
+- [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
+- [Wogram K., The strings and the soundboard, dans Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/wogram/index.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

@@ -19,7 +19,7 @@ On ne peut pas comparer des cordes, des marteaux ou des tables sans les entendre
 
 ## Ce qu'on sait déjà
 
-Les laboratoires d'acoustique utilisent des monocordes et des bancs de cordes ; aucun banc ouvert reproduisant une octave de piano n'est connu (à vérifier). C'est le jalon 3 du projet.
+Les laboratoires d'acoustique utilisent des monocordes et des bancs de cordes. Nous n'avons pas trouvé de banc aux plans libres reproduisant une octave de piano (recherche du 27/11/2026) : signalez-en un dans les discussions. C'est le jalon 3 du projet.
 
 ## Pistes pour commencer
 
@@ -46,6 +46,6 @@ Spectres, décroissances, stabilité d'accord sur le banc.
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MES-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MES-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

@@ -29,7 +29,7 @@ Suzuki a mesuré le rayonnement d'une table ; Berthaut et Ege étudient les rég
 
 ## Calculs à faire
 
-Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D), D = E h^3 / 12 (1 - nu^2). Épicéa seul, 8 mm, sens du fil (E de l'ordre de 12 GPa) : fc de l'ordre de 1,5 kHz ; en travers du fil, plusieurs kilohertz pour la plaque nue, beaucoup moins une fois barrée, à vérifier.
+Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D), D = E h^3 / (12 (1 - nu^2)). Exemple calculé pour de l'épicéa de Sitka de 8 mm (Wood Handbook : E_L = 11,9 GPa, E_R = 0,93 GPa, rho = 450 kg/m3 ; c = 343 m/s) : fc = 1,6 kHz dans le sens du fil et 5,6 kHz en travers pour la plaque nue ; les barres, qui raidissent la table en travers du fil, abaissent cette seconde valeur.
 
 ## Mesures à faire
 
@@ -48,9 +48,10 @@ Puissance acoustique par note, directivité, en salle sourde ou par intensimétr
 - Ege K., Boutillon X., Rébillat M., Vibroacoustics of the piano soundboard: (non)linearity and modal properties in the low- and mid-frequency ranges, JSV 332, 2013
 - Chabassier J., Chaigne A., Joly P., Modeling and simulation of a grand piano, JASA 134, 2013
 - Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

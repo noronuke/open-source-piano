@@ -29,7 +29,7 @@ Attrape en bois garnie de feutre et de cuir ; réglage de l'angle et de la dista
 
 ## Calculs à faire
 
-Énergie à dissiper : E = 1/2 m v^2, avec m de 5 à 10 g et v de retour de 1 à 3 m/s, soit quelques millijoules.
+Énergie à dissiper : E = 1/2 m v^2 ; avec m de 5 à 10 g et v de retour de 1 à 3 m/s, de 2,5 mJ (0,5 x 0,005 x 1^2) à 45 mJ (0,5 x 0,010 x 3^2). m est la masse ramenée au point de frappe (tête et part du manche), à mesurer.
 
 ## Mesures à faire
 
@@ -49,6 +49,6 @@ Hauteur de saisie, rebond (vidéo rapide), dispersion sur 88 notes.
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-07** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-07** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

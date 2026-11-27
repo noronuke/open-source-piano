@@ -29,7 +29,7 @@ Sommiers lamellés croisés (plis à 45 et 90 degrés) en érable ou hêtre ; ex
 
 ## Calculs à faire
 
-Pression de collage nécessaire de l'ordre de 0,7 à 1 MPa pour les bois durs (à vérifier) ; sur 1 m x 0,2 m, environ 15 à 20 tonnes de serrage : la presse à vide ne suffit pas, il faut des serre-joints ou une presse.
+Pression de serrage au collage : environ 0,7 MPa pour les bois légers, jusqu'à 1,7 MPa pour les plus denses (Wood Handbook, chapitre 10). Sur 1 m x 0,2 m, cela fait de 140 à 340 kN, soit 14 à 35 tonnes-force. Une presse à vide plafonne à la pression atmosphérique (0,1 MPa), sept à dix-sept fois trop peu : il faut des serre-joints ou une presse.
 
 ## Mesures à faire
 
@@ -43,11 +43,11 @@ Couple de chevilles, résistance au cisaillement des plans de colle.
 
 ## Sources
 
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 - Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-03** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-03** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

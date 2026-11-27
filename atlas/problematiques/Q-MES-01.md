@@ -29,7 +29,7 @@ Méthode manuelle aux poids calibrés (Stanwood) ; quelques bancs motorisés exi
 
 ## Calculs à faire
 
-Étalonnage de la cellule de force, incertitude (de l'ordre de 0,5 g visé, à vérifier).
+Étalonnage de la cellule de force et incertitude : les techniciens visent des écarts entre notes voisines dans plus ou moins 2 g (Igrec), et un pianiste sent 0,5 g de différence de masse de marteau (Stanwood) ; le banc doit donc mesurer nettement mieux que le gramme, par exemple à 0,5 g près (objectif proposé par le projet).
 
 ## Mesures à faire
 
@@ -42,11 +42,12 @@ Courbes force-course de touches et de notes complètes.
 
 ## Sources
 
-- Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990
+- [Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)](http://www.stanwoodpiano.com/june2014.pdf)
 - Askenfelt A., Jansson E. V., From touch to string vibrations. II: The motion of the key and hammer, JASA 90, 1991
+- [Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)](https://www.pianosinsideout.com/action.pdf)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MES-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MES-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

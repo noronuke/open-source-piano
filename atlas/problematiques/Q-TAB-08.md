@@ -29,7 +29,7 @@ Deux méthodes classiques : barres cintrées (le bombé vient des barres) ou col
 
 ## Calculs à faire
 
-Flèche d'une table bombée sur un rayon R et une corde c : f = c^2 / (8 R). Avec un rayon de l'ordre de 15 à 25 m sur 1 m, la flèche est de quelques millimètres, à vérifier.
+Flèche d'une table bombée sur un rayon R et une corde c : f = c^2 / (8 R), approximation des petites flèches. Exemple calculé : R = 20 m sur c = 1 m donne f = 6,3 mm ; R = 10 m donne 12,5 mm. Les rayons réels ne sont pas publiés de façon sûre : à mesurer à la règle et aux cales sur des tables neuves et anciennes (Q-TAB-02).
 
 ## Mesures à faire
 
@@ -42,11 +42,11 @@ Bombé avant et après collage, humidité, modes de la table finie (Q-MES-03).
 
 ## Sources
 
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 - Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-08** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-08** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

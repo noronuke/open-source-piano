@@ -19,7 +19,7 @@ Le frottement des touches s'ajoute au poids ressenti et varie avec l'humidité ;
 
 ## Ce qu'on sait déjà
 
-Les garnitures de mortaise sont en drap de laine ; le réglage se fait au pinçage ou au gonflage (vapeur) des garnitures, et par pointes de guide ovales qu'on tourne. Le frottement total d'une touche montée se situe autour de 10 à 15 g au doigt selon les ateliers (à vérifier).
+Les garnitures de mortaise sont en drap de laine ; le réglage se fait au pinçage ou au gonflage (vapeur) des garnitures, et par pointes de guide ovales qu'on tourne. Les pointes ne sont pas des paliers : elles guident la touche, qui bascule sur le balancier, et le frottement des garnitures sur les pointes s'ajoute directement à l'effort du pianiste (brevet US 7 638 696). Le frottement total d'une note montée (touche et mécanique), moitié de l'écart entre enfoncement et remontée, vaut 12 g dans l'exemple d'Igrec.
 
 ## Pistes pour commencer
 
@@ -29,7 +29,7 @@ Les garnitures de mortaise sont en drap de laine ; le réglage se fait au pinça
 
 ## Calculs à faire
 
-Couple de frottement à la pointe de balancier : C = mu x N x r (mu coefficient, N effort normal, r rayon de la pointe) ; ramené au doigt : F = C / bras avant. Avec mu de 0,2 à 0,4 pour drap sur acier (à vérifier), N de l'ordre de 1 à 2 N, r de 2 mm et un bras de 0,25 m, F reste sous 1 g : l'essentiel du frottement vient donc d'ailleurs (guide, pilote, mécanique), à mesurer.
+Ramener chaque frottement au doigt par le travail : F_doigt x course au doigt = somme des (force de frottement x glissement) à chaque contact. À la pointe de guide, la garniture glisse sur presque toute la course de la touche : son frottement (2 mu N, N serrage de chaque côté) passe presque entier au doigt. À la pointe de balancier, la garniture est presque sur l'axe de basculement : pour une garniture à 15 mm au-dessus de cet axe et une touche de 250 mm de bras avant enfoncée de 10 mm, elle glisse d'environ 15 x 10 / 250 = 0,6 mm, et son frottement ne compte au doigt que pour 0,6 / 10 = 6 %. Le coefficient mu du drap sur une pointe nickelée n'est pas publié : à mesurer (Q-MAT-02).
 
 ## Mesures à faire
 
@@ -47,9 +47,11 @@ Frottement de la touche seule (sans mécanique) et montée ; jeu latéral au gui
 
 - Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993
 - Igrec M., Pianos Inside Out, 2013
+- [Clark B., Reduced friction piano action pins, brevet US 7 638 696, 2009](https://patents.google.com/patent/US7638696B2/en)
+- [Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)](https://www.pianosinsideout.com/action.pdf)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

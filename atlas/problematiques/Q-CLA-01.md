@@ -30,7 +30,7 @@ Les techniciens mesurent poids d'enfoncement (downweight) et de remontée (upwei
 
 ## Calculs à faire
 
-Équilibre statique autour du balancier : poids au doigt = (somme des moments des masses de la touche, du chevalet et du marteau ramenés au balancier, moins ceux des plombs) / bras de levier avant. Frottement F = (DW - UW) / 2 ; équilibre B = (DW + UW) / 2. Ordres de grandeur : DW de l'ordre de 50 g, UW de l'ordre de 25 g, F de l'ordre de 12 g, à vérifier.
+Équilibre statique autour du balancier : poids au doigt = (somme des moments des masses de la touche, du chevalet et du marteau ramenés au balancier, moins ceux des plombs) / bras de levier avant. Frottement F = (DW - UW) / 2 ; équilibre B = (DW + UW) / 2. Exemple d'Igrec : B = 36 g et F = 12 g donnent DW = 48 g et UW = 24 g. Sensibilité : avec un rapport de levier de 6, retirer 1 g au marteau retire 6 g à DW, à UW et à B à la fois (Igrec).
 
 ## Mesures à faire
 
@@ -46,12 +46,14 @@ Poids d'enfoncement et de remontée de chaque touche, masse des marteaux, rappor
 
 ## Sources
 
-- Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990
+- [Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)](http://www.stanwoodpiano.com/june2014.pdf)
 - Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993
 - Igrec M., Pianos Inside Out, 2013
+- [Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)](https://www.pianosinsideout.com/action.pdf)
+- [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

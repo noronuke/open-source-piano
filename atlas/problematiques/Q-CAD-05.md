@@ -29,7 +29,7 @@ Voir DANGERS.md du dépôt. Les ruptures de cadre sont rares mais graves ; la ru
 
 ## Calculs à faire
 
-Énergie élastique d'une corde : E = T^2 L / (2 E_acier A). Exemple : T = 750 N, L = 1 m, A = 0,785 mm2, E = 200 GPa donne environ 1,8 J par corde, plusieurs centaines de joules au total, à vérifier.
+Énergie élastique d'une corde : E = T^2 L / (2 E_acier A). Exemple calculé : T = 750 N, L = 1 m, A = 0,785 mm2 (fil de 1 mm), E_acier = 207 GPa (ASTM A228) donnent 1,7 J. Pour tout le plan de cordes, faire la somme corde par corde (Q-COR-09) : avec quelque 230 cordes stockant chacune de l'ordre du joule, le total se compte en centaines de joules.
 
 ## Mesures à faire
 
@@ -49,6 +49,6 @@ Allongement et tension en montée, contrôles visuels du cadre.
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CAD-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

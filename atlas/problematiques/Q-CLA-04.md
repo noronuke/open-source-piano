@@ -29,7 +29,7 @@ Les touches sont traditionnellement en épicéa, tilleul ou pin, essences légè
 
 ## Calculs à faire
 
-Flèche d'une poutre en appui (balancier) chargée au bout : f = F L^3 / (3 E I), I = b h^3 / 12. Exemple indicatif : F = 1 N, L = 0,25 m, E = 10 GPa, b = 22 mm, h = 25 mm donne une flèche de l'ordre de 0,02 mm, à vérifier.
+Approximation de la touche en console encastrée au balancier, chargée au bout : f = F L^3 / (3 E I), avec I = b h^3 / 12. Exemple calculé : F = 1 N, L = 0,25 m, E = 10 GPa, b = 22 mm, h = 25 mm donnent I = 2,9 x 10^-8 m^4 et f = 0,018 mm. En jeu fort, l'effort au doigt peut atteindre l'équivalent de plusieurs kilogrammes (Conklin) : à 30 N, la flèche passe à environ 0,55 mm, soit plus de 5 % d'un enfoncement de 10 mm. La flèche varie comme L^3 / h^3 : une touche deux fois plus longue à section égale fléchit huit fois plus.
 
 ## Mesures à faire
 
@@ -41,11 +41,12 @@ Flèche sous charge connue, masse et position du centre de gravité de chaque to
 
 ## Sources
 
-- Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021
+- [Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, FPL-GTR-282, 2021](https://research.fs.usda.gov/treesearch/62200)
 - Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993
+- [Conklin H. A., Piano design factors: their influence on tone and acoustical performance, dans Askenfelt A. (dir.), Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/conklin/conklin.html)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-04** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-CLA-04** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

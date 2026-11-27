@@ -29,7 +29,7 @@ Les fabricants industriels utilisent machines spéciales et gabarits non publié
 
 ## Calculs à faire
 
-Temps de cycle et coût par pièce ; précision atteignable selon la machine (de l'ordre de 0,05 mm pour une fraiseuse d'atelier, à vérifier).
+Temps de cycle et coût par pièce ; précision réelle de la machine à mesurer sur des pièces témoins (aucune valeur générale sourcée), à comparer aux tolérances issues de la chaîne de cotes (Q-MEC-10).
 
 ## Mesures à faire
 
@@ -43,6 +43,6 @@ Dimensions réelles des pièces usinées, dispersion, temps.
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAT-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MAT-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

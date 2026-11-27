@@ -29,7 +29,7 @@ La raideur de la corde rend ses partiels plus aigus que les harmoniques exacts (
 
 ## Calculs à faire
 
-Fréquence : f1 = (1 / 2L) racine(T / mu), mu = rho pi d^2 / 4. Inharmonicité : fn = n f1 racine(1 + B n^2), B = pi^3 E d^4 / (64 T L^2). Contrainte : sigma = 4T / (pi d^2). Exemple La 440 Hz : L de l'ordre de 0,39 m, d = 1 mm, rho = 7850 kg/m3 donne T de l'ordre de 750 N, à vérifier.
+Fréquence : f1 = (1 / 2L) racine(T / mu), mu = rho pi d^2 / 4. Inharmonicité : fn = n f1 racine(1 + B n^2), B = pi^3 E d^4 / (64 T L^2). Contrainte : sigma = 4T / (pi d^2). Exemple calculé pour un La 440 Hz, avec des cotes indicatives : L = 0,39 m, d = 1 mm et rho = 7850 kg/m3 (norme ASTM A228) donnent mu = 6,2 g/m, T = 4 L^2 f^2 mu = 726 N et sigma = 924 MPa, soit 32 à 35 % de la rupture d'un fil de 2 620 à 2 930 MPa (Wikipédia, Piano wire) ; avec E = 207 GPa, B = 9 x 10^-4.
 
 ## Mesures à faire
 
@@ -51,6 +51,6 @@ Longueurs parlantes, diamètres et fréquences d'un piano de référence ; B mes
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-COR-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-COR-01** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)

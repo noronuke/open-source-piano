@@ -19,7 +19,7 @@ Le rapport de levier décide de la vitesse du marteau pour une vitesse de touche
 
 ## Ce qu'on sait déjà
 
-Sur les mécaniques courantes, le marteau parcourt de l'ordre de 45 à 48 mm pour 10 mm d'enfoncement, soit un rapport global proche de 5 (à vérifier). Pfeiffer a analysé la relation touche-chevalet ; Stanwood et d'autres ont mesuré l'effet du déplacement du pilote. Les modèles multicorps de Waterloo (Hirschkorn, McPhee, Birkett) reproduisent la cinématique complète. Un modèle paramétrique d'une note de piano droit existe dans le projet ; il sera publié quand ses cotes reposeront sur des mesures libres (voir mecanique/).
+Sur un queue, la distance au repos entre marteau et corde se règle vers 45 à 47 mm (Askenfelt et Jansson) ; Igrec la donne normalisée entre 45 et 48 mm, pour un enfoncement de 9,5 à 11 mm. Le marteau parcourt donc environ cinq fois la course de la touche dans le même temps, et va environ cinq fois plus vite qu'elle (Askenfelt et Jansson). Pfeiffer a analysé la relation touche-chevalet ; Stanwood relie rapport de levier, poids de frappe et équilibre de la touche par son équation d'équilibre. Les modèles multicorps de Waterloo (Hirschkorn, McPhee, Birkett) reproduisent la cinématique complète. Un modèle paramétrique d'une note de piano droit existe dans le projet ; il sera publié quand ses cotes reposeront sur des mesures libres (voir mecanique/).
 
 ## Pistes pour commencer
 
@@ -29,7 +29,7 @@ Sur les mécaniques courantes, le marteau parcourt de l'ordre de 45 à 48 mm pou
 
 ## Calculs à faire
 
-Rapport global R = (course du marteau) / (enfoncement), par exemple 48 mm / 10 mm = 4,8 en droit et queue courants, à vérifier. Rapport instantané = produit des rapports de chaque levier (bras de sortie / bras d'entrée) ; vitesse du marteau = R x vitesse de la touche.
+Rapport global R = (course du marteau) / (enfoncement) : de 45 / 11 = 4,1 à 48 / 9,5 = 5,1 avec les plages ci-dessus. Rapport instantané = produit des rapports de chaque levier (bras de sortie / bras d'entrée) ; vitesse du marteau = R x vitesse de la touche. Igrec mesure le rapport de levier comme la montée du marteau pour 6 mm d'enfoncement et le classe de 5:1 (bas) à 7:1 (haut).
 
 ## Mesures à faire
 
@@ -46,10 +46,12 @@ Position du marteau en fonction de l'enfoncement (capteur optique ou vidéo), po
 
 - Pfeiffer W., The Piano Key and Whippen: an analysis of their relationships in direct-blow actions, 1965 (trad. anglaise)
 - Hirschkorn M., McPhee J., Birkett S., Dynamic modeling and experimental testing of a piano action mechanism, ASME J. Computational and Nonlinear Dynamics 1, 2006
-- Stanwood D., articles sur la métrologie du poids de touche, Piano Technicians Journal, années 1990
+- [Stanwood D., Down Weight versus Equation Piano Key Balancing: Shifting the Paradigm, 2014 (renvoie à l'équation d'équilibre publiée dans le Piano Technicians Journal, février 2000)](http://www.stanwoodpiano.com/june2014.pdf)
+- [Askenfelt A., Jansson E. V., From touch to string vibrations, dans Five Lectures on the Acoustics of the Piano, KTH, 1990](https://www.speech.kth.se/music/5_lectures/askenflt/askenflt.html)
+- [Igrec M., Pianos Inside Out, 2013, chapitre 9 « Touch, Geometry, and Playability » (pages publiées par l'auteur)](https://www.pianosinsideout.com/action.pdf)
 
 ## Pour s'y mettre
 
-Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-MEC-02** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Une valeur marquée « à relever » ou « à mesurer » attend une mesure : c'est une bonne première contribution.
 
 [Retour à l'atlas](../README.md)
