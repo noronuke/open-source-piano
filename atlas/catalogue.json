@@ -1572,7 +1572,7 @@
    "systeme": "S-MEC",
    "enonce": "Comment choisir les longueurs de levier et les points de contact pour obtenir le bon rapport touche-marteau, une force régulière sur toute la course et un réglage facile ?",
    "pourquoi": "Le rapport de levier décide de la vitesse du marteau pour une vitesse de touche donnée, donc de la puissance, du poids ressenti et du contrôle. Il varie au cours de la course, et la position du pilote ou de la noix change tout.",
-   "etat_de_l_art": "Les mécaniques modernes de piano à queue ont un rapport global de l'ordre de 5 à 6 (à vérifier). Pfeiffer a analysé la relation touche-chevalet ; Stanwood et d'autres ont mesuré l'effet du déplacement du pilote. Les modèles multicorps de Waterloo reproduisent la cinématique complète.",
+   "etat_de_l_art": "Sur les mécaniques courantes, le marteau parcourt de l'ordre de 45 à 48 mm pour 10 mm d'enfoncement, soit un rapport global proche de 5 (à vérifier). Pfeiffer a analysé la relation touche-chevalet ; Stanwood et d'autres ont mesuré l'effet du déplacement du pilote. Les modèles multicorps de Waterloo (Hirschkorn, McPhee, Birkett) reproduisent la cinématique complète. Un modèle paramétrique d'une note de piano droit existe dans le projet ; il sera publié quand ses cotes reposeront sur des mesures libres (voir mecanique/).",
    "pistes": [
     "Modèle géométrique paramétrique de la chaîne touche-chevalet-noix-marteau (CadQuery ou FreeCAD)",
     "Courbe du rapport instantané sur toute la course, et sensibilité à chaque cote",
@@ -1587,7 +1587,7 @@
     "C-REG"
    ],
    "difficulte": 3,
-   "statut": "ouvert",
+   "statut": "en cours",
    "sources": [
     {
      "titre": "Pfeiffer W., The Piano Key and Whippen: an analysis of their relationships in direct-blow actions, 1965 (trad. anglaise)",
@@ -2431,7 +2431,7 @@
     "Mesures en champ proche et lointain",
     "Rôle du meuble et du couvercle (Q-MEU-03)"
    ],
-   "calculs": "Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D) ; pour l'épicéa et 8 mm d'épaisseur, de l'ordre de quelques kilohertz dans le sens du fil, à vérifier.",
+   "calculs": "Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D), D = E h^3 / 12 (1 - nu^2). Épicéa seul, 8 mm, sens du fil (E de l'ordre de 12 GPa) : fc de l'ordre de 1,5 kHz ; en travers du fil, plusieurs kilohertz pour la plaque nue, beaucoup moins une fois barrée, à vérifier.",
    "mesures": "Puissance acoustique par note, directivité, en salle sourde ou par intensimétrie.",
    "competences": [
     "C-ACOU",
@@ -2508,7 +2508,7 @@
     "Choisir l'humidité d'assemblage selon le climat de destination",
     "Collages et barres qui limitent la compression"
    ],
-   "calculs": "Retrait tangentiel de l'ordre de 0,25 % par point d'humidité du bois (Wood Handbook, à vérifier) ; sur 1 m de table, 1 % d'humidité du bois en plus donne environ 2 mm de gonflement empêché par les barres.",
+   "calculs": "Retrait radial (table débitée sur quartier) de l'ordre de 0,15 % et tangentiel de 0,25 % par point d'humidité du bois (Wood Handbook, à vérifier) ; sur 1 m de table en travers du fil, 1 point d'humidité du bois en plus donne de l'ordre de 1,5 mm de gonflement, empêché par les barres, d'où la compression.",
    "mesures": "Humidité du bois, largeur des fentes, flèche de la table au fil des saisons.",
    "competences": [
     "C-BOIS",
@@ -2580,7 +2580,7 @@
     "Structure mixte bois lamellé et tirants d'acier",
     "Comparer par éléments finis raideur, masse, coût, amortissement"
    ],
-   "calculs": "Raideur à masse égale : E / rho voisin pour acier, aluminium et fonte (de l'ordre de 25 MN.m/kg) ; la différence se fait sur la forme, les assemblages et l'amortissement.",
+   "calculs": "Raideur spécifique E / rho : acier et aluminium de l'ordre de 25 MN.m/kg, fonte grise de l'ordre de 14 à 19 (E de 100 à 140 GPa, à vérifier) ; la fonte compense par la forme (sections épaisses moulées) et son amortissement. La différence se fait sur la forme, les assemblages et l'amortissement.",
    "mesures": "Flèche sous tension, stabilité d'accord, amortissement par impact.",
    "competences": [
     "C-RDM",
@@ -3088,7 +3088,7 @@
    "systeme": "S-MES",
    "enonce": "Écrire un protocole de réglage chiffré, vérifiable, et l'outillage libre qui va avec, pour que chaque instrument du projet se règle de la même façon.",
    "pourquoi": "Un protocole de réglage chiffré permet à n'importe quel technicien de régler un instrument du projet de la même façon, et de dire si une modification améliore ou non.",
-   "etat_de_l_art": "Les manuels de réglage existent (Reblitz, documents des fabricants), avec des cotes propres à chaque marque. Le projet doit écrire les siennes, libres.",
+   "etat_de_l_art": "Les manuels de réglage existent (Reblitz, documents des fabricants), avec des cotes propres à chaque marque. Le projet doit écrire les siennes, libres. Le dépôt a commencé : docs/mesurer.md (façon de mesurer) et mesures/campagne.md (cotes à relever en premier).",
    "pistes": [
     "Liste ordonnée des réglages avec cote cible et tolérance",
     "Fiches de réglage remplissables",
@@ -3102,7 +3102,7 @@
     "C-METRO"
    ],
    "difficulte": 1,
-   "statut": "ouvert",
+   "statut": "en cours",
    "sources": [
     {
      "titre": "Reblitz A., Piano Servicing, Tuning, and Rebuilding, 2e éd., Vestal Press, 1993",

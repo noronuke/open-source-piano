@@ -1,0 +1,56 @@
+<!-- Fichier généré par atlas/generer.py depuis atlas/catalogue.json : ne pas modifier à la main. -->
+
+# Q-TAB-05 · Rayonnement acoustique de la table
+
+| | |
+|---|---|
+| Système | [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md) |
+| Difficulté | ●●●●● 5 (recherche) |
+| Statut | ouvert |
+| Compétences | Acoustique musicale, Calcul par éléments finis, Calcul scientifique et programmation |
+
+## La question
+
+Comment la taille, les conditions aux limites et la structure de la table déterminent la puissance et la directivité du son, en particulier dans les graves ?
+
+## Pourquoi ça compte
+
+Le son entendu vient du rayonnement de la table. Comprendre comment sa taille et sa structure rayonnent permet de concevoir des pianos plus petits qui sonnent bien dans les graves.
+
+## Ce qu'on sait déjà
+
+Suzuki a mesuré le rayonnement d'une table ; Berthaut et Ege étudient les régimes modal et diffus ; Chabassier et coll. simulent le piano complet jusqu'au son rayonné. En dessous de la fréquence de coïncidence, la table rayonne peu efficacement.
+
+## Pistes pour commencer
+
+- Calcul du rayonnement (éléments finis + éléments de frontière) à partir du modèle de Q-TAB-01
+- Mesures en champ proche et lointain
+- Rôle du meuble et du couvercle (Q-MEU-03)
+
+## Calculs à faire
+
+Fréquence de coïncidence d'une plaque : fc = (c^2 / 2 pi) racine(rho h / D), D = E h^3 / 12 (1 - nu^2). Épicéa seul, 8 mm, sens du fil (E de l'ordre de 12 GPa) : fc de l'ordre de 1,5 kHz ; en travers du fil, plusieurs kilohertz pour la plaque nue, beaucoup moins une fois barrée, à vérifier.
+
+## Mesures à faire
+
+Puissance acoustique par note, directivité, en salle sourde ou par intensimétrie.
+
+## Pièces concernées
+
+- P-TAB-TABLE : Table d'harmonie (Soundboard), voir [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md)
+- P-TAB-FILET : Filet (contour) de table (Soundboard liner (inner rim)), voir [Table d'harmonie, barres et chevalets](../systemes/S-TAB.md)
+- P-CAD-CEINTURE : Ceinture (piano à queue) (Rim), voir [Cadre et structure](../systemes/S-CAD.md)
+- P-MAT-FINITIONS : Vernis et finitions (Finishes), voir [Matériaux et procédés](../systemes/S-MAT.md)
+
+## Sources
+
+- Suzuki H., Vibration and sound radiation of a piano soundboard, JASA 80, 1986
+- Ege K., Boutillon X., Rébillat M., Vibroacoustics of the piano soundboard: (non)linearity and modal properties in the low- and mid-frequency ranges, JSV 332, 2013
+- Chabassier J., Chaigne A., Joly P., Modeling and simulation of a grand piano, JASA 134, 2013
+- Berthaut J., Ichchou M. N., Jézéquel L., Piano soundboard: structural behavior, numerical and experimental study in the modal range, Applied Acoustics 64, 2003
+
+## Pour s'y mettre
+
+Ouvrez une [discussion](https://github.com/noronuke/open-source-piano/discussions) en citant **Q-TAB-05** dans le titre : dites ce que vous allez essayer, puis partagez vos calculs et vos mesures. Un chiffre marqué « à vérifier » attend une source ou une mesure : c'est une bonne première contribution.
+
+[Retour à l'atlas](../README.md)

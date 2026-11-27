@@ -12,7 +12,7 @@ SPDX-License-Identifier = "CERN-OHL-S-2.0"
 
 # Les textes, les images, le glossaire et les fichiers de fonctionnement du dépôt.
 [[annotations]]
-path = ["**.md", "**.jpg", "**.jpeg", "**.png", "**.webp", "**.svg", "glossaire/**", ".github/**", ".gitattributes", ".gitignore"]
+path = ["**.md", "**.jpg", "**.jpeg", "**.png", "**.webp", "**.svg", "glossaire/**", "atlas/catalogue.json", ".github/**", ".gitattributes", ".gitignore"]
 SPDX-FileCopyrightText = "2026 Open Source Piano contributors"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
