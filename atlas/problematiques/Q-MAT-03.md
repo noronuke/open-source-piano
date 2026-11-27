@@ -35,6 +35,13 @@ Fluage : déformation en fonction du temps sous contrainte constante ; garder le
 
 Dimensions après impression, dérive dimensionnelle et frottement des axes après semaines sous charge.
 
+## Pièces concernées
+
+- P-MEC-BASCULE-D : Chevalet (bascule) de droit (Upright wippen), voir [Mécanique](../systemes/S-MEC.md)
+- P-MEC-FOURCHE : Fourche (Flange), voir [Mécanique](../systemes/S-MEC.md)
+- P-MES-CALIBRES : Règles et calibres de réglage (Regulating gauges), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
+- P-MES-BANC-MEC : Gabarit de mécanique (banc d'une note) (Action model (one-note jig)), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
+
 ## Sources
 
 - [Wikipédia (en), Creep (deformation)](https://en.wikipedia.org/wiki/Creep_(deformation))

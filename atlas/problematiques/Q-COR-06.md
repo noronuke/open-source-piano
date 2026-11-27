@@ -38,6 +38,7 @@ Enveloppes de décroissance avec unissons justes et légèrement désaccordés.
 ## Pièces concernées
 
 - P-COR-LISSE : Corde lisse (Plain string), voir [Cordes et accord](../systemes/S-COR.md)
+- P-MES-COINS : Coins et sourdines d'accord (Tuning mutes), voir [Mesure, réglage et outillage](../systemes/S-MES.md)
 
 ## Sources
 

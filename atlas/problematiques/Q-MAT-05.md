@@ -37,7 +37,9 @@ Dimensions réelles des pièces usinées, dispersion, temps.
 
 ## Pièces concernées
 
+- P-CLA-TOUCHE : Touche (Key), voir [Clavier](../systemes/S-CLA.md)
 - P-CLA-CHASSIS : Châssis de clavier (Key frame), voir [Clavier](../systemes/S-CLA.md)
+- P-MEC-BASCULE-Q : Chevalet à répétition double (Grand repetition wippen), voir [Mécanique](../systemes/S-MEC.md)
 
 ## Pour s'y mettre
 

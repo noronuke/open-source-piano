@@ -76,7 +76,8 @@
     "Q-CLA-03",
     "Q-CLA-04",
     "Q-ENV-01",
-    "Q-CLA-05"
+    "Q-CLA-05",
+    "Q-MAT-05"
    ]
   },
   {
@@ -245,7 +246,8 @@
     "Q-MEC-02",
     "Q-MEC-05",
     "Q-MEC-10",
-    "Q-MEC-12"
+    "Q-MEC-12",
+    "Q-MAT-03"
    ]
   },
   {
@@ -312,7 +314,8 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-MEC-01",
-    "Q-ENV-01"
+    "Q-ENV-01",
+    "Q-MAT-03"
    ]
   },
   {
@@ -532,7 +535,8 @@
     "Q-MEC-02",
     "Q-MEC-04",
     "Q-MEC-10",
-    "Q-MEC-11"
+    "Q-MEC-11",
+    "Q-MAT-05"
    ]
   },
   {
@@ -1164,7 +1168,9 @@
    "fonction": "Porte la partition.",
    "materiaux_actuels": "Bois.",
    "ordres_de_grandeur": "",
-   "problematiques": []
+   "problematiques": [
+    "Q-MEC-08"
+   ]
   },
   {
    "id": "P-MEU-SOLE",
@@ -1374,7 +1380,9 @@
    "fonction": "Font taire les cordes voisines pendant l'accord.",
    "materiaux_actuels": "Caoutchouc, feutre.",
    "ordres_de_grandeur": "",
-   "problematiques": []
+   "problematiques": [
+    "Q-COR-06"
+   ]
   },
   {
    "id": "P-MES-POIDS",
@@ -1399,7 +1407,8 @@
    "ordres_de_grandeur": "",
    "problematiques": [
     "Q-MES-04",
-    "Q-MES-07"
+    "Q-MES-07",
+    "Q-MAT-03"
    ]
   },
   {
@@ -1417,7 +1426,8 @@
     "Q-MEC-11",
     "Q-MEC-12",
     "Q-MES-05",
-    "Q-MES-07"
+    "Q-MES-07",
+    "Q-MAT-03"
    ]
   },
   {
