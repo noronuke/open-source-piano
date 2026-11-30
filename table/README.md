@@ -7,8 +7,8 @@
 **Sécurité :** Sans danger en elle-même ; elle reçoit la charge des cordes.
 
 **La question ouverte :** Épicéa massif, lamellé, autre matériau ? Avec ou sans barres ? La discussion a lieu dans les
-[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, puis sur le forum,
-dans la catégorie du même nom.
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, et sur le
+[forum](https://open-source-piano.discourse.group/c/table/8), dans la catégorie du même nom.
 
 **Référent :** à nommer.
 

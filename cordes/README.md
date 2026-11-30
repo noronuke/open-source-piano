@@ -7,8 +7,8 @@
 **Sécurité :** Une corde tendue est dangereuse : voir DANGERS.md. Aucune corde ne se monte sur une structure non validée.
 
 **La question ouverte :** Une, deux ou trois cordes par note pour un petit piano d'étude ? La discussion a lieu dans les
-[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, puis sur le forum,
-dans la catégorie du même nom.
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, et sur le
+[forum](https://open-source-piano.discourse.group/c/cordes/7), dans la catégorie du même nom.
 
 **Référent :** à nommer.
 

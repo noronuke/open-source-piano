@@ -14,8 +14,8 @@ de fabrication. Un référent reporte votre apport dans ce dépôt et vous cite.
   [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose). Ils disent quoi remplir.
 - **Une question, une idée, une présentation :** les
   [Discussions](https://github.com/noronuke/open-source-piano/discussions).
-- **Bientôt, le forum :** ouvert sans compte GitHub, traduit entre le français et l'anglais. Son
-  adresse sera donnée ici dès qu'il ouvrira.
+- **Le forum :** [open-source-piano.discourse.group](https://open-source-piano.discourse.group), ouvert sans compte GitHub, traduit
+  entre le français et l'anglais. Commencez par la [charte](https://open-source-piano.discourse.group/t/la-charte-du-forum-les-regles-en-une-page/15).
 
 Les cotes à relever en premier sont dans [`mesures/campagne.md`](mesures/campagne.md).
 
@@ -83,7 +83,7 @@ versions.
 ## Proposer un grand changement
 
 Une proposition dont le titre commence par « Proposition : » (formulaire « Proposition » des Issues,
-puis un sujet du forum quand il sera ouvert). Quatorze jours de discussion. Sans objection argumentée,
+ou un sujet du forum). Quatorze jours de discussion. Sans objection argumentée,
 la proposition passe ; sinon le référent, puis le fondateur, tranchent. La décision et ses raisons
 sont notées dans [`decisions/`](decisions/).
 

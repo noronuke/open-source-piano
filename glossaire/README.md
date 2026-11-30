@@ -28,8 +28,8 @@ la langue de métier.** Prenez-le pour ce qu'il est : un point de départ à cor
 
 Sans git : le formulaire « Glossaire » des
 [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose), ou une
-[discussion](https://github.com/noronuke/open-source-piano/discussions) ; plus tard, le sujet « Le
-glossaire du piano en plusieurs langues » du forum.
+[discussion](https://github.com/noronuke/open-source-piano/discussions) ; ou le sujet « [Le
+glossaire du piano en plusieurs langues](https://open-source-piano.discourse.group/t/21) » du forum.
 
 ---
 

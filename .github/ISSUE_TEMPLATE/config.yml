@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Question, idée, présentation / Question, idea, introduction
+  - name: Le forum / The forum
+    url: https://open-source-piano.discourse.group
+    about: Questions, idées, présentations, sans compte GitHub. Questions, ideas, introductions, no GitHub account needed.
+  - name: Question, idée, présentation sur GitHub / Question, idea, introduction on GitHub
     url: https://github.com/noronuke/open-source-piano/discussions
-    about: Les Discussions, en attendant le forum. Discussions, until the forum opens.
+    about: Les Discussions du dépôt, toujours ouvertes. The repository's Discussions, still open.

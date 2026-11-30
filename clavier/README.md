@@ -7,8 +7,8 @@
 **Sécurité :** Sans danger.
 
 **La question ouverte :** Quelles cotes sont vraiment communes à tous les pianos ? La discussion a lieu dans les
-[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, puis sur le forum,
-dans la catégorie du même nom.
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, et sur le
+[forum](https://open-source-piano.discourse.group/c/clavier/6), dans la catégorie du même nom.
 
 **Référent :** à nommer.
 

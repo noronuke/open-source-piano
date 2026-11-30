@@ -7,8 +7,8 @@
 **Sécurité :** Sans danger particulier. Le meuble ne porte pas la tension.
 
 **La question ouverte :** Quel rôle le meuble joue-t-il dans le son ? La discussion a lieu dans les
-[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, puis sur le forum,
-dans la catégorie du même nom.
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, et sur le
+[forum](https://open-source-piano.discourse.group/c/meuble/10), dans la catégorie du même nom.
 
 **Référent :** à nommer.
 

@@ -16,8 +16,8 @@ sous licence libre : elles seront remplacées par des mesures, puis le modèle s
 de la [campagne de mesures](../mesures/campagne.md).
 
 **La question ouverte :** Les cotes estimées du modèle : qui mesure quoi ? La discussion a lieu dans
-les [Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, puis sur le
-forum, dans la catégorie du même nom.
+les [Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, et sur le
+[forum](https://open-source-piano.discourse.group/c/mecanique/5), dans la catégorie du même nom.
 
 **Référent :** à nommer.
 

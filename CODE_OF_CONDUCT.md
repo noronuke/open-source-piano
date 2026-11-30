@@ -21,7 +21,7 @@ l'exclusion. La décision est expliquée à la personne concernée. Le spam et l
 retirés sans discussion.
 
 **Pour signaler un comportement ou un contenu :** le bouton « Report content » de GitHub, dans le
-menu de chaque message. Une adresse de contact sera publiée avec le forum.
+menu de chaque message ; sur le forum, le drapeau sous chaque message. Contact : irreductible.artisan@proton.me.
 
 ## English
 
@@ -41,5 +41,5 @@ When something goes wrong: a reminder, in private when possible, then a week of 
 exclusion. The decision is explained to the person concerned. Spam and illegal content are removed
 without discussion.
 
-**To report behaviour or content:** GitHub's "Report content" button, in the menu of each post. A
-contact address will be published together with the forum.
+**To report behaviour or content:** GitHub's "Report content" button, in the menu of each post; on the
+forum, the flag under each post. Contact: irreductible.artisan@proton.me.

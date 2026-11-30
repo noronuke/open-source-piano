@@ -37,13 +37,15 @@ thing only: to make sure the piano stays open.*
 | Translate ten words | [`glossaire/`](glossaire/README.md) |
 | Ask a question, share an idea, introduce yourself | [Discussions](https://github.com/noronuke/open-source-piano/discussions) |
 | Report an error or a hazard | [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose) |
+| Talk, ask, introduce yourself | [The forum](https://open-source-piano.discourse.group) |
 | Propose a change | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 | Build something | First read [`DANGERS.md`](DANGERS.md) |
 
 You do not need to know git to take part: post a measurement, a translation or a photo, and a lead
-will carry your contribution over into the files and credit you. A forum open without a GitHub
-account, with automatic translation between French and English, is being prepared. Until it opens,
-[Discussions](https://github.com/noronuke/open-source-piano/discussions) is the place to talk.
+will carry your contribution over into the files and credit you. The forum,
+[open-source-piano.discourse.group](https://open-source-piano.discourse.group), is open without a GitHub account, with automatic
+translation between French and English: it is the main place to talk.
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) stay open as well.
 
 ### Sub-projects
 
@@ -118,13 +120,15 @@ libre.*
 | Traduire dix mots | [`glossaire/`](glossaire/README.md) |
 | Poser une question, proposer une idée, vous présenter | [Discussions](https://github.com/noronuke/open-source-piano/discussions) |
 | Signaler une erreur ou un danger | [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose) |
+| Discuter, demander, se présenter | [Le forum](https://open-source-piano.discourse.group) |
 | Proposer une modification | [`CONTRIBUER.md`](CONTRIBUER.md) |
 | Fabriquer quelque chose | D'abord [`DANGERS.md`](DANGERS.md) |
 
 Pas besoin de connaître git pour participer : postez une mesure, une traduction ou une photo, un
-référent la reporte dans les fichiers en vous citant. Un forum ouvert sans compte GitHub, avec la
-traduction automatique entre le français et l'anglais, est en préparation. D'ici là, on discute dans
-les [Discussions](https://github.com/noronuke/open-source-piano/discussions).
+référent la reporte dans les fichiers en vous citant. Le forum,
+[open-source-piano.discourse.group](https://open-source-piano.discourse.group), est ouvert sans compte GitHub, avec la traduction
+automatique entre le français et l'anglais : c'est là qu'on discute d'abord. Les
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) restent ouvertes.
 
 ### Les sous-projets
 

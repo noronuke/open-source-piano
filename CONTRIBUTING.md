@@ -13,8 +13,8 @@ carries your contribution over to this repository and credits you. It is a full 
   [Issues](https://github.com/noronuke/open-source-piano/issues/new/choose). They tell you what to fill in.
 - **A question, an idea, an introduction:**
   [Discussions](https://github.com/noronuke/open-source-piano/discussions).
-- **Soon, the forum:** open without a GitHub account, translated between French and English. Its
-  address will be given here as soon as it opens.
+- **The forum:** [open-source-piano.discourse.group](https://open-source-piano.discourse.group), open without a GitHub account,
+  translated between French and English. Start with the [charter](https://open-source-piano.discourse.group/t/la-charte-du-forum-les-regles-en-une-page/15).
 
 The first dimensions to measure are listed in [`mesures/campagne.md`](mesures/campagne.md).
 
@@ -80,8 +80,7 @@ Lower case, no accents, no spaces, hyphens. No "v2" or "final": git keeps the ve
 
 ## Proposing a major change
 
-A proposal whose title starts with "Proposal:" (the "Proposal" form in Issues, then a forum topic once
-the forum is open). Fourteen days of discussion. Without a reasoned objection the proposal passes;
+A proposal whose title starts with "Proposal:" (the "Proposal" form in Issues, or a forum topic). Fourteen days of discussion. Without a reasoned objection the proposal passes;
 otherwise the lead, then the founder, decides. The decision and its reasons are recorded in
 [`decisions/`](decisions/).
 

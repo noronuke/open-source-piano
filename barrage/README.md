@@ -7,8 +7,8 @@
 **Sécurité :** C'EST LA PARTIE DANGEREUSE. Tout plan est « non validé » tant qu'il n'a pas une note de calcul relue par deux personnes compétentes et un essai documenté.
 
 **La question ouverte :** Fonte, acier soudé, ou bois et acier ? La discussion a lieu dans les
-[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, puis sur le forum,
-dans la catégorie du même nom.
+[Discussions](https://github.com/noronuke/open-source-piano/discussions) du dépôt, et sur le
+[forum](https://open-source-piano.discourse.group/c/barrage/9), dans la catégorie du même nom.
 
 **Référent :** à nommer.
 

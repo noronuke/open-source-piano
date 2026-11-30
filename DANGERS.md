@@ -31,8 +31,8 @@ propre responsabilité.
 ## Si vous trouvez un danger dans un plan
 
 Dites-le tout de suite : le formulaire « Danger » des
-[Issues](https://github.com/noronuke/open-source-piano/issues/new/choose), ou, quand le forum sera
-ouvert, un sujet dans le sous-projet concerné avec « Danger : » en tête du titre. C'est la
+[Issues](https://github.com/noronuke/open-source-piano/issues/new/choose), ou, sur le
+[forum](https://open-source-piano.discourse.group), un sujet dans le sous-projet concerné avec « Danger : » en tête du titre. C'est la
 contribution la plus utile qui soit.
 
 ---
@@ -42,4 +42,4 @@ failing structure releases everything at once. Any tension-bearing drawing here 
 until it has a written calculation reviewed by two competent people and a documented test. Never
 build a structural part from a `recherche/` folder. Everything is provided with no warranty; whoever
 builds does so at their own risk. If you spot a hazard in a drawing, report it at once with the
-"Danger" form in Issues (or, once the forum is open, a topic whose title starts with "Danger:").*
+"Danger" form in Issues (or, on the [forum](https://open-source-piano.discourse.group), a topic whose title starts with "Danger:").*
